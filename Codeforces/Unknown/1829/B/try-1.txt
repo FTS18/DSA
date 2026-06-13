@@ -1,0 +1,11 @@
+/*
+ * Problem : Blank Space
+ * Difficulty: Unknown
+ * Submission: Try 1
+ * status: Accepted
+ * Language: C++23 (GCC 14-64, msys2)
+ * Date: 10/06/2026, 17:34:21
+ * Link: https://leetcode.com/problems/1829/B/
+ */
+
+// Code not available
