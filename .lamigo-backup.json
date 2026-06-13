@@ -221,6 +221,48 @@
       "displayName": "gur_13",
       "id": "455710a3-7e2d-4056-8bd9-7c2069d77270",
       "updatedAt": 1781382023270
+    },
+    {
+      "accounts": [
+        {
+          "handle": "kaiz2006",
+          "lastFetched": 1781383566230,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "DRunkNig--ger",
+          "lastFetched": 1781383566230,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1781383566230,
+      "aliases": [],
+      "displayName": "KT",
+      "id": "b63673be-7d46-478d-8d55-0b70fe3121b5",
+      "updatedAt": 1781383566230
+    },
+    {
+      "accounts": [
+        {
+          "handle": "keshav_0506",
+          "lastFetched": 1781383566235,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "keshav_0506",
+          "lastFetched": 1781383566235,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1781383566235,
+      "aliases": [],
+      "displayName": "keshav",
+      "id": "960958e0-f32b-42bc-b517-baf67b341a95",
+      "updatedAt": 1781383566235
     }
   ],
   "own_codechef_handle": "ananaydubey",
