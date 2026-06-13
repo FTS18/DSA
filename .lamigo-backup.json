@@ -6,27 +6,6 @@
     {
       "accounts": [
         {
-          "handle": "kaiz2006",
-          "lastFetched": 1780893866921,
-          "platform": "leetcode",
-          "status": "active"
-        },
-        {
-          "handle": "DRunkNig--ger",
-          "lastFetched": 1780893866921,
-          "platform": "codeforces",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1770545352357,
-      "aliases": [],
-      "displayName": "KT",
-      "id": "66f35f82-bbe1-4c55-90da-fc8997588bf7",
-      "updatedAt": 1780893866921
-    },
-    {
-      "accounts": [
-        {
           "handle": "shikharyadav07",
           "lastFetched": 1781132253668,
           "platform": "leetcode",
@@ -44,29 +23,6 @@
       "displayName": "shikharyadav07",
       "id": "dae56082-a03b-411c-8ec6-8f17ede79b96",
       "updatedAt": 1781132253668
-    },
-    {
-      "accounts": [
-        {
-          "handle": "keshav_0506",
-          "lastFetched": 1776797376342,
-          "platform": "leetcode",
-          "status": "active"
-        },
-        {
-          "handle": "keshav_0506",
-          "lastFetched": 1776797376342,
-          "platform": "codeforces",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1770545365688,
-      "aliases": [
-        "keshav"
-      ],
-      "displayName": "keshav",
-      "id": "809485af-29eb-4440-82df-fbe18f6763a2",
-      "updatedAt": 1776797376342
     },
     {
       "accounts": [
