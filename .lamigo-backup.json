@@ -1,0 +1,271 @@
+{
+  "darkMode": true,
+  "friend_identities_v2": [
+    {
+      "accounts": [
+        {
+          "handle": "kaiz2006",
+          "lastFetched": 1780893866921,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "DRunkNig--ger",
+          "lastFetched": 1780893866921,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1770545352357,
+      "aliases": [],
+      "displayName": "KT",
+      "id": "66f35f82-bbe1-4c55-90da-fc8997588bf7",
+      "updatedAt": 1780893866921
+    },
+    {
+      "accounts": [
+        {
+          "handle": "shikharyadav07",
+          "lastFetched": 1781132253668,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "Shikharyadav595",
+          "lastFetched": 1781132253668,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1770545357627,
+      "aliases": [],
+      "displayName": "shikharyadav07",
+      "id": "dae56082-a03b-411c-8ec6-8f17ede79b96",
+      "updatedAt": 1781132253668
+    },
+    {
+      "accounts": [
+        {
+          "handle": "keshav_0506",
+          "lastFetched": 1776797376342,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "keshav_0506",
+          "lastFetched": 1776797376342,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1770545365688,
+      "aliases": [
+        "keshav"
+      ],
+      "displayName": "keshav",
+      "id": "809485af-29eb-4440-82df-fbe18f6763a2",
+      "updatedAt": 1776797376342
+    },
+    {
+      "accounts": [
+        {
+          "handle": "9ki7hjbrkp",
+          "lastFetched": 1780429569217,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "Ishan15_45",
+          "lastFetched": 1780429569217,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1770624803123,
+      "aliases": [],
+      "displayName": "Ishan",
+      "id": "6e352b0c-df86-408b-86c4-c076f5734677",
+      "updatedAt": 1780429569217
+    },
+    {
+      "accounts": [
+        {
+          "handle": "aryan_1142",
+          "lastFetched": 1770644987242,
+          "platform": "leetcode",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1770644987242,
+      "aliases": [],
+      "displayName": "aryan_1142",
+      "id": "f0f561e5-66fd-4167-aa2e-616a1d2e150b",
+      "updatedAt": 1776796740775
+    },
+    {
+      "accounts": [
+        {
+          "handle": "ananaydubey",
+          "lastFetched": 1780432371024,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "ananaydubey",
+          "lastFetched": 1780432371024,
+          "platform": "codeforces",
+          "status": "active"
+        },
+        {
+          "handle": "ananaydubey",
+          "lastFetched": 1780432371024,
+          "platform": "codechef",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1775505687769,
+      "aliases": [],
+      "displayName": "ananaydubey",
+      "id": "bef3a37e-3fa4-435b-894c-2bedf6b5575d",
+      "updatedAt": 1780432371024
+    },
+    {
+      "accounts": [
+        {
+          "handle": "SambhavJain",
+          "lastFetched": 1776798952369,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1776798952369,
+      "aliases": [],
+      "displayName": "Sambhav Jain",
+      "id": "53714799-a158-4241-ace8-cf47ea0f0a2c",
+      "updatedAt": 1776798952369
+    },
+    {
+      "accounts": [
+        {
+          "handle": "aditya_kumar_gupta",
+          "lastFetched": 1777986136587,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1777986136587,
+      "aliases": [],
+      "displayName": "Aditya",
+      "id": "c562dd30-4a7a-4077-ad45-19d9c06ceb06",
+      "updatedAt": 1777986136587
+    },
+    {
+      "accounts": [
+        {
+          "handle": "nikhil_2n1",
+          "lastFetched": 1777986325033,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1777986325033,
+      "aliases": [],
+      "displayName": "Nikhil",
+      "id": "069132d6-6622-41ba-9475-2862ce7cace5",
+      "updatedAt": 1777986325033
+    },
+    {
+      "accounts": [
+        {
+          "handle": "Benq",
+          "lastFetched": 1780428107362,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1780428107362,
+      "aliases": [],
+      "displayName": "Benq",
+      "id": "124dc709-ccd6-4d57-8411-a1d612e8c83f",
+      "updatedAt": 1780428107362
+    },
+    {
+      "accounts": [
+        {
+          "handle": "utquix_search",
+          "lastFetched": 1780428352003,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1780428352003,
+      "aliases": [],
+      "displayName": "utquix_search",
+      "id": "3bd78308-4703-45e9-a5e2-93a2ca4f5ca0",
+      "updatedAt": 1780428352003
+    },
+    {
+      "accounts": [
+        {
+          "handle": "KiloJoule",
+          "lastFetched": 1780428358044,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1780428358044,
+      "aliases": [],
+      "displayName": "KiloJoule",
+      "id": "88154193-c58c-4673-a7e3-4c9a406dbe76",
+      "updatedAt": 1780428358044
+    },
+    {
+      "accounts": [
+        {
+          "handle": "gur_13",
+          "lastFetched": 1780428360690,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1780428360690,
+      "aliases": [],
+      "displayName": "gur_13",
+      "id": "308c850b-07a4-4b71-b77b-09fdfc3180ce",
+      "updatedAt": 1780428360690
+    },
+    {
+      "accounts": [
+        {
+          "handle": "Overlord993",
+          "lastFetched": 1780428895892,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1780428895892,
+      "aliases": [],
+      "displayName": "Overlord993",
+      "id": "17a25739-c93c-4432-9bf9-d2c8189f699e",
+      "updatedAt": 1780428895892
+    },
+    {
+      "accounts": [
+        {
+          "handle": "SAJAL_JAINN",
+          "lastFetched": 1780429264297,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1780429264297,
+      "aliases": [],
+      "displayName": "SAJAL_JAINN",
+      "id": "9df0ac4f-5aaf-4c4a-bc2b-8c144e991656",
+      "updatedAt": 1780429264297
+    }
+  ],
+  "own_codechef_handle": "ananaydubey",
+  "own_codeforces_handle": "ananaydubey",
+  "own_username": "ananaydubey"
+}
