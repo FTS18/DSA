@@ -1,0 +1,11 @@
+/*
+ * Problem : Euclid, Sequence and Two Numbers
+ * Difficulty: Unknown
+ * Submission: Try 1
+ * status: Accepted
+ * Language: C++23 (GCC 14-64, msys2)
+ * Date: 07/06/2026, 21:36:03
+ * Link: https://leetcode.com/problems/2234/A/
+ */
+
+// Code not available
