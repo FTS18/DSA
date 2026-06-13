@@ -1,4 +1,6 @@
 {
+  "cf_dark_mode": true,
+  "daily_goal": 1,
   "darkMode": true,
   "friend_identities_v2": [
     {
@@ -222,21 +224,6 @@
     {
       "accounts": [
         {
-          "handle": "gur_13",
-          "lastFetched": 1780428360690,
-          "platform": "codeforces",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1780428360690,
-      "aliases": [],
-      "displayName": "gur_13",
-      "id": "308c850b-07a4-4b71-b77b-09fdfc3180ce",
-      "updatedAt": 1780428360690
-    },
-    {
-      "accounts": [
-        {
           "handle": "Overlord993",
           "lastFetched": 1780428895892,
           "platform": "codeforces",
@@ -267,5 +254,65 @@
   ],
   "own_codechef_handle": "ananaydubey",
   "own_codeforces_handle": "ananaydubey",
-  "own_username": "ananaydubey"
+  "own_username": "ananaydubey",
+  "sync_history": [
+    {
+      "problems": [
+        "Total Waviness of Numbers in Range I",
+        "Weighted Word Mapping",
+        "Limit Occurrences in Sorted Array",
+        "Left and Right Sum Differences",
+        "Best Time to Buy and Sell Stock"
+      ],
+      "problemsSynced": 8,
+      "status": "success",
+      "timestamp": 1781373779979
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1780436677503
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1780436645440
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1780436421792
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1780436222061
+    },
+    {
+      "problems": [
+        "Another Sorting Problem",
+        "Zhily and Array Operating",
+        "Party Monster",
+        "Snowfall",
+        "Koshary"
+      ],
+      "problemsSynced": 11,
+      "status": "success",
+      "timestamp": 1780436171446
+    },
+    {
+      "problems": [
+        "Furthest Point From Origin",
+        "Robot Return to Origin",
+        "Final Value of Variable After Performing Operations"
+      ],
+      "problemsSynced": 3,
+      "status": "success",
+      "timestamp": 1780435406289
+    }
+  ]
 }
