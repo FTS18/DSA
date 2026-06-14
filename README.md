@@ -10,16 +10,16 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 81 | `[████████░░]` (75.7%) |
-| **Medium** | 24 | `[██░░░░░░░░]` (22.4%) |
-| **Hard** | 2 | `[░░░░░░░░░░]` (1.9%) |
+| **Easy** | 83 | `[████████░░]` (75.5%) |
+| **Medium** | 25 | `[██░░░░░░░░]` (22.7%) |
+| **Hard** | 2 | `[░░░░░░░░░░]` (1.8%) |
 
 ## Top Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 58 |
-| String | 32 |
+| Array | 60 |
+| String | 34 |
 | Math | 29 |
 | Hash Table | 23 |
 | Two Pointers | 18 |
@@ -47,6 +47,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Check Adjacent Digit Differences](https://leetcode.com/problems/check-adjacent-digit-differences/) | cpp | [View Solution](./LeetCode%2FEasy%2F3931-check-adjacent-digit-differences) |
 | LeetCode | [Check Balanced String](https://leetcode.com/problems/check-balanced-string/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcheck-balanced-string) |
 | LeetCode | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcheck-if-array-is-sorted-and-rotated) |
+| Codeforces | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F514%2FA) |
 | LeetCode | [Clear Digits](https://leetcode.com/problems/clear-digits/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fclear-digits) |
 | LeetCode | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fconcatenation-of-array) |
 | Codeforces | [Construct an Array](https://codeforces.com/contest/2231/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2231%2FA) |
