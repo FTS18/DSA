@@ -10,8 +10,8 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 79 | `[████████░░]` (75.2%) |
-| **Medium** | 24 | `[██░░░░░░░░]` (22.9%) |
+| **Easy** | 81 | `[████████░░]` (75.7%) |
+| **Medium** | 24 | `[██░░░░░░░░]` (22.4%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (1.9%) |
 
 ## Top Topics
@@ -25,7 +25,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | Two Pointers | 18 |
 | Sorting | 17 |
 | Binary Search | 13 |
-| Bit Manipulation | 11 |
+| Bit Manipulation | 12 |
 | Simulation | 11 |
 | Recursion | 7 |
 
@@ -59,6 +59,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | mysql | [View Solution](./LeetCode%2FUnknown%2Fduplicate-emails) |
 | LeetCode | [Earliest Finish Time for Land and Water Rides I](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fearliest-finish-time-for-land-and-water-rides-i) |
 | Codeforces | [Eating Game](https://codeforces.com/contest/2200/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2200%2FA) |
+| LeetCode | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | mysql | [View Solution](./LeetCode%2FEasy%2F181-employees-earning-more-than-their-managers) |
 | Codeforces | [Erase First or Second Letter](https://codeforces.com/contest/1917/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F1917%2FB) |
 | Codeforces | [Euclid, Sequence and Two Numbers](https://codeforces.com/contest/2234/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2234%2FA) |
 | LeetCode | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | cpp | [View Solution](./LeetCode%2FUnknown%2Ffibonacci-number) |
