@@ -57,6 +57,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcount-elements-with-maximum-frequency) |
 | LeetCode | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcount-integers-with-even-digit-sum) |
 | LeetCode | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcount-negative-numbers-in-a-sorted-matrix) |
+| LeetCode | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | cpp | [View Solution](./LeetCode%2FMedium%2F357-count-numbers-with-unique-digits) |
 | LeetCode | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fdivide-two-integers) |
 | LeetCode | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | mysql | [View Solution](./LeetCode%2FUnknown%2Fduplicate-emails) |
 | LeetCode | [Earliest Finish Time for Land and Water Rides I](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fearliest-finish-time-for-land-and-water-rides-i) |
