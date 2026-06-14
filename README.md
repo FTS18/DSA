@@ -44,6 +44,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fbinary-search) |
 | Codeforces | [Blank Space](https://codeforces.com/contest/1829/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F1829%2FB) |
 | LeetCode | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcan-place-flowers) |
+| LeetCode | [Check Adjacent Digit Differences](https://leetcode.com/problems/check-adjacent-digit-differences/) | cpp | [View Solution](./LeetCode%2FEasy%2F3931-check-adjacent-digit-differences) |
 | LeetCode | [Check Balanced String](https://leetcode.com/problems/check-balanced-string/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcheck-balanced-string) |
 | LeetCode | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcheck-if-array-is-sorted-and-rotated) |
 | LeetCode | [Clear Digits](https://leetcode.com/problems/clear-digits/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fclear-digits) |
@@ -140,6 +141,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Single Number II](https://leetcode.com/problems/single-number-ii/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fsingle-number-ii) |
 | LeetCode | [Single Number III](https://leetcode.com/problems/single-number-iii/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fsingle-number-iii) |
 | Codeforces | [Slimes on a Line](https://codeforces.com/contest/2229/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2229%2FA) |
+| LeetCode | [Slowest Key](https://leetcode.com/problems/slowest-key/) | cpp | [View Solution](./LeetCode%2FEasy%2F1629-slowest-key) |
 | Codeforces | [Snowfall](https://codeforces.com/contest/2227/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2227%2FC) |
 | LeetCode | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fsort-characters-by-frequency) |
 | LeetCode | [Sort Colors](https://leetcode.com/problems/sort-colors/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fsort-colors) |
