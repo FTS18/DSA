@@ -10,8 +10,8 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 83 | `[████████░░]` (75.5%) |
-| **Medium** | 25 | `[██░░░░░░░░]` (22.7%) |
+| **Easy** | 83 | `[███████░░░]` (74.8%) |
+| **Medium** | 26 | `[██░░░░░░░░]` (23.4%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (1.8%) |
 
 ## Top Topics
@@ -20,7 +20,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | :--- | :--- |
 | Array | 60 |
 | String | 34 |
-| Math | 29 |
+| Math | 30 |
 | Hash Table | 23 |
 | Two Pointers | 18 |
 | Sorting | 17 |
@@ -34,6 +34,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 
 | Platform | Problem | Language | Solution Folder |
 | :--- | :--- | :--- | :--- |
+| Codeforces | [A Number Between Two Others](https://codeforces.com/contest/2225/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2225%2FA) |
 | LeetCode | [Add Binary](https://leetcode.com/problems/add-binary/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fadd-binary) |
 | LeetCode | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fadd-two-integers) |
 | LeetCode | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fadd-two-numbers) |
