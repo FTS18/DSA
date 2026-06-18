@@ -40,6 +40,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fadd-two-numbers) |
 | Codeforces | [AI Project Development](https://codeforces.com/contest/2233/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2233%2FA) |
 | LeetCode | [Alternating Digit Sum](https://leetcode.com/problems/alternating-digit-sum/) | cpp | [View Solution](./LeetCode%2FUnknown%2Falternating-digit-sum) |
+| Codeforces | [Annoying the Ghost](https://codeforces.com/contest/2237/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2237%2FB) |
 | Codeforces | [Another Sorting Problem](https://codeforces.com/contest/2231/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2231%2FB) |
 | Codeforces | [Anton and Danik](https://codeforces.com/contest/734/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F734%2FA) |
 | LeetCode | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fbest-time-to-buy-and-sell-stock) |
@@ -60,7 +61,9 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcount-integers-with-even-digit-sum) |
 | LeetCode | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fcount-negative-numbers-in-a-sorted-matrix) |
 | LeetCode | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | cpp | [View Solution](./LeetCode%2FMedium%2F357-count-numbers-with-unique-digits) |
+| Codeforces | [Destroying Towers](https://codeforces.com/contest/2237/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2237%2FA) |
 | LeetCode | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fdivide-two-integers) |
+| Codeforces | [Duck Surplus](https://codeforces.com/contest/2237/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2237%2FC) |
 | LeetCode | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | mysql | [View Solution](./LeetCode%2FUnknown%2Fduplicate-emails) |
 | LeetCode | [Earliest Finish Time for Land and Water Rides I](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fearliest-finish-time-for-land-and-water-rides-i) |
 | Codeforces | [Eating Game](https://codeforces.com/contest/2200/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2200%2FA) |
