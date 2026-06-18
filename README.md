@@ -10,15 +10,15 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 83 | `[███████░░░]` (74.8%) |
-| **Medium** | 26 | `[██░░░░░░░░]` (23.4%) |
+| **Easy** | 83 | `[███████░░░]` (74.1%) |
+| **Medium** | 27 | `[██░░░░░░░░]` (24.1%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (1.8%) |
 
 ## Top Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 60 |
+| Array | 61 |
 | String | 34 |
 | Math | 30 |
 | Hash Table | 23 |
@@ -41,6 +41,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | Codeforces | [AI Project Development](https://codeforces.com/contest/2233/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2233%2FA) |
 | LeetCode | [Alternating Digit Sum](https://leetcode.com/problems/alternating-digit-sum/) | cpp | [View Solution](./LeetCode%2FUnknown%2Falternating-digit-sum) |
 | Codeforces | [Another Sorting Problem](https://codeforces.com/contest/2231/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F2231%2FB) |
+| Codeforces | [Anton and Danik](https://codeforces.com/contest/734/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F734%2FA) |
 | LeetCode | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fbest-time-to-buy-and-sell-stock) |
 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fbinary-search) |
 | Codeforces | [Blank Space](https://codeforces.com/contest/1829/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F1829%2FB) |
@@ -122,6 +123,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Power of Four](https://leetcode.com/problems/power-of-four/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fpower-of-four) |
 | LeetCode | [Power of Three](https://leetcode.com/problems/power-of-three/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fpower-of-three) |
 | LeetCode | [Power of Two](https://leetcode.com/problems/power-of-two/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fpower-of-two) |
+| LeetCode | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | cpp | [View Solution](./LeetCode%2FMedium%2F238-product-of-array-except-self) |
 | Codeforces | [Registration System](https://codeforces.com/contest/4/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FUnknown%2F4%2FC) |
 | LeetCode | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | cpp | [View Solution](./LeetCode%2FUnknown%2Fremove-duplicates-from-sorted-array) |
 | LeetCode | [Remove Element](https://leetcode.com/problems/remove-element/) | python3 | [View Solution](./LeetCode%2FUnknown%2Fremove-element) |
