@@ -263,6 +263,21 @@
       "displayName": "keshav",
       "id": "960958e0-f32b-42bc-b517-baf67b341a95",
       "updatedAt": 1781383566235
+    },
+    {
+      "accounts": [
+        {
+          "handle": "Dominater069",
+          "lastFetched": 1781954673828,
+          "platform": "codeforces",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1781954673828,
+      "aliases": [],
+      "displayName": "Dominater069",
+      "id": "940749dd-aa9e-4e19-91da-811a2beb0c8c",
+      "updatedAt": 1781954673828
     }
   ],
   "own_codechef_handle": "ananaydubey",
