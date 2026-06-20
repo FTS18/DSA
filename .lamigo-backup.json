@@ -1,7 +1,7 @@
 {
-  "cf_dark_mode": true,
+  "cf_dark_mode": false,
   "daily_goal": 1,
-  "darkMode": false,
+  "darkMode": true,
   "friend_identities_v2": [
     {
       "accounts": [
