@@ -1,346 +1,270 @@
 {
-  "cf_dark_mode": true,
-  "daily_goal": 1,
-  "darkMode": false,
+  "cf_dark_mode": false,
+  "darkMode": true,
   "friend_identities_v2": [
     {
       "accounts": [
         {
           "handle": "shikharyadav07",
-          "lastFetched": 1781132253668,
+          "lastFetched": 1782308419437,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "Shikharyadav595",
-          "lastFetched": 1781132253668,
+          "lastFetched": 1782308419437,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1770545357627,
+      "addedAt": 1782308419437,
       "aliases": [],
       "displayName": "shikharyadav07",
-      "id": "dae56082-a03b-411c-8ec6-8f17ede79b96",
-      "updatedAt": 1781132253668
+      "id": "281105fc-8d74-4888-b29a-513b7d273f7b",
+      "updatedAt": 1782308419437
     },
     {
       "accounts": [
         {
           "handle": "9ki7hjbrkp",
-          "lastFetched": 1780429569217,
+          "lastFetched": 1782308419442,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "Ishan15_45",
-          "lastFetched": 1780429569217,
+          "lastFetched": 1782308419442,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1770624803123,
+      "addedAt": 1782308419442,
       "aliases": [],
       "displayName": "Ishan",
-      "id": "6e352b0c-df86-408b-86c4-c076f5734677",
-      "updatedAt": 1780429569217
+      "id": "95cccdaa-4836-4a77-a824-03d1e01dab76",
+      "updatedAt": 1782308419442
     },
     {
       "accounts": [
         {
           "handle": "aryan_1142",
-          "lastFetched": 1770644987242,
+          "lastFetched": 1782308419444,
           "platform": "leetcode",
           "status": "active"
         }
       ],
-      "addedAt": 1770644987242,
+      "addedAt": 1782308419444,
       "aliases": [],
       "displayName": "aryan_1142",
-      "id": "f0f561e5-66fd-4167-aa2e-616a1d2e150b",
-      "updatedAt": 1776796740775
+      "id": "12d7b9db-d7bc-481e-bf1c-a4ed680cbb21",
+      "updatedAt": 1782308419444
     },
     {
       "accounts": [
         {
           "handle": "ananaydubey",
-          "lastFetched": 1780432371024,
+          "lastFetched": 1782308419446,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "ananaydubey",
-          "lastFetched": 1780432371024,
+          "lastFetched": 1782308419446,
           "platform": "codeforces",
           "status": "active"
         },
         {
           "handle": "ananaydubey",
-          "lastFetched": 1780432371024,
+          "lastFetched": 1782308419446,
           "platform": "codechef",
           "status": "active"
         }
       ],
-      "addedAt": 1775505687769,
+      "addedAt": 1782308419446,
       "aliases": [],
       "displayName": "ananaydubey",
-      "id": "bef3a37e-3fa4-435b-894c-2bedf6b5575d",
-      "updatedAt": 1780432371024
+      "id": "2f9cc907-35df-47fe-8498-ef706df995f9",
+      "updatedAt": 1782308419446
     },
     {
       "accounts": [
         {
           "handle": "SambhavJain",
-          "lastFetched": 1776798952369,
+          "lastFetched": 1782308419448,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1776798952369,
+      "addedAt": 1782308419448,
       "aliases": [],
       "displayName": "Sambhav Jain",
-      "id": "53714799-a158-4241-ace8-cf47ea0f0a2c",
-      "updatedAt": 1776798952369
+      "id": "0c039060-895d-40cb-bba6-c40f14e2f880",
+      "updatedAt": 1782308419448
     },
     {
       "accounts": [
         {
           "handle": "aditya_kumar_gupta",
-          "lastFetched": 1777986136587,
+          "lastFetched": 1782308419451,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1777986136587,
+      "addedAt": 1782308419451,
       "aliases": [],
       "displayName": "Aditya",
-      "id": "c562dd30-4a7a-4077-ad45-19d9c06ceb06",
-      "updatedAt": 1777986136587
+      "id": "ebcb8c25-b49b-4c16-87dd-658100734d1f",
+      "updatedAt": 1782308419451
     },
     {
       "accounts": [
         {
           "handle": "nikhil_2n1",
-          "lastFetched": 1777986325033,
+          "lastFetched": 1782308419453,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1777986325033,
+      "addedAt": 1782308419453,
       "aliases": [],
       "displayName": "Nikhil",
-      "id": "069132d6-6622-41ba-9475-2862ce7cace5",
-      "updatedAt": 1777986325033
+      "id": "c086c0a5-0dfb-47e5-9762-3066634aef98",
+      "updatedAt": 1782308419453
     },
     {
       "accounts": [
         {
           "handle": "Benq",
-          "lastFetched": 1780428107362,
+          "lastFetched": 1782308419458,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1780428107362,
+      "addedAt": 1782308419458,
       "aliases": [],
       "displayName": "Benq",
-      "id": "124dc709-ccd6-4d57-8411-a1d612e8c83f",
-      "updatedAt": 1780428107362
+      "id": "b4713a55-ecae-47d8-ae82-4a9ec049d1c5",
+      "updatedAt": 1782308419458
     },
     {
       "accounts": [
         {
           "handle": "utquix_search",
-          "lastFetched": 1780428352003,
+          "lastFetched": 1782308419463,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1780428352003,
+      "addedAt": 1782308419463,
       "aliases": [],
       "displayName": "utquix_search",
-      "id": "3bd78308-4703-45e9-a5e2-93a2ca4f5ca0",
-      "updatedAt": 1780428352003
+      "id": "37412d79-5735-40f6-99a9-9bca6e9b541a",
+      "updatedAt": 1782308419463
     },
     {
       "accounts": [
         {
           "handle": "KiloJoule",
-          "lastFetched": 1780428358044,
+          "lastFetched": 1782308419465,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1780428358044,
+      "addedAt": 1782308419465,
       "aliases": [],
       "displayName": "KiloJoule",
-      "id": "88154193-c58c-4673-a7e3-4c9a406dbe76",
-      "updatedAt": 1780428358044
+      "id": "56fbc6fa-7ba9-444a-a165-29e5df6b4862",
+      "updatedAt": 1782308419465
     },
     {
       "accounts": [
         {
           "handle": "Overlord993",
-          "lastFetched": 1780428895892,
+          "lastFetched": 1782308419468,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1780428895892,
+      "addedAt": 1782308419468,
       "aliases": [],
       "displayName": "Overlord993",
-      "id": "17a25739-c93c-4432-9bf9-d2c8189f699e",
-      "updatedAt": 1780428895892
+      "id": "c38decfc-2594-4a8c-a541-ed896f07d4db",
+      "updatedAt": 1782308419468
     },
     {
       "accounts": [
         {
           "handle": "SAJAL_JAINN",
-          "lastFetched": 1780429264297,
+          "lastFetched": 1782308419470,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1780429264297,
+      "addedAt": 1782308419470,
       "aliases": [],
       "displayName": "SAJAL_JAINN",
-      "id": "9df0ac4f-5aaf-4c4a-bc2b-8c144e991656",
-      "updatedAt": 1780429264297
+      "id": "09029a98-cfd5-43c1-b6f2-da772c5d3c3e",
+      "updatedAt": 1782308419470
     },
     {
       "accounts": [
         {
           "handle": "gur_13",
-          "lastFetched": 1781382023270,
+          "lastFetched": 1782308419473,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1781382023270,
+      "addedAt": 1782308419473,
       "aliases": [],
       "displayName": "gur_13",
-      "id": "455710a3-7e2d-4056-8bd9-7c2069d77270",
-      "updatedAt": 1781382023270
+      "id": "4f0ac4f0-85bd-44d3-9fc6-06eaf1355e5b",
+      "updatedAt": 1782308419473
     },
     {
       "accounts": [
         {
           "handle": "kaiz2006",
-          "lastFetched": 1781383566230,
+          "lastFetched": 1782308419475,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "DRunkNig--ger",
-          "lastFetched": 1781383566230,
+          "lastFetched": 1782308419475,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1781383566230,
+      "addedAt": 1782308419475,
       "aliases": [],
       "displayName": "KT",
-      "id": "b63673be-7d46-478d-8d55-0b70fe3121b5",
-      "updatedAt": 1781383566230
+      "id": "32626e5e-0b31-49ab-97ed-d48bf6b46bca",
+      "updatedAt": 1782308419475
     },
     {
       "accounts": [
         {
           "handle": "keshav_0506",
-          "lastFetched": 1781383566235,
+          "lastFetched": 1782308419478,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "keshav_0506",
-          "lastFetched": 1781383566235,
+          "lastFetched": 1782308419478,
           "platform": "codeforces",
           "status": "active"
         }
       ],
-      "addedAt": 1781383566235,
+      "addedAt": 1782308419478,
       "aliases": [],
       "displayName": "keshav",
-      "id": "960958e0-f32b-42bc-b517-baf67b341a95",
-      "updatedAt": 1781383566235
-    },
-    {
-      "accounts": [
-        {
-          "handle": "Dominater069",
-          "lastFetched": 1781954673828,
-          "platform": "codeforces",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1781954673828,
-      "aliases": [],
-      "displayName": "Dominater069",
-      "id": "940749dd-aa9e-4e19-91da-811a2beb0c8c",
-      "updatedAt": 1781954673828
+      "id": "b0ab2cf7-b6ba-43d2-9441-e58d44bef5c1",
+      "updatedAt": 1782308419478
     }
   ],
   "own_codechef_handle": "ananaydubey",
   "own_codeforces_handle": "ananaydubey",
-  "own_username": "ananaydubey",
-  "sync_history": [
-    {
-      "problems": [
-        "Total Waviness of Numbers in Range I",
-        "Weighted Word Mapping",
-        "Limit Occurrences in Sorted Array",
-        "Left and Right Sum Differences",
-        "Best Time to Buy and Sell Stock"
-      ],
-      "problemsSynced": 8,
-      "status": "success",
-      "timestamp": 1781373779979
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1780436677503
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1780436645440
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1780436421792
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1780436222061
-    },
-    {
-      "problems": [
-        "Another Sorting Problem",
-        "Zhily and Array Operating",
-        "Party Monster",
-        "Snowfall",
-        "Koshary"
-      ],
-      "problemsSynced": 11,
-      "status": "success",
-      "timestamp": 1780436171446
-    },
-    {
-      "problems": [
-        "Furthest Point From Origin",
-        "Robot Return to Origin",
-        "Final Value of Variable After Performing Operations"
-      ],
-      "problemsSynced": 3,
-      "status": "success",
-      "timestamp": 1780435406289
-    }
-  ]
+  "own_username": "ananaydubey"
 }
