@@ -1,0 +1,11 @@
+/*
+ * Problem : 1754
+ * Difficulty: Unknown
+ * Submission: Try 1
+ * status: Accepted
+ * Language: Unknown
+ * Date: 28/06/2026, 03:55:59
+ * Link: https://leetcode.com/problems/1754/
+ */
+
+// Code not available
