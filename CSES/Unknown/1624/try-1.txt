@@ -1,0 +1,11 @@
+/*
+ * Problem : 1624
+ * Difficulty: Unknown
+ * Submission: Try 1
+ * status: Accepted
+ * Language: Unknown
+ * Date: 28/06/2026, 03:55:59
+ * Link: https://leetcode.com/problems/1624/
+ */
+
+// Code not available
