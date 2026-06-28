@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-06-28 | Codeforces | Crimson Triples | C++23 (GCC 14-64, msys2) |
 | 2026-06-28 | Codeforces | Another Puzzle from Papyrus | C++23 (GCC 14-64, msys2) |
 | 2026-06-27 | Cses | 1068 | Unknown |
 | 2026-06-27 | Cses | 1083 | Unknown |
