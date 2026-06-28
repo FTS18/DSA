@@ -442,6 +442,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | Codeforces | [AI Project Development](https://codeforces.com/contest/2233/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F2233%2FA) |
 | LeetCode | [Alternating Digit Sum](https://leetcode.com/problems/alternating-digit-sum/) | cpp | [View Solution](./LeetCode%2FEasy%2F2544-alternating-digit-sum) |
 | Codeforces | [Annoying the Ghost](https://codeforces.com/contest/2237/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F2237%2FB) |
+| Codeforces | [Another Puzzle from Papyrus](https://codeforces.com/contest/2238/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F2238%2FA) |
 | Codeforces | [Another Sorting Problem](https://codeforces.com/contest/2231/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F2231%2FB) |
 | Codeforces | [Anton and Danik](https://codeforces.com/contest/734/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F734%2FA) |
 | LeetCode | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp | [View Solution](./LeetCode%2FEasy%2F121-best-time-to-buy-and-sell-stock) |
