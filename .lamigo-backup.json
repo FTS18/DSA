@@ -134,21 +134,6 @@
     {
       "accounts": [
         {
-          "handle": "Benq",
-          "lastFetched": 1782308419458,
-          "platform": "codeforces",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1782308419458,
-      "aliases": [],
-      "displayName": "Benq",
-      "id": "b4713a55-ecae-47d8-ae82-4a9ec049d1c5",
-      "updatedAt": 1782308419458
-    },
-    {
-      "accounts": [
-        {
           "handle": "utquix_search",
           "lastFetched": 1782308419463,
           "platform": "codeforces",
