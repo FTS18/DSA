@@ -8,5 +8,14 @@
  * Link: https://codeforces.com/contest/2218/problem/A
  */
 
-// Solution for The 67th Integer Problem
-// Submission link: https://codeforces.com/contest/2218/submission/370100206
+#include <iostream>
+using namespace std;
+int main(){
+    int t,n;
+    cin>>t;
+    while(t--){
+        cin>>n;
+        cout<<n<<endl;
+    }
+    return 0;
+}
