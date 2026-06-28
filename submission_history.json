@@ -2,9 +2,9 @@
   {
     "title": "CSES Task 1068",
     "titleSlug": "1068",
-    "timestamp": 1782668784436,
+    "timestamp": 1782668989761,
     "statusDisplay": "Accepted",
-    "lang": "go",
+    "lang": "C++",
     "id": "cses-1068",
     "platform": "cses",
     "difficulty": "Unknown",
