@@ -462,6 +462,7 @@ Showcasing my LeetCode solutions synced automatically by [L'Amigo](https://githu
 | LeetCode | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | cpp | [View Solution](./LeetCode%2FEasy%2F3827-count-monobit-integers) |
 | LeetCode | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | cpp | [View Solution](./LeetCode%2FEasy%2F1351-count-negative-numbers-in-a-sorted-matrix) |
 | LeetCode | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | cpp | [View Solution](./LeetCode%2FMedium%2F357-count-numbers-with-unique-digits) |
+| Codeforces | [Crimson Triples](https://codeforces.com/contest/2238/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F2238%2FB) |
 | Codeforces | [Destroying Towers](https://codeforces.com/contest/2237/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F2237%2FA) |
 | LeetCode | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | python3 | [View Solution](./LeetCode%2FMedium%2F29-divide-two-integers) |
 | Codeforces | [Duck Surplus](https://codeforces.com/contest/2237/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces%2FEasy%2F2237%2FC) |
