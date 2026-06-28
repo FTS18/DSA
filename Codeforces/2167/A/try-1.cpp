@@ -8,5 +8,17 @@
  * Link: https://codeforces.com/contest/2167/problem/A
  */
 
-// Solution for Square?
-// Submission link: https://codeforces.com/contest/2167/submission/367138692
+#include <iostream>
+using namespace std;
+int main(){
+    int n;
+    cin>>n;
+    while (n--)
+    {
+        int a,b,c,d;
+        cin>>a>>b>>c>>d;
+        if (a==b && b==c && c==d){
+            cout<<"YES"<<endl;
+        }else{cout<<"NO"<<endl;}
+    }
+}
