@@ -1,5 +1,5 @@
 {
-  "cf_dark_mode": false,
+  "cf_dark_mode": true,
   "darkMode": true,
   "friend_identities_v2": [
     {
@@ -194,21 +194,6 @@
     {
       "accounts": [
         {
-          "handle": "SAJAL_JAINN",
-          "lastFetched": 1782308419470,
-          "platform": "codeforces",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1782308419470,
-      "aliases": [],
-      "displayName": "SAJAL_JAINN",
-      "id": "09029a98-cfd5-43c1-b6f2-da772c5d3c3e",
-      "updatedAt": 1782308419470
-    },
-    {
-      "accounts": [
-        {
           "handle": "gur_13",
           "lastFetched": 1782308419473,
           "platform": "codeforces",
@@ -264,7 +249,88 @@
       "updatedAt": 1782308419478
     }
   ],
+  "notifications_enabled": true,
   "own_codechef_handle": "ananaydubey",
   "own_codeforces_handle": "ananaydubey",
-  "own_username": "ananaydubey"
+  "own_username": "ananaydubey",
+  "sync_history": [
+    {
+      "problems": [
+        "CSES Task 1068",
+        "Crimson Triples",
+        "Another Puzzle from Papyrus",
+        "Annoying the Ghost",
+        "Duck Surplus"
+      ],
+      "problemsSynced": 36,
+      "status": "success",
+      "timestamp": 1782680075664
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782679806569
+    },
+    {
+      "problems": [
+        "Crimson Triples",
+        "Another Puzzle from Papyrus",
+        "Annoying the Ghost",
+        "Duck Surplus",
+        "Destroying Towers"
+      ],
+      "problemsSynced": 29,
+      "status": "success",
+      "timestamp": 1782672336901
+    },
+    {
+      "problems": [
+        "AI Project Development",
+        "Registration System",
+        "Palindrome, Twelve and Two Terms",
+        "Euclid, Sequence and Two Numbers",
+        "Slimes on a Line"
+      ],
+      "problemsSynced": 16,
+      "status": "success",
+      "timestamp": 1782671770237
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782670768893
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782670147383
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782669866579
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782669490072
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782668999563
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782668797502
+    }
+  ]
 }
