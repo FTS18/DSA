@@ -8,5 +8,8 @@
  * Link: https://codeforces.com/contest/4/problem/A
  */
 
-// Solution for Watermelon
-// Submission link: https://codeforces.com/contest/4/submission/348620350
+a=int(input())
+if (a%2==0) and a>2:
+    print("YES")
+else:
+    print("NO")
