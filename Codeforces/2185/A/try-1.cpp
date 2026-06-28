@@ -8,5 +8,19 @@
  * Link: https://codeforces.com/contest/2185/problem/A
  */
 
-// Solution for Perfect Root
-// Submission link: https://codeforces.com/contest/2185/submission/359212292
+#include <iostream>
+using namespace std;
+
+int main() {
+    int t;
+    cin >> t;
+    while (t--) {
+        int n;
+        cin >> n;
+        for (int i = 1; i <= n; i++) {
+            cout << i * i << " ";
+        }
+        cout << "\n";
+    }
+    return 0;
+}
