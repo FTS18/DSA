@@ -9,40 +9,20 @@
  */
 
 #include <iostream>
-#include <vector>
 using namespace std;
-
 int main(){
-    int t;
-    cin >> t;
-
-    while (t--){
-        int n;
-        cin >> n;
-        vector<int> arr(n), a,b,c,d;
-        for(int i = 0; i < n; i++){
-            cin >> arr[i];
-        }
-        for(int i = 0; i < n; i++){
-            if(arr[i] % 6 == 0){
-                a.push_back(arr[i]);
-            }
-            else if(arr[i] % 2 == 0){
-                b.push_back(arr[i]);
-            }
-            else if(arr[i] % 3 == 0){
-                c.push_back(arr[i]);
-            }else{d.push_back(arr[i]);}
-        }
-        for(int i=0;i<a.size();i++){
-            cout<<a[i]<<" ";
-        }for(int i=0;i<b.size();i++){
-            cout<<b[i]<<" ";
-        }for(int i=0;i<d.size();i++){
-            cout<<d[i]<<" ";
-        }for(int i=0;i<c.size();i++){
-            cout<<c[i]<<" ";
-        }
-        cout << endl;
-    }return 0;
+    int t,a,b,c,d,e,f,g,m,s;
+    cin>>t;
+    while(t--){
+        cin>>a>>b>>c>>d>>e>>f>>g;
+        m = a;
+        if(b > m) m = b;
+        if(c > m) m = c;
+        if(d > m) m = d;
+        if(e > m) m = e;
+        if(f > m) m = f;
+        if(g > m) m = g;
+        s = -(a+b+c+d+e+f+g) + m+m;
+        cout << s << endl;
+    }
 }
