@@ -8,5 +8,18 @@
  * Link: https://codeforces.com/contest/2227/problem/A
  */
 
-// Solution for Koshary
-// Submission link: https://codeforces.com/contest/2227/submission/373111485
+#include <iostream>
+using namespace std;
+int main(){
+    int n,a,b;
+    cin>>n;
+    while (n--){
+        cin>>a>>b;
+        if(a%2==1 && b%2==1){
+            cout<<"NO"<<endl;
+        }else{
+            cout<<"YES"<<endl;
+        }
+    }
+    return 0;
+}
