@@ -1,8 +1,152 @@
 [
   {
+    "id": "2049473117",
+    "title": "Pascal's Triangle",
+    "titleSlug": "pascals-triangle",
+    "timestamp": 1782701448000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2047260296",
+    "title": "Adding Spaces to a String",
+    "titleSlug": "adding-spaces-to-a-string",
+    "timestamp": 1782511858000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2047257452",
+    "title": "Count Monobit Integers",
+    "titleSlug": "count-monobit-integers",
+    "timestamp": 1782511280000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2034484886",
+    "title": "Product of Array Except Self",
+    "titleSlug": "product-of-array-except-self",
+    "timestamp": 1781572126000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2033163385",
+    "title": "Count Numbers with Unique Digits",
+    "titleSlug": "count-numbers-with-unique-digits",
+    "timestamp": 1781463403000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2033163159",
+    "title": "Count Numbers with Unique Digits",
+    "titleSlug": "count-numbers-with-unique-digits",
+    "timestamp": 1781463384000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2033158734",
+    "title": "Count Numbers with Unique Digits",
+    "titleSlug": "count-numbers-with-unique-digits",
+    "timestamp": 1781463013000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2032883834",
+    "title": "Minimum Average Difference",
+    "titleSlug": "minimum-average-difference",
+    "timestamp": 1781445864000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2032861897",
+    "title": "Slowest Key",
+    "titleSlug": "slowest-key",
+    "timestamp": 1781444299000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2032847185",
+    "title": "Check Adjacent Digit Differences",
+    "titleSlug": "check-adjacent-digit-differences",
+    "timestamp": 1781443230000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2032226689",
+    "title": "Employees Earning More Than Their Managers",
+    "titleSlug": "employees-earning-more-than-their-managers",
+    "timestamp": 1781396864000,
+    "lang": "mysql",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2032214916",
+    "title": "Exactly One Consecutive Set Bits Pair",
+    "titleSlug": "exactly-one-consecutive-set-bits-pair",
+    "timestamp": 1781393803000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2031276046",
+    "title": "Total Waviness of Numbers in Range I",
+    "titleSlug": "total-waviness-of-numbers-in-range-i",
+    "timestamp": 1781315319000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2031272553",
+    "title": "Check if Array Is Sorted and Rotated",
+    "titleSlug": "check-if-array-is-sorted-and-rotated",
+    "timestamp": 1781314489000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2031266241",
+    "title": "Minimum Element After Replacement With Digit Sum",
+    "titleSlug": "minimum-element-after-replacement-with-digit-sum",
+    "timestamp": 1781312862000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2031263961",
+    "title": "Weighted Word Mapping",
+    "titleSlug": "weighted-word-mapping",
+    "timestamp": 1781312246000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2031258883",
+    "title": "Limit Occurrences in Sorted Array",
+    "titleSlug": "limit-occurrences-in-sorted-array",
+    "timestamp": 1781310841000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2024780310",
+    "title": "Left and Right Sum Differences",
+    "titleSlug": "left-and-right-sum-differences",
+    "timestamp": 1780787137000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
     "title": "CSES Task 1068",
     "titleSlug": "1068",
-    "timestamp": 1782701460265,
+    "timestamp": 1782701575642,
     "statusDisplay": "Accepted",
     "lang": "C++",
     "id": "cses-1068",
