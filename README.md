@@ -16,7 +16,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | **LeetCode** | 16 | [📁 `/LeetCode`](./LeetCode) |
 | **Codeforces** | 33 | [📁 `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 1 | [📁 `/CSES`](./CSES) |
-| **GeeksforGeeks** | 0 | [📁 `History Tracked`](./lamigo_history.md) |
+| **GeeksforGeeks** | 0 | [📁 `/GeeksForGeeks`](./GeeksForGeeks) |
 | **Total Solved** | **50** | [📄 `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
@@ -39,15 +39,15 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 84 | `[███████░░░]` (73.7%) |
-| **Medium** | 28 | `[██░░░░░░░░]` (24.6%) |
-| **Hard** | 2 | `[░░░░░░░░░░]` (1.8%) |
+| **Easy** | 85 | `[███████░░░]` (73.9%) |
+| **Medium** | 28 | `[██░░░░░░░░]` (24.3%) |
+| **Hard** | 2 | `[░░░░░░░░░░]` (1.7%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 62 |
+| Array | 63 |
 | String | 35 |
 | Math | 30 |
 | Hash Table | 23 |
