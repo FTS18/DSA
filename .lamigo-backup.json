@@ -1,6 +1,6 @@
 {
   "cf_dark_mode": true,
-  "darkMode": true,
+  "darkMode": false,
   "friend_identities_v2": [
     {
       "accounts": [
@@ -225,82 +225,68 @@
   "own_username": "ananaydubey",
   "sync_history": [
     {
-      "problems": [
-        "CSES Task 1068",
-        "Crimson Triples",
-        "Another Puzzle from Papyrus",
-        "Annoying the Ghost",
-        "Duck Surplus"
-      ],
-      "problemsSynced": 36,
+      "problems": [],
+      "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782680075664
+      "timestamp": 1782853904026
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782679806569
+      "timestamp": 1782837627001
     },
     {
       "problems": [
-        "Crimson Triples",
-        "Another Puzzle from Papyrus",
-        "Annoying the Ghost",
-        "Duck Surplus",
-        "Destroying Towers"
+        "RemovevomeR"
       ],
-      "problemsSynced": 29,
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1782672336901
+      "timestamp": 1782837092658
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782834135129
     },
     {
       "problems": [
-        "AI Project Development",
-        "Registration System",
-        "Palindrome, Twelve and Two Terms",
-        "Euclid, Sequence and Two Numbers",
-        "Slimes on a Line"
+        "Divide and Conquer"
       ],
-      "problemsSynced": 16,
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1782671770237
+      "timestamp": 1782834074752
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782670768893
+      "timestamp": 1782833796235
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782670147383
+      "timestamp": 1782798804272
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782669866579
+      "timestamp": 1782789100817
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782669490072
+      "timestamp": 1782767503783
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782668999563
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782668797502
+      "timestamp": 1782745901196
     }
   ]
 }
