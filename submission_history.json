@@ -1,8 +1,19 @@
 [
   {
+    "title": "RemovevomeR",
+    "titleSlug": "2241/C",
+    "timestamp": 1782837049000,
+    "statusDisplay": "Accepted",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "id": "380820884",
+    "platform": "codeforces",
+    "difficulty": "Medium",
+    "rating": 0
+  },
+  {
     "title": "CSES Task 1068",
     "titleSlug": "1068",
-    "timestamp": 1782834125566,
+    "timestamp": 1782837070888,
     "statusDisplay": "Accepted",
     "lang": "C++",
     "id": "cses-1068",
