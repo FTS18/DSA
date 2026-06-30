@@ -1,8 +1,19 @@
 [
   {
+    "title": "Divide and Conquer",
+    "titleSlug": "2241/A",
+    "timestamp": 1782834024000,
+    "statusDisplay": "Accepted",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "id": "380787848",
+    "platform": "codeforces",
+    "difficulty": "Easy",
+    "rating": 0
+  },
+  {
     "title": "CSES Task 1068",
     "titleSlug": "1068",
-    "timestamp": 1782833772143,
+    "timestamp": 1782834042163,
     "statusDisplay": "Accepted",
     "lang": "C++",
     "id": "cses-1068",
