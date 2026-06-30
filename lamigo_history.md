@@ -5,6 +5,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
 | 2026-06-30 | Cses | CSES Task 1068 | C++ |
+| 2026-06-30 | Codeforces | Divide and Conquer | C++23 (GCC 14-64, msys2) |
 | 2026-06-29 | Leetcode | Pascal's Triangle | cpp |
 | 2026-06-28 | Codeforces | Crimson Triples | C++23 (GCC 14-64, msys2) |
 | 2026-06-28 | Codeforces | Another Puzzle from Papyrus | C++23 (GCC 14-64, msys2) |
