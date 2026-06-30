@@ -4,7 +4,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-115_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-34_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/Codeforces-35_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-1_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -14,10 +14,10 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
 | **LeetCode** | 115 | [📁 `/LeetCode`](./LeetCode) |
-| **Codeforces** | 34 | [📁 `/Codeforces`](./Codeforces) |
+| **Codeforces** | 35 | [📁 `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 1 | [📁 `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [📁 `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **150** | [📄 `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **151** | [📄 `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -29,7 +29,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | **1400 - 1500** | 0 |
 | **1600 - 1800** | 0 |
 | **1900+** | 0 |
-| **Unrated** | 3 |
+| **Unrated** | 4 |
 
 ## LeetCode Progress Dashboard
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 85 | `[███████░░░]` (73.9%) |
-| **Medium** | 28 | `[██░░░░░░░░]` (24.3%) |
+| **Easy** | 86 | `[███████░░░]` (74.1%) |
+| **Medium** | 28 | `[██░░░░░░░░]` (24.1%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (1.7%) |
 
 ## Top LeetCode Topics
@@ -48,9 +48,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Topic | Solved |
 | :--- | :--- |
 | Array | 63 |
-| String | 35 |
+| String | 36 |
 | Math | 30 |
-| Hash Table | 23 |
+| Hash Table | 24 |
 | Two Pointers | 19 |
 | Sorting | 17 |
 | Binary Search | 13 |
@@ -166,6 +166,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Registration System](https://codeforces.com/contest/4/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/4/C) |
 | LeetCode | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | cpp | [View Solution](./LeetCode/Easy/26-remove-duplicates-from-sorted-array) |
 | LeetCode | [Remove Element](https://leetcode.com/problems/remove-element/) | python3 | [View Solution](./LeetCode/Easy/27-remove-element) |
+| Codeforces | [RemovevomeR](https://codeforces.com/contest/2241/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/C) |
 | LeetCode | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | python3 | [View Solution](./LeetCode/Medium/7-reverse-integer) |
 | LeetCode | [Reverse String](https://leetcode.com/problems/reverse-string/) | cpp | [View Solution](./LeetCode/Easy/344-reverse-string) |
 | LeetCode | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | cpp | [View Solution](./LeetCode/Medium/151-reverse-words-in-a-string) |
