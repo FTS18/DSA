@@ -1,19 +1,8 @@
 [
   {
-    "title": "Divide and Conquer",
-    "titleSlug": "2241/A",
-    "timestamp": 1782834024000,
-    "statusDisplay": "Accepted",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "id": "380787848",
-    "platform": "codeforces",
-    "difficulty": "Easy",
-    "rating": 0
-  },
-  {
     "title": "CSES Task 1068",
     "titleSlug": "1068",
-    "timestamp": 1782834042163,
+    "timestamp": 1782834125566,
     "statusDisplay": "Accepted",
     "lang": "C++",
     "id": "cses-1068",
@@ -21,6 +10,17 @@
     "difficulty": "Unknown",
     "rating": 0,
     "code": "#include <bits/stdc++.h>\r\nusing namespace std;\r\n\r\nvoid solve() {\r\n    long long n;\r\n    cin>>n;\r\n    while(n>1){\r\n        cout<<n<<\" \";\r\n        n=(n%2==0)?n/2:3*n+1;\r\n    }\r\n    cout << n << \"\\n\";\r\n}\r\n\r\nint main() {\r\n    ios_base::sync_with_stdio(false);\r\n    cin.tie(NULL);\r\n    solve();\r\n    return 0;\r\n}"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "380787848",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 0,
+    "statusDisplay": "Accepted",
+    "timestamp": 1782834024000,
+    "title": "Divide and Conquer",
+    "titleSlug": "2241/A"
   },
   {
     "id": "2049473117",
