@@ -1,6 +1,6 @@
 {
   "cf_dark_mode": true,
-  "darkMode": true,
+  "darkMode": false,
   "friend_identities_v2": [
     {
       "accounts": [
@@ -225,6 +225,14 @@
   "own_username": "ananaydubey",
   "sync_history": [
     {
+      "problems": [
+        "Good times Good times"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1782965704183
+    },
+    {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
@@ -281,12 +289,6 @@
       "problemsSynced": 0,
       "status": "success",
       "timestamp": 1782767503783
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782745901196
     }
   ]
 }
