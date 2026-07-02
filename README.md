@@ -3,8 +3,8 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-115_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-35_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/LeetCode-116_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/Codeforces-36_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-1_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 115 | [📁 `/LeetCode`](./LeetCode) |
-| **Codeforces** | 35 | [📁 `/Codeforces`](./Codeforces) |
-| **CSES Problemset** | 1 | [📁 `/CSES`](./CSES) |
-| **GeeksforGeeks** | 0 | [📁 `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **151** | [📄 `submission_history.json`](./submission_history.json) |
+| **LeetCode** | 116 | [ `/LeetCode`](./LeetCode) |
+| **Codeforces** | 36 | [ `/Codeforces`](./Codeforces) |
+| **CSES Problemset** | 1 | [ `/CSES`](./CSES) |
+| **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
+| **Total Solved** | **153** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -29,7 +29,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | **1400 - 1500** | 0 |
 | **1600 - 1800** | 0 |
 | **1900+** | 0 |
-| **Unrated** | 4 |
+| **Unrated** | 5 |
 
 ## LeetCode Progress Dashboard
 
@@ -122,6 +122,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Furthest Point From Origin](https://leetcode.com/problems/furthest-point-from-origin/) | cpp | [View Solution](./LeetCode/Easy/2833-furthest-point-from-origin) |
 | Codeforces | [Games on the Train](https://codeforces.com/contest/2236/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/A) |
 | LeetCode | [Generate Tag for Video Caption](https://leetcode.com/problems/generate-tag-for-video-caption/) | python3 | [View Solution](./LeetCode/Easy/3582-generate-tag-for-video-caption) |
+| Codeforces | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/B) |
 | LeetCode | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | cpp | [View Solution](./LeetCode/Easy/374-guess-number-higher-or-lower) |
 | LeetCode | [Happy Number](https://leetcode.com/problems/happy-number/) | cpp | [View Solution](./LeetCode/Easy/202-happy-number) |
 | Codeforces | [Koshary](https://codeforces.com/contest/2227/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2227/A) |
@@ -138,6 +139,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | cpp | [View Solution](./LeetCode/Easy/1572-matrix-diagonal-sum) |
 | LeetCode | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | cpp | [View Solution](./LeetCode/Easy/485-max-consecutive-ones) |
 | LeetCode | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) | cpp | [View Solution](./LeetCode/Easy/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| LeetCode | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | cpp | [View Solution](./LeetCode/Unknown/maximum-number-of-balloons) |
 | LeetCode | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | cpp | [View Solution](./LeetCode/Hard/4-median-of-two-sorted-arrays) |
 | LeetCode | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | cpp | [View Solution](./LeetCode/Easy/88-merge-sorted-array) |
 | LeetCode | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | cpp | [View Solution](./LeetCode/Easy/1768-merge-strings-alternately) |
