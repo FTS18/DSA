@@ -1,6 +1,6 @@
 {
   "cf_dark_mode": true,
-  "darkMode": false,
+  "darkMode": true,
   "friend_identities_v2": [
     {
       "accounts": [
@@ -217,6 +217,21 @@
       "displayName": "keshav",
       "id": "b0ab2cf7-b6ba-43d2-9441-e58d44bef5c1",
       "updatedAt": 1782308419478
+    },
+    {
+      "accounts": [
+        {
+          "handle": "manan_160408",
+          "lastFetched": 1783494105014,
+          "platform": "leetcode",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1783494105014,
+      "aliases": [],
+      "displayName": "Manan",
+      "id": "11d87210-71e1-4859-afa7-ea5cbda63987",
+      "updatedAt": 1783494105014
     }
   ],
   "notifications_enabled": true,
@@ -228,21 +243,25 @@
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782972309131
-    },
-    {
-      "problems": [
-        "Good times Good times"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1782965704183
+      "timestamp": 1783314710151
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1782853904026
+      "timestamp": 1783087092751
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782981426833
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1782981413406
     },
     {
       "problems": [],
@@ -283,12 +302,6 @@
       "problemsSynced": 0,
       "status": "success",
       "timestamp": 1782798804272
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782789100817
     }
   ]
 }
