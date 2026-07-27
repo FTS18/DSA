@@ -3,8 +3,8 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-118_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-40_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/LeetCode-119_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/Codeforces-41_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -13,18 +13,18 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 118 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 40 | [ `/Codeforces`](./Codeforces) |
+| **LeetCode** | 119 | [ `/LeetCode`](./LeetCode) |
+| **Codeforces** | 41 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **158** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **160** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
 | Rating Bracket | Problems Solved |
 | :--- | :---: |
 | **<= 900** | 28 |
-| **1000 - 1100** | 5 |
+| **1000 - 1100** | 6 |
 | **1200 - 1300** | 2 |
 | **1400 - 1500** | 0 |
 | **1600 - 1800** | 0 |
@@ -39,18 +39,18 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 89 | `[███████░░░]` (72.4%) |
-| **Medium** | 32 | `[███░░░░░░░]` (26.0%) |
+| **Easy** | 91 | `[███████░░░]` (72.2%) |
+| **Medium** | 33 | `[███░░░░░░░]` (26.2%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (1.6%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 65 |
-| String | 37 |
+| Array | 67 |
+| String | 38 |
 | Math | 32 |
-| Hash Table | 25 |
+| Hash Table | 26 |
 | Two Pointers | 19 |
 | Sorting | 17 |
 | Binary Search | 14 |
@@ -155,6 +155,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | cpp | [View Solution](./LeetCode/Unknown/move-zeroes) |
 | Codeforces | [Mr. Perfectly Fine](https://codeforces.com/contest/1829/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/C) |
 | LeetCode | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | python3 | [View Solution](./LeetCode/Unknown/multiply-strings) |
+| LeetCode | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | cpp | [View Solution](./LeetCode/Easy/496-next-greater-element-i) |
 | Codeforces | [Omsk Programmers](https://codeforces.com/contest/2236/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/C) |
 | LeetCode | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | python3 | [View Solution](./LeetCode/Unknown/palindrome-number) |
 | Codeforces | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2234/B) |
@@ -201,6 +202,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Stone Game](https://leetcode.com/problems/stone-game/) | cpp | [View Solution](./LeetCode/Unknown/stone-game) |
 | LeetCode | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | cpp | [View Solution](./LeetCode/Unknown/strictly-palindromic-number) |
 | LeetCode | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-integers-with-maximum-digit-range) |
+| Codeforces | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1913/B) |
 | Codeforces | [Target Practice](https://codeforces.com/contest/1873/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1873/C) |
 | Codeforces | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/B) |
 | Codeforces | [The 67th 6-7 Integer Problem](https://codeforces.com/contest/2218/problem/B) | C++17 (GCC 7-32) | [View Solution](./Codeforces/2218/B) |
