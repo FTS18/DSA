@@ -1,6 +1,17 @@
 [
   {
     "difficulty": "Easy",
+    "id": "384671037",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1785261581000,
+    "title": "Buttons",
+    "titleSlug": "1858/A"
+  },
+  {
+    "difficulty": "Easy",
     "id": "384617932",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
@@ -106,14 +117,11 @@
     "titleSlug": "sum-of-integers-with-maximum-digit-range"
   },
   {
-    "title": "Buttons",
-    "titleSlug": "1858/A",
-    "timestamp": 1785261581000,
-    "statusDisplay": "Accepted",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "id": "384671037",
-    "platform": "codeforces",
-    "difficulty": "Easy",
-    "rating": 800
+    "id": "2085293497",
+    "title": "Find Unique Binary String",
+    "titleSlug": "find-unique-binary-string",
+    "timestamp": 1785267014000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
   }
 ]
