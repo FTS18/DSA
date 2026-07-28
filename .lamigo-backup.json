@@ -89,8 +89,14 @@
     {
       "accounts": [
         {
+          "handle": "sambhav-jain",
+          "lastFetched": 1785233401749,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
           "handle": "SambhavJain",
-          "lastFetched": 1782308419448,
+          "lastFetched": 1785233401749,
           "platform": "codeforces",
           "status": "active"
         }
@@ -99,7 +105,7 @@
       "aliases": [],
       "displayName": "Sambhav Jain",
       "id": "0c039060-895d-40cb-bba6-c40f14e2f880",
-      "updatedAt": 1782308419448
+      "updatedAt": 1785233401749
     },
     {
       "accounts": [
