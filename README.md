@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-5_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-6_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-7_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 5 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 6 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 7 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **12** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **13** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -71,6 +71,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1877/A) |
 | LeetCode | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | cpp | [View Solution](./LeetCode/Easy/1464-maximum-product-of-two-elements-in-an-array) |
 | LeetCode | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | cpp | [View Solution](./LeetCode/Easy/496-next-greater-element-i) |
+| LeetCode | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | cpp | [View Solution](./LeetCode/Medium/852-peak-index-in-a-mountain-array) |
 | LeetCode | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | cpp | [View Solution](./LeetCode/Easy/3982-sum-of-integers-with-maximum-digit-range) |
 | Codeforces | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1913/B) |
 | Codeforces | [Target Practice](https://codeforces.com/contest/1873/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1873/C) |
