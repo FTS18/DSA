@@ -1,5 +1,13 @@
 [
   {
+    "id": "2085293497",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1785267014000,
+    "title": "Find Unique Binary String",
+    "titleSlug": "find-unique-binary-string"
+  },
+  {
     "difficulty": "Easy",
     "id": "384671037",
     "lang": "C++23 (GCC 14-64, msys2)",
@@ -117,10 +125,10 @@
     "titleSlug": "sum-of-integers-with-maximum-digit-range"
   },
   {
-    "id": "2085293497",
-    "title": "Find Unique Binary String",
-    "titleSlug": "find-unique-binary-string",
-    "timestamp": 1785267014000,
+    "id": "2085352221",
+    "title": "Peak Index in a Mountain Array",
+    "titleSlug": "peak-index-in-a-mountain-array",
+    "timestamp": 1785272902000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
