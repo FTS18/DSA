@@ -164,8 +164,14 @@
     {
       "accounts": [
         {
+          "handle": "gurmeharsingh1313",
+          "lastFetched": 1785233336293,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
           "handle": "gur_13",
-          "lastFetched": 1782308419473,
+          "lastFetched": 1785233336293,
           "platform": "codeforces",
           "status": "active"
         }
@@ -174,7 +180,7 @@
       "aliases": [],
       "displayName": "gur_13",
       "id": "4f0ac4f0-85bd-44d3-9fc6-06eaf1355e5b",
-      "updatedAt": 1782308419473
+      "updatedAt": 1785233336294
     },
     {
       "accounts": [
@@ -243,6 +249,54 @@
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
+      "timestamp": 1785232500324
+    },
+    {
+      "problems": [
+        "Swap and Delete"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1785185396488
+    },
+    {
+      "problems": [
+        "Next Greater Element I",
+        "Goals of Victory"
+      ],
+      "problemsSynced": 2,
+      "status": "success",
+      "timestamp": 1785182349874
+    },
+    {
+      "problems": [
+        "Find First and Last Position of Element in Sorted Array",
+        "Target Practice"
+      ],
+      "problemsSynced": 2,
+      "status": "success",
+      "timestamp": 1785157738536
+    },
+    {
+      "problems": [
+        "Who Watches the Watchpig?"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1784218539801
+    },
+    {
+      "problems": [
+        "Delete and Concatenate"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1784215443216
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
       "timestamp": 1783314710151
     },
     {
@@ -262,46 +316,6 @@
       "problemsSynced": 0,
       "status": "success",
       "timestamp": 1782981413406
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782837627001
-    },
-    {
-      "problems": [
-        "RemovevomeR"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1782837092658
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782834135129
-    },
-    {
-      "problems": [
-        "Divide and Conquer"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1782834074752
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782833796235
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782798804272
     }
   ]
 }
