@@ -1,5 +1,13 @@
 [
   {
+    "id": "2084563344",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1785232185000,
+    "title": "Maximum Product of Two Elements in an Array",
+    "titleSlug": "maximum-product-of-two-elements-in-an-array"
+  },
+  {
     "difficulty": "Easy",
     "id": "384564552",
     "lang": "C++23 (GCC 14-64, msys2)",
@@ -79,10 +87,10 @@
     "titleSlug": "sum-of-integers-with-maximum-digit-range"
   },
   {
-    "id": "2084563344",
+    "id": "2084570504",
     "title": "Maximum Product of Two Elements in an Array",
     "titleSlug": "maximum-product-of-two-elements-in-an-array",
-    "timestamp": 1785232185000,
+    "timestamp": 1785232511000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
