@@ -1,24 +1,5 @@
 [
   {
-    "id": "2085293497",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785267014000,
-    "title": "Find Unique Binary String",
-    "titleSlug": "find-unique-binary-string"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "384671037",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785261581000,
-    "title": "Buttons",
-    "titleSlug": "1858/A"
-  },
-  {
     "difficulty": "Easy",
     "id": "384617932",
     "lang": "C++23 (GCC 14-64, msys2)",
@@ -125,11 +106,1792 @@
     "titleSlug": "sum-of-integers-with-maximum-digit-range"
   },
   {
-    "id": "2085352221",
-    "title": "Peak Index in a Mountain Array",
-    "titleSlug": "peak-index-in-a-mountain-array",
-    "timestamp": 1785272902000,
+    "difficulty": "Easy",
+    "id": "380856096",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 0,
+    "statusDisplay": "Accepted",
+    "timestamp": 1782870190000,
+    "title": "Good times Good times",
+    "titleSlug": "2241/B"
+  },
+  {
+    "difficulty": "Medium",
+    "id": "380820884",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 0,
+    "statusDisplay": "Accepted",
+    "timestamp": 1782837049000,
+    "title": "RemovevomeR",
+    "titleSlug": "2241/C"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "380787848",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 0,
+    "statusDisplay": "Accepted",
+    "timestamp": 1782834024000,
+    "title": "Divide and Conquer",
+    "titleSlug": "2241/A"
+  },
+  {
+    "id": "2050795440",
     "lang": "cpp",
-    "statusDisplay": "Accepted"
+    "statusDisplay": "Accepted",
+    "timestamp": 1782798782000,
+    "title": "Maximum Number of Balloons",
+    "titleSlug": "maximum-number-of-balloons"
+  },
+  {
+    "id": "2049473117",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1782701448000,
+    "title": "Pascal's Triangle",
+    "titleSlug": "pascals-triangle"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "380512872",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 900,
+    "statusDisplay": "Accepted",
+    "timestamp": 1782663835000,
+    "title": "Crimson Triples",
+    "titleSlug": "2238/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "380487331",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1782659275000,
+    "title": "Another Puzzle from Papyrus",
+    "titleSlug": "2238/A"
+  },
+  {
+    "id": "2047260296",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1782511858000,
+    "title": "Adding Spaces to a String",
+    "titleSlug": "adding-spaces-to-a-string"
+  },
+  {
+    "id": "2047257452",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1782511280000,
+    "title": "Count Monobit Integers",
+    "titleSlug": "count-monobit-integers"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "379405893",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 1000,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781799519000,
+    "title": "Annoying the Ghost",
+    "titleSlug": "2237/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "379398835",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 1000,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781798078000,
+    "title": "Duck Surplus",
+    "titleSlug": "2237/C"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "379378800",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781794931000,
+    "title": "Destroying Towers",
+    "titleSlug": "2237/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "379169699",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781634694000,
+    "title": "Anton and Danik",
+    "titleSlug": "734/A"
+  },
+  {
+    "id": "2034484886",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781572126000,
+    "title": "Product of Array Except Self",
+    "titleSlug": "product-of-array-except-self"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "379045206",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781547454000,
+    "title": "A Number Between Two Others",
+    "titleSlug": "2225/A"
+  },
+  {
+    "id": "2033163385",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781463403000,
+    "title": "Count Numbers with Unique Digits",
+    "titleSlug": "count-numbers-with-unique-digits"
+  },
+  {
+    "id": "2033163159",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781463384000,
+    "title": "Count Numbers with Unique Digits",
+    "titleSlug": "count-numbers-with-unique-digits"
+  },
+  {
+    "id": "2033158734",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781463013000,
+    "title": "Count Numbers with Unique Digits",
+    "titleSlug": "count-numbers-with-unique-digits"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378891445",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 1200,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781460963000,
+    "title": "Chewbaсca and Number",
+    "titleSlug": "514/A"
+  },
+  {
+    "id": "2032883834",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781445864000,
+    "title": "Minimum Average Difference",
+    "titleSlug": "minimum-average-difference"
+  },
+  {
+    "id": "2032861897",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781444299000,
+    "title": "Slowest Key",
+    "titleSlug": "slowest-key"
+  },
+  {
+    "id": "2032847185",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781443230000,
+    "title": "Check Adjacent Digit Differences",
+    "titleSlug": "check-adjacent-digit-differences"
+  },
+  {
+    "id": "2032226689",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781396864000,
+    "title": "Employees Earning More Than Their Managers",
+    "titleSlug": "employees-earning-more-than-their-managers"
+  },
+  {
+    "id": "2032214916",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781393803000,
+    "title": "Exactly One Consecutive Set Bits Pair",
+    "titleSlug": "exactly-one-consecutive-set-bits-pair"
+  },
+  {
+    "id": "2031276046",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781315319000,
+    "title": "Total Waviness of Numbers in Range I",
+    "titleSlug": "total-waviness-of-numbers-in-range-i"
+  },
+  {
+    "id": "2031272553",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781314489000,
+    "title": "Check if Array Is Sorted and Rotated",
+    "titleSlug": "check-if-array-is-sorted-and-rotated"
+  },
+  {
+    "id": "2031266241",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781312862000,
+    "title": "Minimum Element After Replacement With Digit Sum",
+    "titleSlug": "minimum-element-after-replacement-with-digit-sum"
+  },
+  {
+    "id": "2031263961",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781312246000,
+    "title": "Weighted Word Mapping",
+    "titleSlug": "weighted-word-mapping"
+  },
+  {
+    "id": "2031258883",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1781310841000,
+    "title": "Limit Occurrences in Sorted Array",
+    "titleSlug": "limit-occurrences-in-sorted-array"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378432067",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 1000,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781283421000,
+    "title": "Omsk Programmers",
+    "titleSlug": "2236/C"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378396377",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781279409000,
+    "title": "Tatar TV Show",
+    "titleSlug": "2236/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378354058",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781276417000,
+    "title": "Games on the Train",
+    "titleSlug": "2236/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378132784",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781132784000,
+    "title": "Eating Game",
+    "titleSlug": "2200/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378132557",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781132201000,
+    "title": "Construct an Array",
+    "titleSlug": "2231/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378088827",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781097620000,
+    "title": "Mr. Perfectly Fine",
+    "titleSlug": "1829/C"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378088207",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781097268000,
+    "title": "Mr. Perfectly Fine",
+    "titleSlug": "1829/C"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378081961",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781093777000,
+    "title": "Love Story",
+    "titleSlug": "1829/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378080707",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781093061000,
+    "title": "Blank Space",
+    "titleSlug": "1829/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "378026958",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 1100,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781060719000,
+    "title": "Erase First or Second Letter",
+    "titleSlug": "1917/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "377955154",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781018400000,
+    "title": "AI Project Development",
+    "titleSlug": "2233/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "377953178",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1781018227000,
+    "title": "AI Project Development",
+    "titleSlug": "2233/A"
+  },
+  {
+    "difficulty": "Medium",
+    "id": "377712186",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 1300,
+    "statusDisplay": "Accepted",
+    "timestamp": 1780879750000,
+    "title": "Registration System",
+    "titleSlug": "4/C"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "377685413",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1780850956000,
+    "title": "Palindrome, Twelve and Two Terms",
+    "titleSlug": "2234/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "377671901",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1780848363000,
+    "title": "Euclid, Sequence and Two Numbers",
+    "titleSlug": "2234/A"
+  },
+  {
+    "id": "2024780310",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1780787137000,
+    "title": "Left and Right Sum Differences",
+    "titleSlug": "left-and-right-sum-differences"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "377509641",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1780754414000,
+    "title": "Slimes on a Line",
+    "titleSlug": "2229/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "375546222",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 1100,
+    "statusDisplay": "Accepted",
+    "timestamp": 1779380769000,
+    "title": "Another Sorting Problem",
+    "titleSlug": "2231/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "373762332",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1778099737000,
+    "title": "Zhily and Array Operating",
+    "titleSlug": "2224/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "373156806",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1777567907000,
+    "title": "Party Monster",
+    "titleSlug": "2227/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "373151598",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1777566888000,
+    "title": "Snowfall",
+    "titleSlug": "2227/C"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "373111485",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1777561777000,
+    "title": "Koshary",
+    "titleSlug": "2227/A"
+  },
+  {
+    "id": "1973944842",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1775766856000,
+    "title": "Best Time to Buy and Sell Stock",
+    "titleSlug": "best-time-to-buy-and-sell-stock"
+  },
+  {
+    "id": "1972860739",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1775670468000,
+    "title": "Single Element in a Sorted Array",
+    "titleSlug": "single-element-in-a-sorted-array"
+  },
+  {
+    "id": "1972814722",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1775668040000,
+    "title": "Check Balanced String",
+    "titleSlug": "check-balanced-string"
+  },
+  {
+    "id": "1972779658",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1775666154000,
+    "title": "Score of a String",
+    "titleSlug": "score-of-a-string"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "370102795",
+    "lang": "C++17 (GCC 7-32)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1775565474000,
+    "title": "The 67th 6-7 Integer Problem",
+    "titleSlug": "2218/B"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "370100206",
+    "lang": "C++17 (GCC 7-32)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1775564157000,
+    "title": "The 67th Integer Problem",
+    "titleSlug": "2218/A"
+  },
+  {
+    "id": "1970925786",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1775502820000,
+    "title": "Furthest Point From Origin",
+    "titleSlug": "furthest-point-from-origin"
+  },
+  {
+    "id": "1970906646",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1775501360000,
+    "title": "Robot Return to Origin",
+    "titleSlug": "robot-return-to-origin"
+  },
+  {
+    "id": "1952293726",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1773852316000,
+    "title": "Final Value of Variable After Performing Operations",
+    "titleSlug": "final-value-of-variable-after-performing-operations"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "367138692",
+    "lang": "C++17 (GCC 7-32)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1773767778000,
+    "title": "Square?",
+    "titleSlug": "2167/A"
+  },
+  {
+    "id": "1915070811",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770750558000,
+    "title": "Can Place Flowers",
+    "titleSlug": "can-place-flowers"
+  },
+  {
+    "id": "1913226539",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770623035000,
+    "title": "Search a 2D Matrix",
+    "titleSlug": "search-a-2d-matrix"
+  },
+  {
+    "id": "1912789188",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770577742000,
+    "title": "Separate the Digits in an Array",
+    "titleSlug": "separate-the-digits-in-an-array"
+  },
+  {
+    "id": "1912788990",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770577727000,
+    "title": "Separate the Digits in an Array",
+    "titleSlug": "separate-the-digits-in-an-array"
+  },
+  {
+    "id": "1911640934",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770492422000,
+    "title": "Count Integers With Even Digit Sum",
+    "titleSlug": "count-integers-with-even-digit-sum"
+  },
+  {
+    "id": "1910670172",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770408078000,
+    "title": "Count Integers With Even Digit Sum",
+    "titleSlug": "count-integers-with-even-digit-sum"
+  },
+  {
+    "id": "1910654478",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770406635000,
+    "title": "Alternating Digit Sum",
+    "titleSlug": "alternating-digit-sum"
+  },
+  {
+    "id": "1910632065",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770404801000,
+    "title": "Happy Number",
+    "titleSlug": "happy-number"
+  },
+  {
+    "id": "1909498622",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770316924000,
+    "title": "Top K Frequent Elements",
+    "titleSlug": "top-k-frequent-elements"
+  },
+  {
+    "id": "1908404598",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770235098000,
+    "title": "Top K Frequent Elements",
+    "titleSlug": "top-k-frequent-elements"
+  },
+  {
+    "id": "1908397481",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770234494000,
+    "title": "Maximum Count of Positive Integer and Negative Integer",
+    "titleSlug": "maximum-count-of-positive-integer-and-negative-integer"
+  },
+  {
+    "id": "1907217956",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770148871000,
+    "title": "Binary Search",
+    "titleSlug": "binary-search"
+  },
+  {
+    "id": "1907217843",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770148863000,
+    "title": "Binary Search",
+    "titleSlug": "binary-search"
+  },
+  {
+    "id": "1907187377",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770146557000,
+    "title": "First Unique Character in a String",
+    "titleSlug": "first-unique-character-in-a-string"
+  },
+  {
+    "id": "1907178117",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770145942000,
+    "title": "Find Resultant Array After Removing Anagrams",
+    "titleSlug": "find-resultant-array-after-removing-anagrams"
+  },
+  {
+    "id": "1907160257",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770144833000,
+    "title": "Guess Number Higher or Lower",
+    "titleSlug": "guess-number-higher-or-lower"
+  },
+  {
+    "id": "1907150163",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770144259000,
+    "title": "Merge Strings Alternately",
+    "titleSlug": "merge-strings-alternately"
+  },
+  {
+    "id": "1907124310",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770143005000,
+    "title": "Count Elements With Maximum Frequency",
+    "titleSlug": "count-elements-with-maximum-frequency"
+  },
+  {
+    "id": "1907025055",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770139062000,
+    "title": "Rotate String",
+    "titleSlug": "rotate-string"
+  },
+  {
+    "id": "1907000333",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770138117000,
+    "title": "Most Frequent Even Element",
+    "titleSlug": "most-frequent-even-element"
+  },
+  {
+    "id": "1906947677",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770136024000,
+    "title": "Sort Characters By Frequency",
+    "titleSlug": "sort-characters-by-frequency"
+  },
+  {
+    "id": "1906450121",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770107009000,
+    "title": "Guess Number Higher or Lower",
+    "titleSlug": "guess-number-higher-or-lower"
+  },
+  {
+    "id": "1906449497",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770106964000,
+    "title": "Guess Number Higher or Lower",
+    "titleSlug": "guess-number-higher-or-lower"
+  },
+  {
+    "id": "1905307990",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770027053000,
+    "title": "Find the XOR of Numbers Which Appear Twice",
+    "titleSlug": "find-the-xor-of-numbers-which-appear-twice"
+  },
+  {
+    "id": "1905303979",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770026773000,
+    "title": "Single Number III",
+    "titleSlug": "single-number-iii"
+  },
+  {
+    "id": "1905235259",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770022014000,
+    "title": "Minimum Number of Steps to Make Two Strings Anagram",
+    "titleSlug": "minimum-number-of-steps-to-make-two-strings-anagram"
+  },
+  {
+    "id": "1905235148",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770022007000,
+    "title": "Minimum Number of Steps to Make Two Strings Anagram",
+    "titleSlug": "minimum-number-of-steps-to-make-two-strings-anagram"
+  },
+  {
+    "id": "1905233163",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770021862000,
+    "title": "Minimum Number of Steps to Make Two Strings Anagram",
+    "titleSlug": "minimum-number-of-steps-to-make-two-strings-anagram"
+  },
+  {
+    "id": "1905218874",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1770020771000,
+    "title": "Valid Anagram",
+    "titleSlug": "valid-anagram"
+  },
+  {
+    "id": "1901334838",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769714852000,
+    "title": "Kth Largest Element in an Array",
+    "titleSlug": "kth-largest-element-in-an-array"
+  },
+  {
+    "id": "1901183507",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769706579000,
+    "title": "Rotate Array",
+    "titleSlug": "rotate-array"
+  },
+  {
+    "id": "1900221244",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769628807000,
+    "title": "Split the Array",
+    "titleSlug": "split-the-array"
+  },
+  {
+    "id": "1900221131",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769628799000,
+    "title": "Split the Array",
+    "titleSlug": "split-the-array"
+  },
+  {
+    "id": "1900218576",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769628611000,
+    "title": "Split the Array",
+    "titleSlug": "split-the-array"
+  },
+  {
+    "id": "1900218448",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769628601000,
+    "title": "Split the Array",
+    "titleSlug": "split-the-array"
+  },
+  {
+    "id": "1899747288",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769603543000,
+    "title": "Multiply Strings",
+    "titleSlug": "multiply-strings"
+  },
+  {
+    "id": "1899722128",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769601518000,
+    "title": "Length of the Longest Alphabetical Continuous Substring",
+    "titleSlug": "length-of-the-longest-alphabetical-continuous-substring"
+  },
+  {
+    "id": "1899721702",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769601482000,
+    "title": "Length of the Longest Alphabetical Continuous Substring",
+    "titleSlug": "length-of-the-longest-alphabetical-continuous-substring"
+  },
+  {
+    "id": "1899694094",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769599137000,
+    "title": "Largest 3-Same-Digit Number in String",
+    "titleSlug": "largest-3-same-digit-number-in-string"
+  },
+  {
+    "id": "1899653854",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769595952000,
+    "title": "Shuffle String",
+    "titleSlug": "shuffle-string"
+  },
+  {
+    "id": "1899430904",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769580587000,
+    "title": "Length of Last Word",
+    "titleSlug": "length-of-last-word"
+  },
+  {
+    "id": "1899011393",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769539116000,
+    "title": "Reverse Words in a String III",
+    "titleSlug": "reverse-words-in-a-string-iii"
+  },
+  {
+    "id": "1898993465",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769538236000,
+    "title": "Reverse Words in a String",
+    "titleSlug": "reverse-words-in-a-string"
+  },
+  {
+    "id": "1898959907",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769536787000,
+    "title": "To Lower Case",
+    "titleSlug": "to-lower-case"
+  },
+  {
+    "id": "1898956432",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769536639000,
+    "title": "Reverse String",
+    "titleSlug": "reverse-string"
+  },
+  {
+    "id": "1898707085",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769525673000,
+    "title": "Largest Odd Number in String",
+    "titleSlug": "largest-odd-number-in-string"
+  },
+  {
+    "id": "1898677280",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769524070000,
+    "title": "Valid Palindrome",
+    "titleSlug": "valid-palindrome"
+  },
+  {
+    "id": "1898677034",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769524058000,
+    "title": "Valid Palindrome",
+    "titleSlug": "valid-palindrome"
+  },
+  {
+    "id": "1898635709",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769521899000,
+    "title": "Valid Boomerang",
+    "titleSlug": "valid-boomerang"
+  },
+  {
+    "id": "1898599581",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769519881000,
+    "title": "Minimum Time Difference",
+    "titleSlug": "minimum-time-difference"
+  },
+  {
+    "id": "1895829507",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769299126000,
+    "title": "Unique Number of Occurrences",
+    "titleSlug": "unique-number-of-occurrences"
+  },
+  {
+    "id": "1895829204",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769299075000,
+    "title": "Unique Number of Occurrences",
+    "titleSlug": "unique-number-of-occurrences"
+  },
+  {
+    "id": "1895823640",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769298197000,
+    "title": "First Bad Version",
+    "titleSlug": "first-bad-version"
+  },
+  {
+    "id": "1895823527",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769298181000,
+    "title": "First Bad Version",
+    "titleSlug": "first-bad-version"
+  },
+  {
+    "id": "1895823487",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769298173000,
+    "title": "First Bad Version",
+    "titleSlug": "first-bad-version"
+  },
+  {
+    "id": "1895815105",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769296870000,
+    "title": "Search Insert Position",
+    "titleSlug": "search-insert-position"
+  },
+  {
+    "id": "1895808239",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769295828000,
+    "title": "Find the Difference",
+    "titleSlug": "find-the-difference"
+  },
+  {
+    "id": "1895808156",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769295816000,
+    "title": "Find the Difference",
+    "titleSlug": "find-the-difference"
+  },
+  {
+    "id": "1895804219",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769295218000,
+    "title": "Stone Game",
+    "titleSlug": "stone-game"
+  },
+  {
+    "id": "1895803218",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769295069000,
+    "title": "Strictly Palindromic Number",
+    "titleSlug": "strictly-palindromic-number"
+  },
+  {
+    "id": "1895797209",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769294224000,
+    "title": "Majority Element II",
+    "titleSlug": "majority-element-ii"
+  },
+  {
+    "id": "1895797134",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769294212000,
+    "title": "Majority Element II",
+    "titleSlug": "majority-element-ii"
+  },
+  {
+    "id": "1895765837",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769289853000,
+    "title": "Find All Numbers Disappeared in an Array",
+    "titleSlug": "find-all-numbers-disappeared-in-an-array"
+  },
+  {
+    "id": "1895765738",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769289841000,
+    "title": "Find All Numbers Disappeared in an Array",
+    "titleSlug": "find-all-numbers-disappeared-in-an-array"
+  },
+  {
+    "id": "1895765658",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769289832000,
+    "title": "Find All Numbers Disappeared in an Array",
+    "titleSlug": "find-all-numbers-disappeared-in-an-array"
+  },
+  {
+    "id": "1895765519",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769289815000,
+    "title": "Find All Numbers Disappeared in an Array",
+    "titleSlug": "find-all-numbers-disappeared-in-an-array"
+  },
+  {
+    "id": "1895755395",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769288543000,
+    "title": "First Missing Positive",
+    "titleSlug": "first-missing-positive"
+  },
+  {
+    "id": "1895755314",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769288533000,
+    "title": "First Missing Positive",
+    "titleSlug": "first-missing-positive"
+  },
+  {
+    "id": "1895754845",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769288473000,
+    "title": "First Missing Positive",
+    "titleSlug": "first-missing-positive"
+  },
+  {
+    "id": "1895754761",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769288462000,
+    "title": "First Missing Positive",
+    "titleSlug": "first-missing-positive"
+  },
+  {
+    "id": "1895754714",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769288454000,
+    "title": "First Missing Positive",
+    "titleSlug": "first-missing-positive"
+  },
+  {
+    "id": "1895748586",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769287742000,
+    "title": "Majority Element",
+    "titleSlug": "majority-element"
+  },
+  {
+    "id": "1895748023",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769287679000,
+    "title": "Majority Element",
+    "titleSlug": "majority-element"
+  },
+  {
+    "id": "1895741583",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769286955000,
+    "title": "Single Number II",
+    "titleSlug": "single-number-ii"
+  },
+  {
+    "id": "1895741147",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769286911000,
+    "title": "Single Number II",
+    "titleSlug": "single-number-ii"
+  },
+  {
+    "id": "1895741079",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769286904000,
+    "title": "Single Number II",
+    "titleSlug": "single-number-ii"
+  },
+  {
+    "id": "1893731558",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769115801000,
+    "title": "Triangle Judgement",
+    "titleSlug": "triangle-judgement"
+  },
+  {
+    "id": "1893731464",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769115788000,
+    "title": "Triangle Judgement",
+    "titleSlug": "triangle-judgement"
+  },
+  {
+    "id": "1893725680",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769115050000,
+    "title": "Median of Two Sorted Arrays",
+    "titleSlug": "median-of-two-sorted-arrays"
+  },
+  {
+    "id": "1893725378",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769115011000,
+    "title": "Transpose Matrix",
+    "titleSlug": "transpose-matrix"
+  },
+  {
+    "id": "1893707137",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769112922000,
+    "title": "Power of Four",
+    "titleSlug": "power-of-four"
+  },
+  {
+    "id": "1893706714",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769112881000,
+    "title": "Power of Three",
+    "titleSlug": "power-of-three"
+  },
+  {
+    "id": "1893706623",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769112871000,
+    "title": "Power of Three",
+    "titleSlug": "power-of-three"
+  },
+  {
+    "id": "1893706580",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769112867000,
+    "title": "Power of Three",
+    "titleSlug": "power-of-three"
+  },
+  {
+    "id": "1893702157",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769112414000,
+    "title": "Power of Two",
+    "titleSlug": "power-of-two"
+  },
+  {
+    "id": "1893701819",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769112382000,
+    "title": "Power of Two",
+    "titleSlug": "power-of-two"
+  },
+  {
+    "id": "1893701435",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769112344000,
+    "title": "Power of Two",
+    "titleSlug": "power-of-two"
+  },
+  {
+    "id": "1893686394",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769110900000,
+    "title": "Matrix Diagonal Sum",
+    "titleSlug": "matrix-diagonal-sum"
+  },
+  {
+    "id": "1893373040",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769093620000,
+    "title": "Concatenation of Array",
+    "titleSlug": "concatenation-of-array"
+  },
+  {
+    "id": "1893346489",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769092112000,
+    "title": "Duplicate Emails",
+    "titleSlug": "duplicate-emails"
+  },
+  {
+    "id": "1893346311",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769092103000,
+    "title": "Duplicate Emails",
+    "titleSlug": "duplicate-emails"
+  },
+  {
+    "id": "1893346188",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769092096000,
+    "title": "Duplicate Emails",
+    "titleSlug": "duplicate-emails"
+  },
+  {
+    "id": "1893346079",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769092089000,
+    "title": "Duplicate Emails",
+    "titleSlug": "duplicate-emails"
+  },
+  {
+    "id": "1893345881",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769092078000,
+    "title": "Duplicate Emails",
+    "titleSlug": "duplicate-emails"
+  },
+  {
+    "id": "1893332451",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769091295000,
+    "title": "Merge Sorted Array",
+    "titleSlug": "merge-sorted-array"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "359212292",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1769089906000,
+    "title": "Perfect Root",
+    "titleSlug": "2185/A"
+  },
+  {
+    "id": "1893247414",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769086031000,
+    "title": "Squares of a Sorted Array",
+    "titleSlug": "squares-of-a-sorted-array"
+  },
+  {
+    "id": "1893247181",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769086014000,
+    "title": "Squares of a Sorted Array",
+    "titleSlug": "squares-of-a-sorted-array"
+  },
+  {
+    "id": "1893182332",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769080727000,
+    "title": "Median of Two Sorted Arrays",
+    "titleSlug": "median-of-two-sorted-arrays"
+  },
+  {
+    "id": "1893142662",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769077469000,
+    "title": "Monotonic Array",
+    "titleSlug": "monotonic-array"
+  },
+  {
+    "id": "1892200796",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769004301000,
+    "title": "Count Negative Numbers in a Sorted Matrix",
+    "titleSlug": "count-negative-numbers-in-a-sorted-matrix"
+  },
+  {
+    "id": "1892187739",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769003535000,
+    "title": "Single Number",
+    "titleSlug": "single-number"
+  },
+  {
+    "id": "1892158030",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1769001781000,
+    "title": "Sqrt(x)",
+    "titleSlug": "sqrtx"
+  },
+  {
+    "id": "1892121786",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768999283000,
+    "title": "Contains Duplicate",
+    "titleSlug": "contains-duplicate"
+  },
+  {
+    "id": "1892105878",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768998017000,
+    "title": "Fibonacci Number",
+    "titleSlug": "fibonacci-number"
+  },
+  {
+    "id": "1892105711",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768998002000,
+    "title": "Fibonacci Number",
+    "titleSlug": "fibonacci-number"
+  },
+  {
+    "id": "1892105605",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768997993000,
+    "title": "Fibonacci Number",
+    "titleSlug": "fibonacci-number"
+  },
+  {
+    "id": "1892059119",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768994078000,
+    "title": "Missing Number",
+    "titleSlug": "missing-number"
+  },
+  {
+    "id": "1892053850",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768993633000,
+    "title": "Max Consecutive Ones",
+    "titleSlug": "max-consecutive-ones"
+  },
+  {
+    "id": "1892040111",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768992508000,
+    "title": "Generate Tag for Video Caption",
+    "titleSlug": "generate-tag-for-video-caption"
+  },
+  {
+    "id": "1892000554",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768989589000,
+    "title": "Move Zeroes",
+    "titleSlug": "move-zeroes"
+  },
+  {
+    "id": "1886828710",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768570356000,
+    "title": "Find the Duplicate Number",
+    "titleSlug": "find-the-duplicate-number"
+  },
+  {
+    "id": "1886828537",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768570341000,
+    "title": "Find the Duplicate Number",
+    "titleSlug": "find-the-duplicate-number"
+  },
+  {
+    "id": "1886828391",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768570331000,
+    "title": "Find the Duplicate Number",
+    "titleSlug": "find-the-duplicate-number"
+  },
+  {
+    "id": "1886828277",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768570323000,
+    "title": "Find the Duplicate Number",
+    "titleSlug": "find-the-duplicate-number"
+  },
+  {
+    "id": "1886828160",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768570315000,
+    "title": "Find the Duplicate Number",
+    "titleSlug": "find-the-duplicate-number"
+  },
+  {
+    "id": "1886719495",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768561151000,
+    "title": "Find Common Elements Between Two Arrays",
+    "titleSlug": "find-common-elements-between-two-arrays"
+  },
+  {
+    "id": "1886697919",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768559352000,
+    "title": "Find Common Elements Between Two Arrays",
+    "titleSlug": "find-common-elements-between-two-arrays"
+  },
+  {
+    "id": "1882095095",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768156033000,
+    "title": "Remove Duplicates from Sorted Array",
+    "titleSlug": "remove-duplicates-from-sorted-array"
+  },
+  {
+    "id": "1882074281",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768154832000,
+    "title": "Find the Index of the First Occurrence in a String",
+    "titleSlug": "find-the-index-of-the-first-occurrence-in-a-string"
+  },
+  {
+    "id": "1882059963",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768154012000,
+    "title": "Two Sum",
+    "titleSlug": "two-sum"
+  },
+  {
+    "id": "1882058921",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768153955000,
+    "title": "Two Sum",
+    "titleSlug": "two-sum"
+  },
+  {
+    "id": "1882044118",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1768153121000,
+    "title": "Roman to Integer",
+    "titleSlug": "roman-to-integer"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "357304308",
+    "lang": "Python 3",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1768123604000,
+    "title": "Way Too Long Words",
+    "titleSlug": "71/A"
+  },
+  {
+    "difficulty": "Easy",
+    "id": "348620350",
+    "lang": "Python 3",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1762953494000,
+    "title": "Watermelon",
+    "titleSlug": "4/A"
+  },
+  {
+    "id": "1720761105",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1754146683000,
+    "title": "Plus One",
+    "titleSlug": "plus-one"
+  },
+  {
+    "id": "1720733058",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1754146050000,
+    "title": "Earliest Finish Time for Land and Water Rides I",
+    "titleSlug": "earliest-finish-time-for-land-and-water-rides-i"
+  },
+  {
+    "id": "1720731411",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1754146012000,
+    "title": "Earliest Finish Time for Land and Water Rides I",
+    "titleSlug": "earliest-finish-time-for-land-and-water-rides-i"
+  },
+  {
+    "id": "1661274217",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1749678551000,
+    "title": "Divide Two Integers",
+    "titleSlug": "divide-two-integers"
+  },
+  {
+    "id": "1661270177",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1749677996000,
+    "title": "Reverse Integer",
+    "titleSlug": "reverse-integer"
+  },
+  {
+    "id": "1661266812",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1749677557000,
+    "title": "Add Two Numbers",
+    "titleSlug": "add-two-numbers"
+  },
+  {
+    "id": "1644721837",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1748242453000,
+    "title": "Find Numbers with Even Number of Digits",
+    "titleSlug": "find-numbers-with-even-number-of-digits"
+  },
+  {
+    "id": "1644433685",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1748207561000,
+    "title": "Second Highest Salary",
+    "titleSlug": "second-highest-salary"
+  },
+  {
+    "id": "1644432214",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1748207347000,
+    "title": "Find Words Containing Character",
+    "titleSlug": "find-words-containing-character"
+  },
+  {
+    "id": "1644430083",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1748207070000,
+    "title": "Finding 3-Digit Even Numbers",
+    "titleSlug": "finding-3-digit-even-numbers"
+  },
+  {
+    "id": "1644426179",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1748206571000,
+    "title": "Add Binary",
+    "titleSlug": "add-binary"
+  },
+  {
+    "id": "1641406544",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747931688000,
+    "title": "Clear Digits",
+    "titleSlug": "clear-digits"
+  },
+  {
+    "id": "1641402268",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747931403000,
+    "title": "Sqrt(x)",
+    "titleSlug": "sqrtx"
+  },
+  {
+    "id": "1641398814",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747931169000,
+    "title": "Length of Last Word",
+    "titleSlug": "length-of-last-word"
+  },
+  {
+    "id": "1641392479",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747930735000,
+    "title": "Pow(x, n)",
+    "titleSlug": "powx-n"
+  },
+  {
+    "id": "1641389535",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747930533000,
+    "title": "Remove Element",
+    "titleSlug": "remove-element"
+  },
+  {
+    "id": "1641092971",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747906095000,
+    "title": "Palindrome Number",
+    "titleSlug": "palindrome-number"
+  },
+  {
+    "id": "1638610768",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747681063000,
+    "title": "Sort Colors",
+    "titleSlug": "sort-colors"
+  },
+  {
+    "id": "1638610106",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747681016000,
+    "title": "Sort Colors",
+    "titleSlug": "sort-colors"
+  },
+  {
+    "id": "1638545762",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1747677171000,
+    "title": "Type of Triangle",
+    "titleSlug": "type-of-triangle"
+  },
+  {
+    "id": "1004695191",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1690394314000,
+    "title": "Add Two Integers",
+    "titleSlug": "add-two-integers"
+  },
+  {
+    "id": "1004689701",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1690393958000,
+    "title": "Add Two Integers",
+    "titleSlug": "add-two-integers"
+  },
+  {
+    "title": "Game with Integers",
+    "titleSlug": "1899/A",
+    "timestamp": 1785343024000,
+    "statusDisplay": "Accepted",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "id": "384785495",
+    "platform": "codeforces",
+    "difficulty": "Easy",
+    "rating": 800
   }
 ]
