@@ -1,6 +1,17 @@
 [
   {
     "difficulty": "Easy",
+    "id": "384785495",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 800,
+    "statusDisplay": "Accepted",
+    "timestamp": 1785343024000,
+    "title": "Game with Integers",
+    "titleSlug": "1899/A"
+  },
+  {
+    "difficulty": "Easy",
     "id": "384617932",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
@@ -1884,12 +1895,12 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "title": "Game with Integers",
-    "titleSlug": "1899/A",
-    "timestamp": 1785343024000,
+    "title": "Line Trip",
+    "titleSlug": "1901/A",
+    "timestamp": 1785347578000,
     "statusDisplay": "Accepted",
     "lang": "C++23 (GCC 14-64, msys2)",
-    "id": "384785495",
+    "id": "384794311",
     "platform": "codeforces",
     "difficulty": "Easy",
     "rating": 800
