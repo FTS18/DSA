@@ -4,7 +4,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-120_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-43_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/Codeforces-44_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -14,16 +14,16 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
 | **LeetCode** | 120 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 43 | [ `/Codeforces`](./Codeforces) |
+| **Codeforces** | 44 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **163** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **164** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
 | Rating Bracket | Problems Solved |
 | :--- | :---: |
-| **<= 900** | 30 |
+| **<= 900** | 31 |
 | **1000 - 1100** | 6 |
 | **1200 - 1300** | 2 |
 | **1400 - 1500** | 0 |
@@ -137,6 +137,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | cpp | [View Solution](./LeetCode/Unknown/length-of-last-word) |
 | LeetCode | [Length of the Longest Alphabetical Continuous Substring](https://leetcode.com/problems/length-of-the-longest-alphabetical-continuous-substring/) | cpp | [View Solution](./LeetCode/Unknown/length-of-the-longest-alphabetical-continuous-substring) |
 | LeetCode | [Limit Occurrences in Sorted Array](https://leetcode.com/problems/limit-occurrences-in-sorted-array/) | cpp | [View Solution](./LeetCode/Unknown/limit-occurrences-in-sorted-array) |
+| Codeforces | [Line Trip](https://codeforces.com/contest/1901/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1901/A) |
 | Codeforces | [Love Story](https://codeforces.com/contest/1829/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/A) |
 | LeetCode | [Majority Element](https://leetcode.com/problems/majority-element/) | cpp | [View Solution](./LeetCode/Unknown/majority-element) |
 | LeetCode | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | cpp | [View Solution](./LeetCode/Unknown/majority-element-ii) |
