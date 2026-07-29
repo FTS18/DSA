@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-07-29 | Codeforces | Line Trip | C++23 (GCC 14-64, msys2) |
 | 2026-07-29 | Codeforces | Game with Integers | C++23 (GCC 14-64, msys2) |
 | 2026-07-28 | Codeforces | Ambitious Kid | C++23 (GCC 14-64, msys2) |
 | 2026-07-28 | Leetcode | Maximum Product of Two Elements in an Array | cpp |
