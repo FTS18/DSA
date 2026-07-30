@@ -4,7 +4,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-7_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-10_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/Codeforces-11_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -14,16 +14,16 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
 | **LeetCode** | 7 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 10 | [ `/Codeforces`](./Codeforces) |
+| **Codeforces** | 11 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **17** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **18** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
 | Rating Bracket | Problems Solved |
 | :--- | :---: |
-| **<= 900** | 7 |
+| **<= 900** | 8 |
 | **1000 - 1100** | 1 |
 | **1200 - 1300** | 0 |
 | **1400 - 1500** | 0 |
@@ -68,6 +68,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Buttons](https://codeforces.com/contest/1858/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1858/A) |
 | Codeforces | [Delete and Concatenate](https://codeforces.com/contest/2245/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2245/B) |
 | Codeforces | [Desorting](https://codeforces.com/contest/1853/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1853/A) |
+| Codeforces | [Extremely Round](https://codeforces.com/contest/1766/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1766/A) |
 | LeetCode | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | cpp | [View Solution](./LeetCode/Medium/34-find-first-and-last-position-of-element-in-sorted-array) |
 | LeetCode | [Find Unique Binary String](https://leetcode.com/problems/find-unique-binary-string/) | cpp | [View Solution](./LeetCode/Medium/1980-find-unique-binary-string) |
 | Codeforces | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1899/A) |
