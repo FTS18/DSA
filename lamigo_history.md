@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-07-30 | Codeforces | Desorting | C++23 (GCC 14-64, msys2) |
 | 2026-07-30 | Leetcode | Boats to Save People | cpp |
 | 2026-07-29 | Codeforces | Line Trip | C++23 (GCC 14-64, msys2) |
 | 2026-07-29 | Codeforces | Game with Integers | C++23 (GCC 14-64, msys2) |
