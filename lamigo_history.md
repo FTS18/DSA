@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-01 | Leetcode | Delete Node in a Linked List | cpp |
 | 2026-07-31 | Leetcode | Minimum Number of Pushes to Type Word I | cpp |
 | 2026-07-31 | Codeforces | Sequence Game | C++23 (GCC 14-64, msys2) |
 | 2026-07-30 | Codeforces | Extremely Round | C++23 (GCC 14-64, msys2) |
