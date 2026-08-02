@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-02 | Leetcode | Reverse Linked List | cpp |
 | 2026-08-01 | Codeforces | Merge to Match | C++23 (GCC 14-64, msys2) |
 | 2026-08-01 | Codeforces | You Delete, I Delete | C++23 (GCC 14-64, msys2) |
 | 2026-08-01 | Leetcode | Count Valid Prefixes | cpp |
