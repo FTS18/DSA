@@ -1,5 +1,13 @@
 [
   {
+    "id": "2091184672",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1785664535000,
+    "title": "Reverse Linked List",
+    "titleSlug": "reverse-linked-list"
+  },
+  {
     "difficulty": "Easy",
     "id": "385187033",
     "lang": "C++23 (GCC 14-64, msys2)",
@@ -1993,10 +2001,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2091184672",
-    "title": "Reverse Linked List",
-    "titleSlug": "reverse-linked-list",
-    "timestamp": 1785664535000,
+    "id": "2091215064",
+    "title": "Maximize Pair Strength Using GCD",
+    "titleSlug": "maximize-pair-strength-using-gcd",
+    "timestamp": 1785666333000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
