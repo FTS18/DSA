@@ -234,8 +234,14 @@
       "accounts": [
         {
           "handle": "manan_160408",
-          "lastFetched": 1783494105014,
+          "lastFetched": 1785701969168,
           "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "phoenix160408",
+          "lastFetched": 1785701969168,
+          "platform": "codeforces",
           "status": "active"
         }
       ],
@@ -243,7 +249,7 @@
       "aliases": [],
       "displayName": "Manan",
       "id": "11d87210-71e1-4859-afa7-ea5cbda63987",
-      "updatedAt": 1783494105014
+      "updatedAt": 1785701969168
     }
   ],
   "notifications_enabled": true,
@@ -255,73 +261,75 @@
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1785232500324
+      "timestamp": 1785684779303
     },
     {
       "problems": [
-        "Swap and Delete"
+        "Maximize Pair Strength Using GCD"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1785185396488
+      "timestamp": 1785668050178
     },
     {
       "problems": [
-        "Next Greater Element I",
-        "Goals of Victory"
+        "Reverse Linked List",
+        "Merge to Match"
       ],
       "problemsSynced": 2,
       "status": "success",
-      "timestamp": 1785182349874
+      "timestamp": 1785665283952
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1785603932733
     },
     {
       "problems": [
-        "Find First and Last Position of Element in Sorted Array",
-        "Target Practice"
+        "Count Valid Prefixes",
+        "You Delete, I Delete"
       ],
       "problemsSynced": 2,
       "status": "success",
-      "timestamp": 1785157738536
+      "timestamp": 1785601576604
     },
     {
       "problems": [
-        "Who Watches the Watchpig?"
+        "Delete Node in a Linked List"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1784218539801
+      "timestamp": 1785595550536
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1785565149216
     },
     {
       "problems": [
-        "Delete and Concatenate"
+        "Sequence Game"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1784215443216
+      "timestamp": 1785519117612
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1783314710151
+      "timestamp": 1785409615563
     },
     {
-      "problems": [],
-      "problemsSynced": 0,
+      "problems": [
+        "Desorting"
+      ],
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1783087092751
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782981426833
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1782981413406
+      "timestamp": 1785392915910
     }
   ]
 }
