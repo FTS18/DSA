@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-03 | Leetcode | Sort List | cpp |
 | 2026-08-02 | Leetcode | Largest Integer With Given Digit Sum | cpp |
 | 2026-08-02 | Leetcode | Maximize Pair Strength Using GCD | cpp |
 | 2026-08-02 | Leetcode | Reverse Linked List | cpp |
