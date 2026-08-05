@@ -213,22 +213,22 @@
       "accounts": [
         {
           "handle": "keshav_0506",
-          "lastFetched": 1782308419478,
+          "lastFetched": 1785921921948,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "keshav_0506",
-          "lastFetched": 1782308419478,
+          "lastFetched": 1785921921948,
           "platform": "codeforces",
           "status": "active"
         }
       ],
       "addedAt": 1782308419478,
       "aliases": [],
-      "displayName": "keshav",
+      "displayName": "ghoda",
       "id": "b0ab2cf7-b6ba-43d2-9441-e58d44bef5c1",
-      "updatedAt": 1782308419478
+      "updatedAt": 1785921921948
     },
     {
       "accounts": [
@@ -257,6 +257,14 @@
   "own_codeforces_handle": "ananaydubey",
   "own_username": "ananaydubey",
   "sync_history": [
+    {
+      "problems": [
+        "Sort List"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1785789946713
+    },
     {
       "problems": [],
       "problemsSynced": 0,
@@ -322,14 +330,6 @@
       "problemsSynced": 0,
       "status": "success",
       "timestamp": 1785409615563
-    },
-    {
-      "problems": [
-        "Desorting"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1785392915910
     }
   ]
 }
