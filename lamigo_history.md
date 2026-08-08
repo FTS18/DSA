@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-08 | Leetcode | Two Sum | cpp |
 | 2026-08-07 | Leetcode | Customers Who Bought All Products | mysql |
 | 2026-08-05 | Leetcode | Find Missing Elements | cpp |
 | 2026-08-03 | Leetcode | Sort List | cpp |
