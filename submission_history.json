@@ -1,5 +1,29 @@
 [
   {
+    "id": "2098490585",
+    "lang": "mysql",
+    "statusDisplay": "Accepted",
+    "timestamp": 1786141100000,
+    "title": "Customers Who Bought All Products",
+    "titleSlug": "customers-who-bought-all-products"
+  },
+  {
+    "id": "2095629382",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1785948837000,
+    "title": "Find Missing Elements",
+    "titleSlug": "find-missing-elements"
+  },
+  {
+    "id": "2093091791",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1785781722000,
+    "title": "Sort List",
+    "titleSlug": "sort-list"
+  },
+  {
     "id": "2091280720",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2017,10 +2041,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2093091791",
-    "title": "Sort List",
-    "titleSlug": "sort-list",
-    "timestamp": 1785781722000,
+    "id": "2099328766",
+    "title": "Two Sum",
+    "titleSlug": "two-sum",
+    "timestamp": 1786206202000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
