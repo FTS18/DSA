@@ -250,6 +250,21 @@
       "displayName": "Manan",
       "id": "11d87210-71e1-4859-afa7-ea5cbda63987",
       "updatedAt": 1785701969168
+    },
+    {
+      "accounts": [
+        {
+          "handle": "viyom22",
+          "lastFetched": 1786485639534,
+          "platform": "leetcode",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1786485639534,
+      "aliases": [],
+      "displayName": "vyom",
+      "id": "d07ae4fe-5426-452d-aedf-ef5884f0802d",
+      "updatedAt": 1786485639534
     }
   ],
   "notifications_enabled": true,
@@ -257,6 +272,22 @@
   "own_codeforces_handle": "ananaydubey",
   "own_username": "ananaydubey",
   "sync_history": [
+    {
+      "problems": [
+        "Customers Who Bought All Products"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1786219722895
+    },
+    {
+      "problems": [
+        "Find Missing Elements"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1786172851846
+    },
     {
       "problems": [
         "Sort List"
@@ -316,20 +347,6 @@
       "problemsSynced": 0,
       "status": "success",
       "timestamp": 1785565149216
-    },
-    {
-      "problems": [
-        "Sequence Game"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1785519117612
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1785409615563
     }
   ]
 }
