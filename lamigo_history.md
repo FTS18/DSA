@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-14 | Codeforces | Less or Equal | C++23 (GCC 14-64, msys2) |
 | 2026-08-14 | Leetcode | Linked List Cycle | cpp |
 | 2026-08-14 | Leetcode | Linked List Cycle | cpp |
 | 2026-08-13 | Leetcode | Maximum Twin Sum of a Linked List | cpp |
