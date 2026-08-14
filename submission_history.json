@@ -1,5 +1,21 @@
 [
   {
+    "id": "2106177532",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1786683973000,
+    "title": "Linked List Cycle",
+    "titleSlug": "linked-list-cycle"
+  },
+  {
+    "id": "2106176993",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1786683942000,
+    "title": "Linked List Cycle",
+    "titleSlug": "linked-list-cycle"
+  },
+  {
     "id": "2105814534",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2137,19 +2153,14 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2106177532",
-    "title": "Linked List Cycle",
-    "titleSlug": "linked-list-cycle",
-    "timestamp": 1786683973000,
-    "lang": "cpp",
-    "statusDisplay": "Accepted"
-  },
-  {
-    "id": "2106176993",
-    "title": "Linked List Cycle",
-    "titleSlug": "linked-list-cycle",
-    "timestamp": 1786683942000,
-    "lang": "cpp",
-    "statusDisplay": "Accepted"
+    "title": "Less or Equal",
+    "titleSlug": "977/C",
+    "timestamp": 1786732101000,
+    "statusDisplay": "Accepted",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "id": "387071686",
+    "platform": "codeforces",
+    "difficulty": "Easy",
+    "rating": 1200
   }
 ]
