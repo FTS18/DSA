@@ -4,7 +4,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-140_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-49_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/Codeforces-50_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -14,10 +14,10 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
 | **LeetCode** | 140 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 49 | [ `/Codeforces`](./Codeforces) |
+| **Codeforces** | 50 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **189** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **190** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -25,7 +25,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | :--- | :---: |
 | **<= 900** | 34 |
 | **1000 - 1100** | 6 |
-| **1200 - 1300** | 2 |
+| **1200 - 1300** | 3 |
 | **1400 - 1500** | 0 |
 | **1600 - 1800** | 0 |
 | **1900+** | 0 |
@@ -148,6 +148,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Left and Right Sum Differences](https://leetcode.com/problems/left-and-right-sum-differences/) | cpp | [View Solution](./LeetCode/Unknown/left-and-right-sum-differences) |
 | LeetCode | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | cpp | [View Solution](./LeetCode/Unknown/length-of-last-word) |
 | LeetCode | [Length of the Longest Alphabetical Continuous Substring](https://leetcode.com/problems/length-of-the-longest-alphabetical-continuous-substring/) | cpp | [View Solution](./LeetCode/Unknown/length-of-the-longest-alphabetical-continuous-substring) |
+| Codeforces | [Less or Equal](https://codeforces.com/contest/977/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/977/C) |
 | LeetCode | [Limit Occurrences in Sorted Array](https://leetcode.com/problems/limit-occurrences-in-sorted-array/) | cpp | [View Solution](./LeetCode/Unknown/limit-occurrences-in-sorted-array) |
 | Codeforces | [Line Trip](https://codeforces.com/contest/1901/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1901/A) |
 | LeetCode | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | cpp | [View Solution](./LeetCode/Easy/141-linked-list-cycle) |
@@ -160,7 +161,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) | cpp | [View Solution](./LeetCode/Unknown/maximum-count-of-positive-integer-and-negative-integer) |
 | LeetCode | [Maximum Number of Balloons](https://leetcode.com/problems/maximum-number-of-balloons/) | cpp | [View Solution](./LeetCode/Unknown/maximum-number-of-balloons) |
 | LeetCode | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | cpp | [View Solution](./LeetCode/Easy/1464-maximum-product-of-two-elements-in-an-array) |
-| LeetCode | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | cpp | [View Solution](./LeetCode/Unknown/maximum-twin-sum-of-a-linked-list) |
+| LeetCode | [Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/) | cpp | [View Solution](./LeetCode/Medium/2130-maximum-twin-sum-of-a-linked-list) |
 | LeetCode | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | cpp | [View Solution](./LeetCode/Unknown/median-of-two-sorted-arrays) |
 | LeetCode | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | cpp | [View Solution](./LeetCode/Unknown/merge-sorted-array) |
 | LeetCode | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | cpp | [View Solution](./LeetCode/Unknown/merge-strings-alternately) |
