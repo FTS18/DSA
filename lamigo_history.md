@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-16 | Leetcode | Linked List Cycle II | cpp |
 | 2026-08-14 | Leetcode | Maximum Length Substring With Two Occurrences | cpp |
 | 2026-08-14 | Leetcode | Maximum Length Substring With Two Occurrences | cpp |
 | 2026-08-14 | Leetcode | Palindrome Linked List | cpp |
