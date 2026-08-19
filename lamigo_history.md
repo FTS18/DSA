@@ -4,6 +4,15 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-19 | Leetcode | Set Matrix Zeroes | cpp |
+| 2026-08-17 | Leetcode | Maximum Matching of Players With Trainers | cpp |
+| 2026-08-17 | Leetcode | Assign Cookies | cpp |
+| 2026-08-17 | Leetcode | Remove Duplicates from Sorted List | cpp |
+| 2026-08-17 | Leetcode | Remove Duplicates from Sorted List | cpp |
+| 2026-08-17 | Leetcode | Remove Duplicates from Sorted List | cpp |
+| 2026-08-17 | Leetcode | Fizz Buzz | cpp |
+| 2026-08-17 | Leetcode | Smallest Even Multiple | cpp |
+| 2026-08-17 | Leetcode | Convert the Temperature | cpp |
 | 2026-08-16 | Leetcode | Linked List Cycle II | cpp |
 | 2026-08-14 | Leetcode | Maximum Length Substring With Two Occurrences | cpp |
 | 2026-08-14 | Leetcode | Maximum Length Substring With Two Occurrences | cpp |
