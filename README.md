@@ -3,8 +3,8 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-158_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-50_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/LeetCode-160_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -13,17 +13,17 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 158 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 50 | [ `/Codeforces`](./Codeforces) |
+| **LeetCode** | 160 | [ `/LeetCode`](./LeetCode) |
+| **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **208** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **211** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
 | Rating Bracket | Problems Solved |
 | :--- | :---: |
-| **<= 900** | 34 |
+| **<= 900** | 35 |
 | **1000 - 1100** | 6 |
 | **1200 - 1300** | 3 |
 | **1400 - 1500** | 0 |
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 122 | `[███████░░░]` (69.7%) |
-| **Medium** | 51 | `[███░░░░░░░]` (29.1%) |
+| **Easy** | 124 | `[███████░░░]` (70.1%) |
+| **Medium** | 51 | `[███░░░░░░░]` (28.8%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (1.1%) |
 
 ## Top LeetCode Topics
@@ -48,9 +48,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Topic | Solved |
 | :--- | :--- |
 | Array | 91 |
-| String | 45 |
-| Math | 44 |
-| Hash Table | 34 |
+| String | 46 |
+| Math | 45 |
+| Hash Table | 35 |
 | Sorting | 30 |
 | Two Pointers | 30 |
 | Binary Search | 18 |
@@ -110,6 +110,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | cpp | [View Solution](./LeetCode/Easy/3069-distribute-elements-into-two-arrays-i) |
 | Codeforces | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/A) |
 | LeetCode | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | python3 | [View Solution](./LeetCode/Unknown/divide-two-integers) |
+| Codeforces | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1881/A) |
 | Codeforces | [Duck Surplus](https://codeforces.com/contest/2237/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2237/C) |
 | LeetCode | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | mysql | [View Solution](./LeetCode/Unknown/duplicate-emails) |
 | LeetCode | [Earliest Finish Time for Land and Water Rides I](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/) | python3 | [View Solution](./LeetCode/Unknown/earliest-finish-time-for-land-and-water-rides-i) |
@@ -201,6 +202,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Party Monster](https://codeforces.com/contest/2227/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2227/B) |
 | LeetCode | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | cpp | [View Solution](./LeetCode/Unknown/pascals-triangle) |
 | Codeforces | [Perfect Root](https://codeforces.com/contest/2185/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2185/A) |
+| LeetCode | [Permutation Difference between Two Strings](https://leetcode.com/problems/permutation-difference-between-two-strings/) | cpp | [View Solution](./LeetCode/Easy/3146-permutation-difference-between-two-strings) |
 | LeetCode | [Plus One](https://leetcode.com/problems/plus-one/) | python3 | [View Solution](./LeetCode/Unknown/plus-one) |
 | LeetCode | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | python3 | [View Solution](./LeetCode/Unknown/powx-n) |
 | LeetCode | [Power of Four](https://leetcode.com/problems/power-of-four/) | cpp | [View Solution](./LeetCode/Unknown/power-of-four) |
@@ -254,6 +256,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/B) |
 | Codeforces | [The 67th 6-7 Integer Problem](https://codeforces.com/contest/2218/problem/B) | C++17 (GCC 7-32) | [View Solution](./Codeforces/2218/B) |
 | Codeforces | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | C++17 (GCC 7-32) | [View Solution](./Codeforces/2218/A) |
+| LeetCode | [Three Divisors](https://leetcode.com/problems/three-divisors/) | cpp | [View Solution](./LeetCode/Easy/1952-three-divisors) |
 | LeetCode | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | cpp | [View Solution](./LeetCode/Unknown/to-lower-case) |
 | LeetCode | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | cpp | [View Solution](./LeetCode/Unknown/top-k-frequent-elements) |
 | LeetCode | [Total Waviness of Numbers in Range I](https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/) | cpp | [View Solution](./LeetCode/Unknown/total-waviness-of-numbers-in-range-i) |
