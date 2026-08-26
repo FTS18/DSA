@@ -1,5 +1,13 @@
 [
   {
+    "id": "2120801552",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1787748706000,
+    "title": "Remove Linked List Elements",
+    "titleSlug": "remove-linked-list-elements"
+  },
+  {
     "id": "2119492979",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2348,11 +2356,30 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2120801552",
-    "title": "Remove Linked List Elements",
-    "titleSlug": "remove-linked-list-elements",
-    "timestamp": 1787748706000,
+    "id": "2121105449",
+    "title": "Three Divisors",
+    "titleSlug": "three-divisors",
+    "timestamp": 1787765463000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2121076154",
+    "title": "Permutation Difference between Two Strings",
+    "titleSlug": "permutation-difference-between-two-strings",
+    "timestamp": 1787764118000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "title": "Don't Try to Count",
+    "titleSlug": "1881/A",
+    "timestamp": 1787768439000,
+    "statusDisplay": "Accepted",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "id": "388500999",
+    "platform": "codeforces",
+    "difficulty": "Easy",
+    "rating": 800
   }
 ]
