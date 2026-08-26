@@ -4,6 +4,9 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-26 | Codeforces | Don't Try to Count | C++23 (GCC 14-64, msys2) |
+| 2026-08-26 | Leetcode | Three Divisors | cpp |
+| 2026-08-26 | Leetcode | Permutation Difference between Two Strings | cpp |
 | 2026-08-26 | Leetcode | Remove Linked List Elements | cpp |
 | 2026-08-25 | Leetcode | Minimize the Maximum Difference of Pairs | cpp |
 | 2026-08-25 | Leetcode | Minimum Absolute Difference | cpp |
