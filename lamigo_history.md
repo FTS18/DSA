@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-28 | Leetcode | Most Common Word | cpp |
 | 2026-08-27 | Leetcode | Find Greatest Common Divisor of Array | cpp |
 | 2026-08-26 | Codeforces | Don't Try to Count | C++23 (GCC 14-64, msys2) |
 | 2026-08-26 | Leetcode | Three Divisors | cpp |
