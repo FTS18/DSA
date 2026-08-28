@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-161_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-162_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 161 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 162 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **212** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **213** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,18 +39,18 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 125 | `[███████░░░]` (70.2%) |
-| **Medium** | 51 | `[███░░░░░░░]` (28.7%) |
+| **Easy** | 126 | `[███████░░░]` (70.4%) |
+| **Medium** | 51 | `[███░░░░░░░]` (28.5%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (1.1%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 92 |
+| Array | 93 |
+| String | 47 |
 | Math | 46 |
-| String | 46 |
-| Hash Table | 35 |
+| Hash Table | 36 |
 | Sorting | 30 |
 | Two Pointers | 30 |
 | Binary Search | 18 |
@@ -191,6 +191,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) | cpp | [View Solution](./LeetCode/Unknown/minimum-time-difference) |
 | LeetCode | [Missing Number](https://leetcode.com/problems/missing-number/) | cpp | [View Solution](./LeetCode/Unknown/missing-number) |
 | LeetCode | [Monotonic Array](https://leetcode.com/problems/monotonic-array/) | cpp | [View Solution](./LeetCode/Unknown/monotonic-array) |
+| LeetCode | [Most Common Word](https://leetcode.com/problems/most-common-word/) | cpp | [View Solution](./LeetCode/Easy/819-most-common-word) |
 | LeetCode | [Most Frequent Even Element](https://leetcode.com/problems/most-frequent-even-element/) | cpp | [View Solution](./LeetCode/Unknown/most-frequent-even-element) |
 | LeetCode | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | cpp | [View Solution](./LeetCode/Unknown/move-zeroes) |
 | Codeforces | [Mr. Perfectly Fine](https://codeforces.com/contest/1829/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/C) |
