@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-165_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-166_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 165 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 166 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **216** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **217** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -201,6 +201,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | python3 | [View Solution](./LeetCode/Unknown/multiply-strings) |
 | LeetCode | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | cpp | [View Solution](./LeetCode/Easy/496-next-greater-element-i) |
 | LeetCode | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | cpp | [View Solution](./LeetCode/Easy/191-number-of-1-bits) |
+| LeetCode | [Number of Subarrays With GCD Equal to K](https://leetcode.com/problems/number-of-subarrays-with-gcd-equal-to-k/) | cpp | [View Solution](./LeetCode/Medium/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | Codeforces | [Omsk Programmers](https://codeforces.com/contest/2236/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/C) |
 | LeetCode | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | python3 | [View Solution](./LeetCode/Unknown/palindrome-number) |
 | Codeforces | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2234/B) |
