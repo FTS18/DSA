@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-08-29 | Leetcode | Number of Subarrays With GCD Equal to K | cpp |
 | 2026-08-28 | Leetcode | Minimum Cuts to Divide a Circle | cpp |
 | 2026-08-28 | Leetcode | Count Total Number of Colored Cells | cpp |
 | 2026-08-28 | Leetcode | Maximum Unique Subarray Sum After Deletion | cpp |
