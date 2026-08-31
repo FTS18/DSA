@@ -48,8 +48,14 @@
       "accounts": [
         {
           "handle": "aryan_1142",
-          "lastFetched": 1782308419444,
+          "lastFetched": 1786951176720,
           "platform": "leetcode",
+          "status": "active"
+        },
+        {
+          "handle": "aryan_1142",
+          "lastFetched": 1786951176720,
+          "platform": "codeforces",
           "status": "active"
         }
       ],
@@ -57,7 +63,7 @@
       "aliases": [],
       "displayName": "aryan_1142",
       "id": "12d7b9db-d7bc-481e-bf1c-a4ed680cbb21",
-      "updatedAt": 1782308419444
+      "updatedAt": 1786951176720
     },
     {
       "accounts": [
@@ -265,6 +271,21 @@
       "displayName": "vyom",
       "id": "d07ae4fe-5426-452d-aedf-ef5884f0802d",
       "updatedAt": 1786485639534
+    },
+    {
+      "accounts": [
+        {
+          "handle": "sakshi_2234",
+          "lastFetched": 1788181718902,
+          "platform": "leetcode",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1788181718902,
+      "aliases": [],
+      "displayName": "sacxi",
+      "id": "f3faf736-a691-4b81-a653-e497ea1f7287",
+      "updatedAt": 1788181718902
     }
   ],
   "notifications_enabled": true,
@@ -274,79 +295,90 @@
   "sync_history": [
     {
       "problems": [
-        "Customers Who Bought All Products"
+        "Number of Subarrays With GCD Equal to K"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1786219722895
-    },
-    {
-      "problems": [
-        "Find Missing Elements"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1786172851846
-    },
-    {
-      "problems": [
-        "Sort List"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1785789946713
+      "timestamp": 1787989462610
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1785684779303
+      "timestamp": 1787970719687
     },
     {
       "problems": [
-        "Maximize Pair Strength Using GCD"
+        "Count Total Number of Colored Cells"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1785668050178
+      "timestamp": 1787957010652
     },
     {
       "problems": [
-        "Reverse Linked List",
-        "Merge to Match"
+        "Maximum Unique Subarray Sum After Deletion"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1787956053997
+    },
+    {
+      "problems": [
+        "Most Common Word"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1787953174474
+    },
+    {
+      "problems": [
+        "Remove Duplicates from Sorted List"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1787884324761
+    },
+    {
+      "problems": [
+        "Set Matrix Zeroes",
+        "Three Divisors",
+        "Permutation Difference between Two Strings",
+        "Don't Try to Count"
+      ],
+      "problemsSynced": 4,
+      "status": "success",
+      "timestamp": 1787768478147
+    },
+    {
+      "problems": [
+        "Distribute Elements Into Two Arrays I",
+        "Remove Linked List Elements"
       ],
       "problemsSynced": 2,
       "status": "success",
-      "timestamp": 1785665283952
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1785603932733
+      "timestamp": 1787751121191
     },
     {
       "problems": [
-        "Count Valid Prefixes",
-        "You Delete, I Delete"
+        "Array Partition",
+        "Convert the Temperature",
+        "Minimize the Maximum Difference of Pairs"
       ],
-      "problemsSynced": 2,
+      "problemsSynced": 3,
       "status": "success",
-      "timestamp": 1785601576604
+      "timestamp": 1787652051820
     },
     {
       "problems": [
-        "Delete Node in a Linked List"
+        "Distribute Elements Into Two Arrays I",
+        "Minimum Difference Between Highest and Lowest of K Scores",
+        "Array Partition",
+        "Minimum Operations to Exceed Threshold Value I"
       ],
-      "problemsSynced": 1,
+      "problemsSynced": 4,
       "status": "success",
-      "timestamp": 1785595550536
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1785565149216
+      "timestamp": 1787623322443
     }
   ]
 }
