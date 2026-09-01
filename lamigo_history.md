@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-01 | Leetcode | Merge Nodes in Between Zeros | cpp |
 | 2026-09-01 | Leetcode | Smallest Divisible Digit Product I | cpp |
 | 2026-08-31 | Leetcode | Find the Minimum and Maximum Number of Nodes Between Critical Points | cpp |
 | 2026-08-31 | Leetcode | Insert Greatest Common Divisors in Linked List | cpp |
