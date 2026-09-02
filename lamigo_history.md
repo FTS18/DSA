@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-02 | Leetcode | Construct Uniform Parity Array I | cpp |
 | 2026-09-01 | Leetcode | Counter | javascript |
 | 2026-09-01 | Leetcode | Minimum Moves to Equal Array Elements | cpp |
 | 2026-09-01 | Leetcode | Merge Nodes in Between Zeros | cpp |
