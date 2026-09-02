@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-191_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-192_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 191 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 192 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **242** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **243** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,16 +39,16 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 138 | `[███████░░░]` (65.4%) |
-| **Medium** | 71 | `[███░░░░░░░]` (33.6%) |
+| **Easy** | 142 | `[███████░░░]` (66.0%) |
+| **Medium** | 71 | `[███░░░░░░░]` (33.0%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (0.9%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 108 |
-| Math | 60 |
+| Array | 109 |
+| Math | 62 |
 | String | 52 |
 | Hash Table | 41 |
 | Sorting | 36 |
@@ -93,6 +93,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Clear Digits](https://leetcode.com/problems/clear-digits/) | python3 | [View Solution](./LeetCode/Unknown/clear-digits) |
 | LeetCode | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | cpp | [View Solution](./LeetCode/Unknown/concatenation-of-array) |
 | Codeforces | [Construct an Array](https://codeforces.com/contest/2231/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2231/A) |
+| LeetCode | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | cpp | [View Solution](./LeetCode/Easy/3875-construct-uniform-parity-array-i) |
 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp | [View Solution](./LeetCode/Unknown/contains-duplicate) |
 | LeetCode | [Convert Date to Binary](https://leetcode.com/problems/convert-date-to-binary/) | cpp | [View Solution](./LeetCode/Unknown/convert-date-to-binary) |
 | LeetCode | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | cpp | [View Solution](./LeetCode/Easy/2469-convert-the-temperature) |
