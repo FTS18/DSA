@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-197_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-198_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 197 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 198 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **248** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **249** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,20 +39,20 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 147 | `[███████░░░]` (66.5%) |
-| **Medium** | 72 | `[███░░░░░░░]` (32.6%) |
+| **Easy** | 147 | `[███████░░░]` (65.9%) |
+| **Medium** | 74 | `[███░░░░░░░]` (33.2%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (0.9%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 110 |
+| Array | 112 |
 | Math | 63 |
 | String | 52 |
-| Hash Table | 41 |
-| Sorting | 37 |
-| Two Pointers | 36 |
+| Hash Table | 43 |
+| Sorting | 39 |
+| Two Pointers | 38 |
 | Simulation | 19 |
 | Linked List | 19 |
 | Binary Search | 18 |
@@ -181,6 +181,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | cpp | [View Solution](./LeetCode/Unknown/majority-element-ii) |
 | LeetCode | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | cpp | [View Solution](./LeetCode/Unknown/matrix-diagonal-sum) |
 | LeetCode | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | cpp | [View Solution](./LeetCode/Unknown/max-consecutive-ones) |
+| LeetCode | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | cpp | [View Solution](./LeetCode/Medium/1679-max-number-of-k-sum-pairs) |
 | LeetCode | [Maximize Pair Strength Using GCD](https://leetcode.com/problems/maximize-pair-strength-using-gcd/) | cpp | [View Solution](./LeetCode/Easy/4010-maximize-pair-strength-using-gcd) |
 | LeetCode | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) | cpp | [View Solution](./LeetCode/Unknown/maximum-count-of-positive-integer-and-negative-integer) |
 | LeetCode | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | cpp | [View Solution](./LeetCode/Medium/1695-maximum-erasure-value) |
