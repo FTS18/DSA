@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-193_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-195_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 193 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 195 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **244** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **246** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,19 +39,19 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 142 | `[███████░░░]` (66.0%) |
-| **Medium** | 71 | `[███░░░░░░░]` (33.0%) |
+| **Easy** | 145 | `[███████░░░]` (66.2%) |
+| **Medium** | 72 | `[███░░░░░░░]` (32.9%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (0.9%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 109 |
-| Math | 62 |
+| Array | 110 |
+| Math | 63 |
 | String | 52 |
 | Hash Table | 41 |
-| Sorting | 36 |
+| Sorting | 37 |
 | Two Pointers | 36 |
 | Simulation | 19 |
 | Linked List | 19 |
@@ -82,6 +82,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | cpp | [View Solution](./LeetCode/Easy/455-assign-cookies) |
 | LeetCode | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp | [View Solution](./LeetCode/Unknown/best-time-to-buy-and-sell-stock) |
 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | cpp | [View Solution](./LeetCode/Unknown/binary-search) |
+| LeetCode | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | cpp | [View Solution](./LeetCode/Easy/94-binary-tree-inorder-traversal) |
+| LeetCode | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | cpp | [View Solution](./LeetCode/Easy/145-binary-tree-postorder-traversal) |
 | LeetCode | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | cpp | [View Solution](./LeetCode/Easy/144-binary-tree-preorder-traversal) |
 | Codeforces | [Blank Space](https://codeforces.com/contest/1829/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/B) |
 | LeetCode | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | cpp | [View Solution](./LeetCode/Medium/881-boats-to-save-people) |
