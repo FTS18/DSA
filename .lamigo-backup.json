@@ -286,6 +286,21 @@
       "displayName": "sacxi",
       "id": "f3faf736-a691-4b81-a653-e497ea1f7287",
       "updatedAt": 1788181718902
+    },
+    {
+      "accounts": [
+        {
+          "handle": "anshuman_2710",
+          "lastFetched": 1788442609814,
+          "platform": "leetcode",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1788442609814,
+      "aliases": [],
+      "displayName": "anshu",
+      "id": "ba80f4d5-51a9-4658-a18e-a9fbe4fb1345",
+      "updatedAt": 1788442609814
     }
   ],
   "notifications_enabled": true,
@@ -295,90 +310,105 @@
   "sync_history": [
     {
       "problems": [
-        "Number of Subarrays With GCD Equal to K"
+        "N-ary Tree Postorder Traversal"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1787989462610
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1787970719687
+      "timestamp": 1788441321858
     },
     {
       "problems": [
-        "Count Total Number of Colored Cells"
+        "Construct Uniform Parity Array I"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1787957010652
+      "timestamp": 1788439148407
     },
     {
       "problems": [
-        "Maximum Unique Subarray Sum After Deletion"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1787956053997
-    },
-    {
-      "problems": [
-        "Most Common Word"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1787953174474
-    },
-    {
-      "problems": [
-        "Remove Duplicates from Sorted List"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1787884324761
-    },
-    {
-      "problems": [
-        "Set Matrix Zeroes",
-        "Three Divisors",
-        "Permutation Difference between Two Strings",
-        "Don't Try to Count"
-      ],
-      "problemsSynced": 4,
-      "status": "success",
-      "timestamp": 1787768478147
-    },
-    {
-      "problems": [
-        "Distribute Elements Into Two Arrays I",
-        "Remove Linked List Elements"
-      ],
-      "problemsSynced": 2,
-      "status": "success",
-      "timestamp": 1787751121191
-    },
-    {
-      "problems": [
-        "Array Partition",
-        "Convert the Temperature",
-        "Minimize the Maximum Difference of Pairs"
+        "Number of Steps to Reduce a Number to Zero",
+        "Binary Tree Inorder Traversal",
+        "Binary Tree Postorder Traversal"
       ],
       "problemsSynced": 3,
       "status": "success",
-      "timestamp": 1787652051820
+      "timestamp": 1788396081816
     },
     {
       "problems": [
-        "Distribute Elements Into Two Arrays I",
-        "Minimum Difference Between Highest and Lowest of K Scores",
-        "Array Partition",
-        "Minimum Operations to Exceed Threshold Value I"
+        "Minimum Moves to Equal Array Elements",
+        "Number of Ways to Buy Pens and Pencils",
+        "Binary Tree Preorder Traversal"
+      ],
+      "problemsSynced": 3,
+      "status": "success",
+      "timestamp": 1788388275637
+    },
+    {
+      "problems": [
+        "Number of Steps to Reduce a Number to Zero",
+        "Neither Minimum nor Maximum",
+        "Number of Distinct Averages",
+        "Binary Tree Preorder Traversal"
       ],
       "problemsSynced": 4,
       "status": "success",
-      "timestamp": 1787623322443
+      "timestamp": 1788388151616
+    },
+    {
+      "problems": [
+        "Counter",
+        "Remove Nth Node From End of List",
+        "Sum in a Matrix",
+        "Longest Consecutive Sequence"
+      ],
+      "problemsSynced": 4,
+      "status": "success",
+      "timestamp": 1788359121302
+    },
+    {
+      "problems": [
+        "Merge Nodes in Between Zeros",
+        "Reorder List",
+        "Maximum Erasure Value",
+        "Add Two Numbers"
+      ],
+      "problemsSynced": 4,
+      "status": "success",
+      "timestamp": 1788268640675
+    },
+    {
+      "problems": [
+        "Merge Nodes in Between Zeros",
+        "Neither Minimum nor Maximum",
+        "Append Characters to String to Make Subsequence",
+        "Third Maximum Number",
+        "First Letter to Appear Twice"
+      ],
+      "problemsSynced": 6,
+      "status": "success",
+      "timestamp": 1788268174425
+    },
+    {
+      "problems": [
+        "Insert Greatest Common Divisors in Linked List",
+        "Remove Duplicates from Sorted List II",
+        "Remove Nth Node From End of List",
+        "Maximum Erasure Value",
+        "Find Three Consecutive Integers That Sum to a Given Number"
+      ],
+      "problemsSynced": 9,
+      "status": "success",
+      "timestamp": 1788261203181
+    },
+    {
+      "problems": [
+        "Find the Minimum and Maximum Number of Nodes Between Critical Points",
+        "Smallest Divisible Digit Product I"
+      ],
+      "problemsSynced": 2,
+      "status": "success",
+      "timestamp": 1788259342103
     }
   ]
 }
