@@ -4,7 +4,7 @@
  * Submission: Try 2
  * status: Accepted
  * Language: cpp
- * Date: 03/09/2026, 03:59:38
+ * Date: 03/09/2026, 03:58:42
  * Link: https://leetcode.com/problems/binary-tree-preorder-traversal/
  */
 
@@ -19,6 +19,11 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
+static const int _ = []() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    return 0;
+}();
 class Solution {
     vector<int>ans;
 public:
