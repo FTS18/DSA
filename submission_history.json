@@ -1,5 +1,13 @@
 [
   {
+    "id": "2129643972",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1788441920000,
+    "title": "Max Number of K-Sum Pairs",
+    "titleSlug": "max-number-of-k-sum-pairs"
+  },
+  {
     "id": "2129604394",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2743,10 +2751,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2129643972",
-    "title": "Max Number of K-Sum Pairs",
-    "titleSlug": "max-number-of-k-sum-pairs",
-    "timestamp": 1788441920000,
+    "id": "2130551396",
+    "title": "Delete Nodes From Linked List Present in Array",
+    "titleSlug": "delete-nodes-from-linked-list-present-in-array",
+    "timestamp": 1788515529000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
