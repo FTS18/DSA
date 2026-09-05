@@ -219,22 +219,22 @@
       "accounts": [
         {
           "handle": "keshav_0506",
-          "lastFetched": 1785921921948,
+          "lastFetched": 1788575260829,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "keshav_0506",
-          "lastFetched": 1785921921948,
+          "lastFetched": 1788575260829,
           "platform": "codeforces",
           "status": "active"
         }
       ],
       "addedAt": 1782308419478,
       "aliases": [],
-      "displayName": "ghoda",
+      "displayName": "ksav",
       "id": "b0ab2cf7-b6ba-43d2-9441-e58d44bef5c1",
-      "updatedAt": 1785921921948
+      "updatedAt": 1788575260829
     },
     {
       "accounts": [
@@ -308,6 +308,22 @@
   "own_codeforces_handle": "ananaydubey",
   "own_username": "ananaydubey",
   "sync_history": [
+    {
+      "problems": [
+        "Delete Nodes From Linked List Present in Array"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1788516157916
+    },
+    {
+      "problems": [
+        "Max Number of K-Sum Pairs"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1788444202351
+    },
     {
       "problems": [
         "N-ary Tree Postorder Traversal"
@@ -388,27 +404,6 @@
       "problemsSynced": 6,
       "status": "success",
       "timestamp": 1788268174425
-    },
-    {
-      "problems": [
-        "Insert Greatest Common Divisors in Linked List",
-        "Remove Duplicates from Sorted List II",
-        "Remove Nth Node From End of List",
-        "Maximum Erasure Value",
-        "Find Three Consecutive Integers That Sum to a Given Number"
-      ],
-      "problemsSynced": 9,
-      "status": "success",
-      "timestamp": 1788261203181
-    },
-    {
-      "problems": [
-        "Find the Minimum and Maximum Number of Nodes Between Critical Points",
-        "Smallest Divisible Digit Product I"
-      ],
-      "problemsSynced": 2,
-      "status": "success",
-      "timestamp": 1788259342103
     }
   ]
 }
