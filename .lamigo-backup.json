@@ -116,8 +116,14 @@
     {
       "accounts": [
         {
+          "handle": "akgvs",
+          "lastFetched": 1788800683142,
+          "platform": "leetcode",
+          "status": "active"
+        },
+        {
           "handle": "aditya_kumar_gupta",
-          "lastFetched": 1782308419451,
+          "lastFetched": 1788800683142,
           "platform": "codeforces",
           "status": "active"
         }
@@ -126,7 +132,7 @@
       "aliases": [],
       "displayName": "Aditya",
       "id": "ebcb8c25-b49b-4c16-87dd-658100734d1f",
-      "updatedAt": 1782308419451
+      "updatedAt": 1788800683142
     },
     {
       "accounts": [
