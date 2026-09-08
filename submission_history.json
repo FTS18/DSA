@@ -1,5 +1,13 @@
 [
   {
+    "id": "2130551396",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1788515529000,
+    "title": "Delete Nodes From Linked List Present in Array",
+    "titleSlug": "delete-nodes-from-linked-list-present-in-array"
+  },
+  {
     "id": "2129643972",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -1018,10 +1026,106 @@
     "titleSlug": "sum-of-integers-with-maximum-digit-range"
   },
   {
-    "id": "2130551396",
-    "title": "Delete Nodes From Linked List Present in Array",
-    "titleSlug": "delete-nodes-from-linked-list-present-in-array",
-    "timestamp": 1788515529000,
+    "id": "2135655391",
+    "title": "Rectangle Area",
+    "titleSlug": "rectangle-area",
+    "timestamp": 1788904339000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134748900",
+    "title": "Minimum Average of Smallest and Largest Elements",
+    "titleSlug": "minimum-average-of-smallest-and-largest-elements",
+    "timestamp": 1788848898000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134712504",
+    "title": "Partitioning Into Minimum Number Of Deci-Binary Numbers",
+    "titleSlug": "partitioning-into-minimum-number-of-deci-binary-numbers",
+    "timestamp": 1788847168000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134629724",
+    "title": "Find the Number of Ways to Place People I",
+    "titleSlug": "find-the-number-of-ways-to-place-people-i",
+    "timestamp": 1788842747000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134628569",
+    "title": "Find the Number of Ways to Place People I",
+    "titleSlug": "find-the-number-of-ways-to-place-people-i",
+    "timestamp": 1788842677000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134605330",
+    "title": "Removing Stars From a String",
+    "titleSlug": "removing-stars-from-a-string",
+    "timestamp": 1788841287000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134280225",
+    "title": "Two Sum IV - Input is a BST",
+    "titleSlug": "two-sum-iv-input-is-a-bst",
+    "timestamp": 1788805052000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134279249",
+    "title": "Two Sum IV - Input is a BST",
+    "titleSlug": "two-sum-iv-input-is-a-bst",
+    "timestamp": 1788805008000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134177370",
+    "title": "Two Sum II - Input Array Is Sorted",
+    "titleSlug": "two-sum-ii-input-array-is-sorted",
+    "timestamp": 1788800619000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2134169251",
+    "title": "Nim Game",
+    "titleSlug": "nim-game",
+    "timestamp": 1788800279000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2132210208",
+    "title": "Detect Capital",
+    "titleSlug": "detect-capital",
+    "timestamp": 1788651843000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2130583649",
+    "title": "Relocate Marbles",
+    "titleSlug": "relocate-marbles",
+    "timestamp": 1788517708000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2130577262",
+    "title": "Smallest Stable Index I",
+    "titleSlug": "smallest-stable-index-i",
+    "timestamp": 1788517267000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
