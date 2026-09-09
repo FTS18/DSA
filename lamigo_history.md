@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-09 | Leetcode | Search in a Binary Search Tree | cpp |
+| 2026-09-09 | Leetcode | Sum Root to Leaf Numbers | cpp |
 | 2026-09-09 | Leetcode | Count Commas in Range | cpp |
 | 2026-09-08 | Leetcode | Harshad Number | cpp |
 | 2026-09-08 | Leetcode | Rectangle Area | cpp |
