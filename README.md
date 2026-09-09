@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-211_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-213_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 211 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 213 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **262** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **264** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 154 | `[██████░░░░]` (64.4%) |
-| **Medium** | 83 | `[███░░░░░░░]` (34.7%) |
+| **Easy** | 155 | `[██████░░░░]` (64.3%) |
+| **Medium** | 84 | `[███░░░░░░░]` (34.9%) |
 | **Hard** | 2 | `[░░░░░░░░░░]` (0.8%) |
 
 ## Top LeetCode Topics
@@ -271,6 +271,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Rotate String](https://leetcode.com/problems/rotate-string/) | cpp | [View Solution](./LeetCode/Unknown/rotate-string) |
 | LeetCode | [Score of a String](https://leetcode.com/problems/score-of-a-string/) | cpp | [View Solution](./LeetCode/Unknown/score-of-a-string) |
 | LeetCode | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | cpp | [View Solution](./LeetCode/Unknown/search-a-2d-matrix) |
+| LeetCode | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | cpp | [View Solution](./LeetCode/Easy/700-search-in-a-binary-search-tree) |
 | LeetCode | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | cpp | [View Solution](./LeetCode/Unknown/search-insert-position) |
 | LeetCode | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | mysql | [View Solution](./LeetCode/Unknown/second-highest-salary) |
 | LeetCode | [Separate the Digits in an Array](https://leetcode.com/problems/separate-the-digits-in-an-array/) | cpp | [View Solution](./LeetCode/Unknown/separate-the-digits-in-an-array) |
@@ -299,6 +300,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | cpp | [View Solution](./LeetCode/Unknown/subtract-the-product-and-sum-of-digits-of-an-integer) |
 | LeetCode | [Sum in a Matrix](https://leetcode.com/problems/sum-in-a-matrix/) | cpp | [View Solution](./LeetCode/Medium/2679-sum-in-a-matrix) |
 | LeetCode | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-integers-with-maximum-digit-range) |
+| LeetCode | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | cpp | [View Solution](./LeetCode/Medium/129-sum-root-to-leaf-numbers) |
 | Codeforces | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1913/B) |
 | Codeforces | [Target Practice](https://codeforces.com/contest/1873/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1873/C) |
 | Codeforces | [Tatar TV Show](https://codeforces.com/contest/2236/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/B) |
