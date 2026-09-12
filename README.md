@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-214_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-216_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 214 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 216 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **265** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **267** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,24 +39,24 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 155 | `[██████░░░░]` (64.0%) |
-| **Medium** | 85 | `[████░░░░░░]` (35.1%) |
-| **Hard** | 2 | `[░░░░░░░░░░]` (0.8%) |
+| **Easy** | 155 | `[██████░░░░]` (63.3%) |
+| **Medium** | 87 | `[████░░░░░░]` (35.5%) |
+| **Hard** | 3 | `[░░░░░░░░░░]` (1.2%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 119 |
-| Math | 70 |
-| String | 55 |
-| Hash Table | 46 |
-| Sorting | 42 |
+| Array | 120 |
+| Math | 71 |
+| String | 57 |
+| Hash Table | 47 |
+| Sorting | 43 |
 | Two Pointers | 41 |
 | Simulation | 21 |
 | Linked List | 20 |
 | Binary Search | 19 |
-| Bit Manipulation | 18 |
+| Greedy | 18 |
 
 
 ## Synced Solutions Index
@@ -166,6 +166,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Harshad Number](https://leetcode.com/problems/harshad-number/) | cpp | [View Solution](./LeetCode/Easy/3099-harshad-number) |
 | LeetCode | [Height Checker](https://leetcode.com/problems/height-checker/) | cpp | [View Solution](./LeetCode/Easy/1051-height-checker) |
 | LeetCode | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/) | cpp | [View Solution](./LeetCode/Medium/2807-insert-greatest-common-divisors-in-linked-list) |
+| LeetCode | [Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | cpp | [View Solution](./LeetCode/Hard/273-integer-to-english-words) |
 | LeetCode | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | cpp | [View Solution](./LeetCode/Easy/392-is-subsequence) |
 | Codeforces | [Koshary](https://codeforces.com/contest/2227/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2227/A) |
 | LeetCode | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | cpp | [View Solution](./LeetCode/Unknown/kth-largest-element-in-an-array) |
@@ -209,6 +210,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum Cost of Buying Candies With Discount](https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/) | cpp | [View Solution](./LeetCode/Easy/2144-minimum-cost-of-buying-candies-with-discount) |
 | LeetCode | [Minimum Cuts to Divide a Circle](https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/) | cpp | [View Solution](./LeetCode/Unknown/minimum-cuts-to-divide-a-circle) |
 | LeetCode | [Minimum Deletions to Make Array Beautiful](https://leetcode.com/problems/minimum-deletions-to-make-array-beautiful/) | cpp | [View Solution](./LeetCode/Medium/2216-minimum-deletions-to-make-array-beautiful) |
+| LeetCode | [Minimum Deletions to Make Character Frequencies Unique](https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/) | cpp | [View Solution](./LeetCode/Medium/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | LeetCode | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | cpp | [View Solution](./LeetCode/Unknown/minimum-difference-between-highest-and-lowest-of-k-scores) |
 | LeetCode | [Minimum Element After Replacement With Digit Sum](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) | cpp | [View Solution](./LeetCode/Unknown/minimum-element-after-replacement-with-digit-sum) |
 | LeetCode | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | cpp | [View Solution](./LeetCode/Medium/453-minimum-moves-to-equal-array-elements) |
