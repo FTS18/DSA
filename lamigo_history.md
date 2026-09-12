@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-12 | Leetcode | Minimum Deletions to Make Array Beautiful | cpp |
 | 2026-09-09 | Leetcode | Search in a Binary Search Tree | cpp |
 | 2026-09-09 | Leetcode | Sum Root to Leaf Numbers | cpp |
 | 2026-09-09 | Leetcode | Count Commas in Range | cpp |
