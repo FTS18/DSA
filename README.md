@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-216_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-218_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 216 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 218 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **267** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **269** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 155 | `[██████░░░░]` (63.3%) |
-| **Medium** | 87 | `[████░░░░░░]` (35.5%) |
+| **Easy** | 159 | `[██████░░░░]` (63.9%) |
+| **Medium** | 87 | `[███░░░░░░░]` (34.9%) |
 | **Hard** | 3 | `[░░░░░░░░░░]` (1.2%) |
 
 ## Top LeetCode Topics
@@ -190,6 +190,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | cpp | [View Solution](./LeetCode/Medium/1679-max-number-of-k-sum-pairs) |
 | LeetCode | [Maximize Pair Strength Using GCD](https://leetcode.com/problems/maximize-pair-strength-using-gcd/) | cpp | [View Solution](./LeetCode/Easy/4010-maximize-pair-strength-using-gcd) |
 | LeetCode | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) | cpp | [View Solution](./LeetCode/Unknown/maximum-count-of-positive-integer-and-negative-integer) |
+| LeetCode | [Maximum Depth of N-ary Tree](https://leetcode.com/problems/maximum-depth-of-n-ary-tree/) | cpp | [View Solution](./LeetCode/Easy/559-maximum-depth-of-n-ary-tree) |
 | LeetCode | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | cpp | [View Solution](./LeetCode/Medium/1695-maximum-erasure-value) |
 | LeetCode | [Maximum Length Substring With Two Occurrences](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | cpp | [View Solution](./LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences) |
 | LeetCode | [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) | cpp | [View Solution](./LeetCode/Unknown/maximum-matching-of-players-with-trainers) |
@@ -211,6 +212,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum Cuts to Divide a Circle](https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/) | cpp | [View Solution](./LeetCode/Unknown/minimum-cuts-to-divide-a-circle) |
 | LeetCode | [Minimum Deletions to Make Array Beautiful](https://leetcode.com/problems/minimum-deletions-to-make-array-beautiful/) | cpp | [View Solution](./LeetCode/Medium/2216-minimum-deletions-to-make-array-beautiful) |
 | LeetCode | [Minimum Deletions to Make Character Frequencies Unique](https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique/) | cpp | [View Solution](./LeetCode/Medium/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| LeetCode | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/111-minimum-depth-of-binary-tree) |
 | LeetCode | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | cpp | [View Solution](./LeetCode/Unknown/minimum-difference-between-highest-and-lowest-of-k-scores) |
 | LeetCode | [Minimum Element After Replacement With Digit Sum](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) | cpp | [View Solution](./LeetCode/Unknown/minimum-element-after-replacement-with-digit-sum) |
 | LeetCode | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | cpp | [View Solution](./LeetCode/Medium/453-minimum-moves-to-equal-array-elements) |
