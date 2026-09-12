@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-12 | Leetcode | Reverse Odd Levels of Binary Tree | cpp |
 | 2026-09-12 | Leetcode | Minimum Depth of Binary Tree | cpp |
 | 2026-09-12 | Leetcode | Maximum Depth of N-ary Tree | cpp |
 | 2026-09-12 | Leetcode | Integer to English Words | cpp |
