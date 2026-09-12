@@ -1,5 +1,13 @@
 [
   {
+    "id": "2139412100",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1789210715000,
+    "title": "Minimum Depth of Binary Tree",
+    "titleSlug": "minimum-depth-of-binary-tree"
+  },
+  {
     "id": "2139258544",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2919,10 +2927,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2139412100",
-    "title": "Minimum Depth of Binary Tree",
-    "titleSlug": "minimum-depth-of-binary-tree",
-    "timestamp": 1789210715000,
+    "id": "2139434601",
+    "title": "Reverse Odd Levels of Binary Tree",
+    "titleSlug": "reverse-odd-levels-of-binary-tree",
+    "timestamp": 1789212566000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
