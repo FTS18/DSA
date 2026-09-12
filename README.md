@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-223_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-224_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 223 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 224 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **274** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **275** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,24 +39,24 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 162 | `[██████░░░░]` (63.8%) |
-| **Medium** | 89 | `[████░░░░░░]` (35.0%) |
-| **Hard** | 3 | `[░░░░░░░░░░]` (1.2%) |
+| **Easy** | 162 | `[██████░░░░]` (63.0%) |
+| **Medium** | 91 | `[████░░░░░░]` (35.4%) |
+| **Hard** | 4 | `[░░░░░░░░░░]` (1.6%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 120 |
+| Array | 121 |
 | Math | 71 |
 | String | 57 |
 | Hash Table | 47 |
-| Sorting | 43 |
+| Sorting | 44 |
 | Two Pointers | 41 |
 | Simulation | 21 |
-| Linked List | 20 |
+| Linked List | 21 |
+| Tree | 19 |
 | Binary Search | 19 |
-| Tree | 18 |
 
 
 ## Synced Solutions Index
@@ -201,6 +201,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Maximum Unique Subarray Sum After Deletion](https://leetcode.com/problems/maximum-unique-subarray-sum-after-deletion/) | cpp | [View Solution](./LeetCode/Easy/3487-maximum-unique-subarray-sum-after-deletion) |
 | LeetCode | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | cpp | [View Solution](./LeetCode/Unknown/median-of-two-sorted-arrays) |
 | LeetCode | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | cpp | [View Solution](./LeetCode/Medium/56-merge-intervals) |
+| LeetCode | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | cpp | [View Solution](./LeetCode/Hard/23-merge-k-sorted-lists) |
 | LeetCode | [Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/) | cpp | [View Solution](./LeetCode/Medium/2181-merge-nodes-in-between-zeros) |
 | LeetCode | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | cpp | [View Solution](./LeetCode/Unknown/merge-sorted-array) |
 | LeetCode | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | cpp | [View Solution](./LeetCode/Unknown/merge-strings-alternately) |
