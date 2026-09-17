@@ -48,14 +48,8 @@
       "accounts": [
         {
           "handle": "aryan_1142",
-          "lastFetched": 1786951176720,
+          "lastFetched": 1782308419444,
           "platform": "leetcode",
-          "status": "active"
-        },
-        {
-          "handle": "aryan_1142",
-          "lastFetched": 1786951176720,
-          "platform": "codeforces",
           "status": "active"
         }
       ],
@@ -63,7 +57,7 @@
       "aliases": [],
       "displayName": "aryan_1142",
       "id": "12d7b9db-d7bc-481e-bf1c-a4ed680cbb21",
-      "updatedAt": 1786951176720
+      "updatedAt": 1782308419444
     },
     {
       "accounts": [
@@ -95,14 +89,8 @@
     {
       "accounts": [
         {
-          "handle": "sambhav-jain",
-          "lastFetched": 1785233401749,
-          "platform": "leetcode",
-          "status": "active"
-        },
-        {
           "handle": "SambhavJain",
-          "lastFetched": 1785233401749,
+          "lastFetched": 1782308419448,
           "platform": "codeforces",
           "status": "active"
         }
@@ -111,19 +99,13 @@
       "aliases": [],
       "displayName": "Sambhav Jain",
       "id": "0c039060-895d-40cb-bba6-c40f14e2f880",
-      "updatedAt": 1785233401749
+      "updatedAt": 1782308419448
     },
     {
       "accounts": [
         {
-          "handle": "akgvs",
-          "lastFetched": 1788800683142,
-          "platform": "leetcode",
-          "status": "active"
-        },
-        {
           "handle": "aditya_kumar_gupta",
-          "lastFetched": 1788800683142,
+          "lastFetched": 1782308419451,
           "platform": "codeforces",
           "status": "active"
         }
@@ -132,7 +114,7 @@
       "aliases": [],
       "displayName": "Aditya",
       "id": "ebcb8c25-b49b-4c16-87dd-658100734d1f",
-      "updatedAt": 1788800683142
+      "updatedAt": 1782308419451
     },
     {
       "accounts": [
@@ -182,14 +164,8 @@
     {
       "accounts": [
         {
-          "handle": "gurmeharsingh1313",
-          "lastFetched": 1785233336293,
-          "platform": "leetcode",
-          "status": "active"
-        },
-        {
           "handle": "gur_13",
-          "lastFetched": 1785233336293,
+          "lastFetched": 1782308419473,
           "platform": "codeforces",
           "status": "active"
         }
@@ -198,7 +174,7 @@
       "aliases": [],
       "displayName": "gur_13",
       "id": "4f0ac4f0-85bd-44d3-9fc6-06eaf1355e5b",
-      "updatedAt": 1785233336294
+      "updatedAt": 1782308419473
     },
     {
       "accounts": [
@@ -225,88 +201,37 @@
       "accounts": [
         {
           "handle": "keshav_0506",
-          "lastFetched": 1788575260829,
+          "lastFetched": 1782308419478,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "keshav_0506",
-          "lastFetched": 1788575260829,
+          "lastFetched": 1782308419478,
           "platform": "codeforces",
           "status": "active"
         }
       ],
       "addedAt": 1782308419478,
       "aliases": [],
-      "displayName": "ksav",
+      "displayName": "keshav",
       "id": "b0ab2cf7-b6ba-43d2-9441-e58d44bef5c1",
-      "updatedAt": 1788575260829
+      "updatedAt": 1782308419478
     },
     {
       "accounts": [
         {
-          "handle": "manan_160408",
-          "lastFetched": 1785701969168,
-          "platform": "leetcode",
-          "status": "active"
-        },
-        {
-          "handle": "phoenix160408",
-          "lastFetched": 1785701969168,
-          "platform": "codeforces",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1783494105014,
-      "aliases": [],
-      "displayName": "Manan",
-      "id": "11d87210-71e1-4859-afa7-ea5cbda63987",
-      "updatedAt": 1785701969168
-    },
-    {
-      "accounts": [
-        {
-          "handle": "viyom22",
-          "lastFetched": 1786485639534,
+          "handle": "5achinnn",
+          "lastFetched": 1789674521815,
           "platform": "leetcode",
           "status": "active"
         }
       ],
-      "addedAt": 1786485639534,
+      "addedAt": 1789674521815,
       "aliases": [],
-      "displayName": "vyom",
-      "id": "d07ae4fe-5426-452d-aedf-ef5884f0802d",
-      "updatedAt": 1786485639534
-    },
-    {
-      "accounts": [
-        {
-          "handle": "sakshi_2234",
-          "lastFetched": 1788181718902,
-          "platform": "leetcode",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1788181718902,
-      "aliases": [],
-      "displayName": "sacxi",
-      "id": "f3faf736-a691-4b81-a653-e497ea1f7287",
-      "updatedAt": 1788181718902
-    },
-    {
-      "accounts": [
-        {
-          "handle": "anshuman_2710",
-          "lastFetched": 1788442609814,
-          "platform": "leetcode",
-          "status": "active"
-        }
-      ],
-      "addedAt": 1788442609814,
-      "aliases": [],
-      "displayName": "anshu",
-      "id": "ba80f4d5-51a9-4658-a18e-a9fbe4fb1345",
-      "updatedAt": 1788442609814
+      "displayName": "5achinnn",
+      "id": "757dd59a-bc27-4576-b4a2-997d584f43cb",
+      "updatedAt": 1789674521815
     }
   ],
   "notifications_enabled": true,
@@ -316,81 +241,73 @@
   "sync_history": [
     {
       "problems": [
-        "Merge Two Sorted Lists"
+        "Swap Nodes in Pairs"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789261284458
+      "timestamp": 1789261565238
     },
     {
       "problems": [
-        "Smallest String Starting From Leaf"
+        "Same Tree"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789256230813
+      "timestamp": 1789257040095
     },
     {
       "problems": [
-        "Merge k Sorted Lists"
+        "Binary Tree Paths"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789255292330
-    },
-    {
-      "problems": [
-        "Merge Intervals"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1789250089331
-    },
-    {
-      "problems": [
-        "Binary Tree Level Order Traversal"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1789249468155
-    },
-    {
-      "problems": [
-        "Path Sum II"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1789231166755
-    },
-    {
-      "problems": [
-        "Maximum Depth of N-ary Tree"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1789222573659
-    },
-    {
-      "problems": [
-        "Minimum Depth of Binary Tree"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1789211113582
+      "timestamp": 1789255943189
     },
     {
       "problems": [],
       "problemsSynced": 0,
       "status": "success",
-      "timestamp": 1789199038287
+      "timestamp": 1789255286001
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1789250082255
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1789249472232
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1789231153052
     },
     {
       "problems": [
-        "Integer to English Words"
+        "Sum of Left Leaves"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789198145564
+      "timestamp": 1789223674007
+    },
+    {
+      "problems": [
+        "Reverse Odd Levels of Binary Tree"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1789222568481
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1789211103303
     }
   ]
 }
