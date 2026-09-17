@@ -316,100 +316,81 @@
   "sync_history": [
     {
       "problems": [
-        "Delete Nodes From Linked List Present in Array"
+        "Merge Two Sorted Lists"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788516157916
+      "timestamp": 1789261284458
     },
     {
       "problems": [
-        "Max Number of K-Sum Pairs"
+        "Smallest String Starting From Leaf"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788444202351
+      "timestamp": 1789256230813
     },
     {
       "problems": [
-        "N-ary Tree Postorder Traversal"
+        "Merge k Sorted Lists"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788441321858
+      "timestamp": 1789255292330
     },
     {
       "problems": [
-        "Construct Uniform Parity Array I"
+        "Merge Intervals"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788439148407
+      "timestamp": 1789250089331
     },
     {
       "problems": [
-        "Number of Steps to Reduce a Number to Zero",
-        "Binary Tree Inorder Traversal",
-        "Binary Tree Postorder Traversal"
+        "Binary Tree Level Order Traversal"
       ],
-      "problemsSynced": 3,
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788396081816
+      "timestamp": 1789249468155
     },
     {
       "problems": [
-        "Minimum Moves to Equal Array Elements",
-        "Number of Ways to Buy Pens and Pencils",
-        "Binary Tree Preorder Traversal"
+        "Path Sum II"
       ],
-      "problemsSynced": 3,
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788388275637
+      "timestamp": 1789231166755
     },
     {
       "problems": [
-        "Number of Steps to Reduce a Number to Zero",
-        "Neither Minimum nor Maximum",
-        "Number of Distinct Averages",
-        "Binary Tree Preorder Traversal"
+        "Maximum Depth of N-ary Tree"
       ],
-      "problemsSynced": 4,
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788388151616
+      "timestamp": 1789222573659
     },
     {
       "problems": [
-        "Counter",
-        "Remove Nth Node From End of List",
-        "Sum in a Matrix",
-        "Longest Consecutive Sequence"
+        "Minimum Depth of Binary Tree"
       ],
-      "problemsSynced": 4,
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788359121302
+      "timestamp": 1789211113582
+    },
+    {
+      "problems": [],
+      "problemsSynced": 0,
+      "status": "success",
+      "timestamp": 1789199038287
     },
     {
       "problems": [
-        "Merge Nodes in Between Zeros",
-        "Reorder List",
-        "Maximum Erasure Value",
-        "Add Two Numbers"
+        "Integer to English Words"
       ],
-      "problemsSynced": 4,
+      "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1788268640675
-    },
-    {
-      "problems": [
-        "Merge Nodes in Between Zeros",
-        "Neither Minimum nor Maximum",
-        "Append Characters to String to Make Subsequence",
-        "Third Maximum Number",
-        "First Letter to Appear Twice"
-      ],
-      "problemsSynced": 6,
-      "status": "success",
-      "timestamp": 1788268174425
+      "timestamp": 1789198145564
     }
   ]
 }
