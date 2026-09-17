@@ -232,6 +232,21 @@
       "displayName": "5achinnn",
       "id": "757dd59a-bc27-4576-b4a2-997d584f43cb",
       "updatedAt": 1789674521815
+    },
+    {
+      "accounts": [
+        {
+          "handle": "gurmeharsingh1313",
+          "lastFetched": 1789674530134,
+          "platform": "leetcode",
+          "status": "active"
+        }
+      ],
+      "addedAt": 1789674530134,
+      "aliases": [],
+      "displayName": "gurmeharsingh1313",
+      "id": "2c88fa59-4e13-4ccd-8759-02b253e85776",
+      "updatedAt": 1789674530134
     }
   ],
   "notifications_enabled": true,
