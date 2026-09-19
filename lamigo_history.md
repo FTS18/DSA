@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-19 | Leetcode | Maximum Product Subarray | cpp |
 | 2026-09-19 | Leetcode | Maximum Subarray | cpp |
 | 2026-09-19 | Leetcode | Vertical Order Traversal of a Binary Tree | cpp |
 | 2026-09-19 | Leetcode | Lowest Common Ancestor of a Binary Tree | cpp |
@@ -53,9 +54,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-09-13 | Leetcode | Minimum Moves to Reach Target Score | cpp |
 | 2026-09-13 | Leetcode | Minimum Moves to Reach Target Score | cpp |
 | 2026-09-13 | Leetcode | Balanced Binary Tree | cpp |
-| 2026-09-13 | Leetcode | Swapping Nodes in a Linked List | cpp |
-| 2026-09-12 | Leetcode | Merge Two Sorted Lists | cpp |
-| 2026-09-12 | Leetcode | Smallest String Starting From Leaf | cpp |
+| 2026-09-13 | Leetcode | Swap Nodes in Pairs | cpp |
+| 2026-09-12 | Leetcode | Same Tree | cpp |
 | 2026-09-12 | Leetcode | Binary Tree Paths | cpp |
 | 2026-09-12 | Leetcode | Merge k Sorted Lists | cpp |
 | 2026-09-12 | Leetcode | Merge Intervals | cpp |
@@ -83,13 +83,17 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-09-07 | Leetcode | Two Sum II - Input Array Is Sorted | cpp |
 | 2026-09-07 | Leetcode | Nim Game | cpp |
 | 2026-09-05 | Leetcode | Detect Capital | cpp |
+| 2026-09-04 | Leetcode | Relocate Marbles | cpp |
 | 2026-09-04 | Leetcode | Smallest Stable Index I | cpp |
 | 2026-09-04 | Leetcode | Delete Nodes From Linked List Present in Array | cpp |
 | 2026-09-03 | Leetcode | Max Number of K-Sum Pairs | cpp |
 | 2026-09-03 | Leetcode | N-ary Tree Postorder Traversal | cpp |
 | 2026-09-03 | Leetcode | N-ary Tree Preorder Traversal | cpp |
+| 2026-09-03 | Leetcode | Minimum Operations to Make a Uni-Value Grid | cpp |
 | 2026-09-02 | Leetcode | Binary Tree Inorder Traversal | cpp |
 | 2026-09-02 | Leetcode | Binary Tree Postorder Traversal | cpp |
+| 2026-09-02 | Leetcode | Binary Tree Postorder Traversal | cpp |
+| 2026-09-02 | Leetcode | Binary Tree Preorder Traversal | cpp |
 | 2026-09-02 | Leetcode | Binary Tree Preorder Traversal | cpp |
 | 2026-09-02 | Leetcode | Binary Tree Preorder Traversal | cpp |
 | 2026-09-02 | Leetcode | Construct Uniform Parity Array I | cpp |
@@ -131,7 +135,6 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-08-28 | Leetcode | Maximum Unique Subarray Sum After Deletion | cpp |
 | 2026-08-28 | Leetcode | Most Common Word | cpp |
 | 2026-08-27 | Leetcode | Find Greatest Common Divisor of Array | cpp |
-| 2026-08-26 | Codeforces | Don't Try to Count | C++23 (GCC 14-64, msys2) |
 | 2026-08-26 | Leetcode | Three Divisors | cpp |
 | 2026-08-26 | Leetcode | Permutation Difference between Two Strings | cpp |
 | 2026-08-26 | Leetcode | Remove Linked List Elements | cpp |
@@ -158,7 +161,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-08-17 | Leetcode | Convert the Temperature | cpp |
 | 2026-08-16 | Leetcode | Linked List Cycle II | cpp |
 | 2026-08-14 | Leetcode | Maximum Length Substring With Two Occurrences | cpp |
-| 2026-08-14 | Codeforces | Less or Equal | C++23 (GCC 14-64, msys2) |
+| 2026-08-14 | Leetcode | Maximum Length Substring With Two Occurrences | cpp |
+| 2026-08-14 | Leetcode | Palindrome Linked List | cpp |
 | 2026-08-14 | Leetcode | Linked List Cycle | cpp |
 | 2026-08-14 | Leetcode | Linked List Cycle | cpp |
 | 2026-08-13 | Leetcode | Maximum Twin Sum of a Linked List | cpp |
@@ -190,6 +194,9 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-07-30 | Leetcode | Boats to Save People | cpp |
 | 2026-07-29 | Codeforces | Line Trip | C++23 (GCC 14-64, msys2) |
 | 2026-07-29 | Codeforces | Game with Integers | C++23 (GCC 14-64, msys2) |
+| 2026-07-28 | Leetcode | Peak Index in a Mountain Array | cpp |
+| 2026-07-28 | Leetcode | Find Unique Binary String | cpp |
+| 2026-07-28 | Codeforces | Buttons | C++23 (GCC 14-64, msys2) |
 | 2026-07-28 | Codeforces | Ambitious Kid | C++23 (GCC 14-64, msys2) |
 | 2026-07-28 | Leetcode | Maximum Product of Two Elements in an Array | cpp |
 | 2026-07-28 | Leetcode | Maximum Product of Two Elements in an Array | cpp |
@@ -201,211 +208,3 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-07-16 | Codeforces | Who Watches the Watchpig? | PyPy 3-64 |
 | 2026-07-16 | Codeforces | Delete and Concatenate | C++23 (GCC 14-64, msys2) |
 | 2026-07-05 | Leetcode | Sum of Integers with Maximum Digit Range | cpp |
-| 2026-07-01 | Codeforces | Good times Good times | C++23 (GCC 14-64, msys2) |
-| 2026-06-30 | Codeforces | RemovevomeR | C++23 (GCC 14-64, msys2) |
-| 2026-06-30 | Codeforces | Divide and Conquer | C++23 (GCC 14-64, msys2) |
-| 2026-06-30 | Leetcode | Maximum Number of Balloons | cpp |
-| 2026-06-29 | Leetcode | Pascal's Triangle | cpp |
-| 2026-06-28 | Codeforces | Crimson Triples | C++23 (GCC 14-64, msys2) |
-| 2026-06-28 | Codeforces | Another Puzzle from Papyrus | C++23 (GCC 14-64, msys2) |
-| 2026-06-26 | Leetcode | Adding Spaces to a String | cpp |
-| 2026-06-26 | Leetcode | Count Monobit Integers | cpp |
-| 2026-06-18 | Codeforces | Annoying the Ghost | C++23 (GCC 14-64, msys2) |
-| 2026-06-18 | Codeforces | Duck Surplus | C++23 (GCC 14-64, msys2) |
-| 2026-06-18 | Codeforces | Destroying Towers | C++23 (GCC 14-64, msys2) |
-| 2026-06-16 | Codeforces | Anton and Danik | C++23 (GCC 14-64, msys2) |
-| 2026-06-16 | Leetcode | Product of Array Except Self | cpp |
-| 2026-06-15 | Codeforces | A Number Between Two Others | C++23 (GCC 14-64, msys2) |
-| 2026-06-14 | Leetcode | Count Numbers with Unique Digits | cpp |
-| 2026-06-14 | Leetcode | Count Numbers with Unique Digits | cpp |
-| 2026-06-14 | Leetcode | Count Numbers with Unique Digits | cpp |
-| 2026-06-14 | Codeforces | Chewbaсca and Number | C++23 (GCC 14-64, msys2) |
-| 2026-06-14 | Leetcode | Minimum Average Difference | cpp |
-| 2026-06-14 | Leetcode | Slowest Key | cpp |
-| 2026-06-14 | Leetcode | Check Adjacent Digit Differences | cpp |
-| 2026-06-14 | Leetcode | Employees Earning More Than Their Managers | mysql |
-| 2026-06-13 | Leetcode | Exactly One Consecutive Set Bits Pair | cpp |
-| 2026-06-13 | Leetcode | Total Waviness of Numbers in Range I | cpp |
-| 2026-06-13 | Leetcode | Check if Array Is Sorted and Rotated | cpp |
-| 2026-06-13 | Leetcode | Minimum Element After Replacement With Digit Sum | cpp |
-| 2026-06-13 | Leetcode | Weighted Word Mapping | cpp |
-| 2026-06-13 | Leetcode | Limit Occurrences in Sorted Array | cpp |
-| 2026-06-12 | Codeforces | Omsk Programmers | C++23 (GCC 14-64, msys2) |
-| 2026-06-12 | Codeforces | Tatar TV Show | C++23 (GCC 14-64, msys2) |
-| 2026-06-12 | Codeforces | Games on the Train | C++23 (GCC 14-64, msys2) |
-| 2026-06-10 | Codeforces | Eating Game | C++23 (GCC 14-64, msys2) |
-| 2026-06-10 | Codeforces | Construct an Array | C++23 (GCC 14-64, msys2) |
-| 2026-06-10 | Codeforces | Mr. Perfectly Fine | C++23 (GCC 14-64, msys2) |
-| 2026-06-10 | Codeforces | Mr. Perfectly Fine | C++23 (GCC 14-64, msys2) |
-| 2026-06-10 | Codeforces | Love Story | C++23 (GCC 14-64, msys2) |
-| 2026-06-10 | Codeforces | Blank Space | C++23 (GCC 14-64, msys2) |
-| 2026-06-10 | Codeforces | Erase First or Second Letter | C++23 (GCC 14-64, msys2) |
-| 2026-06-09 | Codeforces | AI Project Development | C++23 (GCC 14-64, msys2) |
-| 2026-06-09 | Codeforces | AI Project Development | C++23 (GCC 14-64, msys2) |
-| 2026-06-08 | Codeforces | Registration System | C++23 (GCC 14-64, msys2) |
-| 2026-06-07 | Codeforces | Palindrome, Twelve and Two Terms | C++23 (GCC 14-64, msys2) |
-| 2026-06-07 | Codeforces | Euclid, Sequence and Two Numbers | C++23 (GCC 14-64, msys2) |
-| 2026-06-06 | Leetcode | Left and Right Sum Differences | cpp |
-| 2026-06-06 | Codeforces | Slimes on a Line | C++23 (GCC 14-64, msys2) |
-| 2026-05-21 | Codeforces | Another Sorting Problem | C++23 (GCC 14-64, msys2) |
-| 2026-05-06 | Codeforces | Zhily and Array Operating | C++23 (GCC 14-64, msys2) |
-| 2026-04-30 | Codeforces | Party Monster | C++23 (GCC 14-64, msys2) |
-| 2026-04-30 | Codeforces | Snowfall | C++23 (GCC 14-64, msys2) |
-| 2026-04-30 | Codeforces | Koshary | C++23 (GCC 14-64, msys2) |
-| 2026-04-09 | Leetcode | Best Time to Buy and Sell Stock | cpp |
-| 2026-04-08 | Leetcode | Single Element in a Sorted Array | cpp |
-| 2026-04-08 | Leetcode | Check Balanced String | cpp |
-| 2026-04-08 | Leetcode | Score of a String | cpp |
-| 2026-04-07 | Codeforces | The 67th 6-7 Integer Problem | C++17 (GCC 7-32) |
-| 2026-04-07 | Codeforces | The 67th Integer Problem | C++17 (GCC 7-32) |
-| 2026-04-06 | Leetcode | Furthest Point From Origin | cpp |
-| 2026-04-06 | Leetcode | Robot Return to Origin | cpp |
-| 2026-03-18 | Leetcode | Final Value of Variable After Performing Operations | cpp |
-| 2026-03-17 | Codeforces | Square? | C++17 (GCC 7-32) |
-| 2026-02-10 | Leetcode | Can Place Flowers | cpp |
-| 2026-02-09 | Leetcode | Search a 2D Matrix | cpp |
-| 2026-02-08 | Leetcode | Separate the Digits in an Array | cpp |
-| 2026-02-08 | Leetcode | Separate the Digits in an Array | cpp |
-| 2026-02-07 | Leetcode | Count Integers With Even Digit Sum | cpp |
-| 2026-02-06 | Leetcode | Count Integers With Even Digit Sum | cpp |
-| 2026-02-06 | Leetcode | Alternating Digit Sum | cpp |
-| 2026-02-06 | Leetcode | Happy Number | cpp |
-| 2026-02-05 | Leetcode | Top K Frequent Elements | cpp |
-| 2026-02-04 | Leetcode | Top K Frequent Elements | cpp |
-| 2026-02-04 | Leetcode | Maximum Count of Positive Integer and Negative Integer | cpp |
-| 2026-02-03 | Leetcode | Binary Search | cpp |
-| 2026-02-03 | Leetcode | Binary Search | cpp |
-| 2026-02-03 | Leetcode | First Unique Character in a String | cpp |
-| 2026-02-03 | Leetcode | Find Resultant Array After Removing Anagrams | cpp |
-| 2026-02-03 | Leetcode | Guess Number Higher or Lower | cpp |
-| 2026-02-03 | Leetcode | Merge Strings Alternately | cpp |
-| 2026-02-03 | Leetcode | Count Elements With Maximum Frequency | cpp |
-| 2026-02-03 | Leetcode | Rotate String | cpp |
-| 2026-02-03 | Leetcode | Most Frequent Even Element | cpp |
-| 2026-02-03 | Leetcode | Sort Characters By Frequency | cpp |
-| 2026-02-03 | Leetcode | Guess Number Higher or Lower | cpp |
-| 2026-02-03 | Leetcode | Guess Number Higher or Lower | cpp |
-| 2026-02-02 | Leetcode | Find the XOR of Numbers Which Appear Twice | cpp |
-| 2026-02-02 | Leetcode | Single Number III | cpp |
-| 2026-02-02 | Leetcode | Minimum Number of Steps to Make Two Strings Anagram | cpp |
-| 2026-02-02 | Leetcode | Minimum Number of Steps to Make Two Strings Anagram | cpp |
-| 2026-02-02 | Leetcode | Minimum Number of Steps to Make Two Strings Anagram | cpp |
-| 2026-02-02 | Leetcode | Valid Anagram | cpp |
-| 2026-01-29 | Leetcode | Kth Largest Element in an Array | cpp |
-| 2026-01-29 | Leetcode | Rotate Array | cpp |
-| 2026-01-28 | Leetcode | Split the Array | cpp |
-| 2026-01-28 | Leetcode | Split the Array | cpp |
-| 2026-01-28 | Leetcode | Split the Array | cpp |
-| 2026-01-28 | Leetcode | Split the Array | cpp |
-| 2026-01-28 | Leetcode | Multiply Strings | python3 |
-| 2026-01-28 | Leetcode | Length of the Longest Alphabetical Continuous Substring | cpp |
-| 2026-01-28 | Leetcode | Length of the Longest Alphabetical Continuous Substring | cpp |
-| 2026-01-28 | Leetcode | Largest 3-Same-Digit Number in String | cpp |
-| 2026-01-28 | Leetcode | Shuffle String | cpp |
-| 2026-01-28 | Leetcode | Length of Last Word | cpp |
-| 2026-01-27 | Leetcode | Reverse Words in a String III | cpp |
-| 2026-01-27 | Leetcode | Reverse Words in a String | cpp |
-| 2026-01-27 | Leetcode | To Lower Case | cpp |
-| 2026-01-27 | Leetcode | Reverse String | cpp |
-| 2026-01-27 | Leetcode | Largest Odd Number in String | cpp |
-| 2026-01-27 | Leetcode | Valid Palindrome | cpp |
-| 2026-01-27 | Leetcode | Valid Palindrome | cpp |
-| 2026-01-27 | Leetcode | Valid Boomerang | cpp |
-| 2026-01-27 | Leetcode | Minimum Time Difference | cpp |
-| 2026-01-24 | Leetcode | Unique Number of Occurrences | cpp |
-| 2026-01-24 | Leetcode | Unique Number of Occurrences | cpp |
-| 2026-01-24 | Leetcode | First Bad Version | cpp |
-| 2026-01-24 | Leetcode | First Bad Version | cpp |
-| 2026-01-24 | Leetcode | First Bad Version | cpp |
-| 2026-01-24 | Leetcode | Search Insert Position | cpp |
-| 2026-01-24 | Leetcode | Find the Difference | cpp |
-| 2026-01-24 | Leetcode | Find the Difference | cpp |
-| 2026-01-24 | Leetcode | Stone Game | cpp |
-| 2026-01-24 | Leetcode | Strictly Palindromic Number | cpp |
-| 2026-01-24 | Leetcode | Majority Element II | cpp |
-| 2026-01-24 | Leetcode | Majority Element II | cpp |
-| 2026-01-24 | Leetcode | Find All Numbers Disappeared in an Array | cpp |
-| 2026-01-24 | Leetcode | Find All Numbers Disappeared in an Array | cpp |
-| 2026-01-24 | Leetcode | Find All Numbers Disappeared in an Array | cpp |
-| 2026-01-24 | Leetcode | Find All Numbers Disappeared in an Array | cpp |
-| 2026-01-24 | Leetcode | First Missing Positive | cpp |
-| 2026-01-24 | Leetcode | First Missing Positive | cpp |
-| 2026-01-24 | Leetcode | First Missing Positive | cpp |
-| 2026-01-24 | Leetcode | First Missing Positive | cpp |
-| 2026-01-24 | Leetcode | First Missing Positive | cpp |
-| 2026-01-24 | Leetcode | Majority Element | cpp |
-| 2026-01-24 | Leetcode | Majority Element | cpp |
-| 2026-01-24 | Leetcode | Single Number II | cpp |
-| 2026-01-24 | Leetcode | Single Number II | cpp |
-| 2026-01-24 | Leetcode | Single Number II | cpp |
-| 2026-01-22 | Leetcode | Triangle Judgement | mysql |
-| 2026-01-22 | Leetcode | Triangle Judgement | mysql |
-| 2026-01-22 | Leetcode | Median of Two Sorted Arrays | cpp |
-| 2026-01-22 | Leetcode | Transpose Matrix | cpp |
-| 2026-01-22 | Leetcode | Power of Four | cpp |
-| 2026-01-22 | Leetcode | Power of Three | cpp |
-| 2026-01-22 | Leetcode | Power of Three | cpp |
-| 2026-01-22 | Leetcode | Power of Three | cpp |
-| 2026-01-22 | Leetcode | Power of Two | cpp |
-| 2026-01-22 | Leetcode | Power of Two | cpp |
-| 2026-01-22 | Leetcode | Power of Two | cpp |
-| 2026-01-22 | Leetcode | Matrix Diagonal Sum | cpp |
-| 2026-01-22 | Leetcode | Concatenation of Array | cpp |
-| 2026-01-22 | Leetcode | Duplicate Emails | mysql |
-| 2026-01-22 | Leetcode | Duplicate Emails | mysql |
-| 2026-01-22 | Leetcode | Duplicate Emails | mysql |
-| 2026-01-22 | Leetcode | Duplicate Emails | mysql |
-| 2026-01-22 | Leetcode | Duplicate Emails | mysql |
-| 2026-01-22 | Leetcode | Merge Sorted Array | cpp |
-| 2026-01-22 | Codeforces | Perfect Root | C++23 (GCC 14-64, msys2) |
-| 2026-01-22 | Leetcode | Squares of a Sorted Array | cpp |
-| 2026-01-22 | Leetcode | Squares of a Sorted Array | cpp |
-| 2026-01-22 | Leetcode | Median of Two Sorted Arrays | cpp |
-| 2026-01-22 | Leetcode | Monotonic Array | cpp |
-| 2026-01-21 | Leetcode | Count Negative Numbers in a Sorted Matrix | cpp |
-| 2026-01-21 | Leetcode | Single Number | cpp |
-| 2026-01-21 | Leetcode | Sqrt(x) | cpp |
-| 2026-01-21 | Leetcode | Contains Duplicate | cpp |
-| 2026-01-21 | Leetcode | Fibonacci Number | cpp |
-| 2026-01-21 | Leetcode | Fibonacci Number | cpp |
-| 2026-01-21 | Leetcode | Fibonacci Number | cpp |
-| 2026-01-21 | Leetcode | Missing Number | cpp |
-| 2026-01-21 | Leetcode | Max Consecutive Ones | cpp |
-| 2026-01-21 | Leetcode | Generate Tag for Video Caption | python3 |
-| 2026-01-21 | Leetcode | Move Zeroes | cpp |
-| 2026-01-16 | Leetcode | Find the Duplicate Number | cpp |
-| 2026-01-16 | Leetcode | Find the Duplicate Number | cpp |
-| 2026-01-16 | Leetcode | Find the Duplicate Number | cpp |
-| 2026-01-16 | Leetcode | Find the Duplicate Number | cpp |
-| 2026-01-16 | Leetcode | Find the Duplicate Number | cpp |
-| 2026-01-16 | Leetcode | Find Common Elements Between Two Arrays | cpp |
-| 2026-01-16 | Leetcode | Find Common Elements Between Two Arrays | python3 |
-| 2026-01-11 | Leetcode | Remove Duplicates from Sorted Array | cpp |
-| 2026-01-11 | Leetcode | Find the Index of the First Occurrence in a String | python3 |
-| 2026-01-11 | Leetcode | Two Sum | cpp |
-| 2026-01-11 | Leetcode | Two Sum | cpp |
-| 2026-01-11 | Leetcode | Roman to Integer | cpp |
-| 2026-01-11 | Codeforces | Way Too Long Words | Python 3 |
-| 2025-11-12 | Codeforces | Watermelon | Python 3 |
-| 2025-08-02 | Leetcode | Plus One | python3 |
-| 2025-08-02 | Leetcode | Earliest Finish Time for Land and Water Rides I | python3 |
-| 2025-08-02 | Leetcode | Earliest Finish Time for Land and Water Rides I | python3 |
-| 2025-06-11 | Leetcode | Divide Two Integers | python3 |
-| 2025-06-11 | Leetcode | Reverse Integer | python3 |
-| 2025-06-11 | Leetcode | Add Two Numbers | python3 |
-| 2025-05-26 | Leetcode | Find Numbers with Even Number of Digits | python3 |
-| 2025-05-25 | Leetcode | Second Highest Salary | mysql |
-| 2025-05-25 | Leetcode | Find Words Containing Character | python3 |
-| 2025-05-25 | Leetcode | Finding 3-Digit Even Numbers | python3 |
-| 2025-05-25 | Leetcode | Add Binary | python3 |
-| 2025-05-22 | Leetcode | Clear Digits | python3 |
-| 2025-05-22 | Leetcode | Sqrt(x) | python3 |
-| 2025-05-22 | Leetcode | Length of Last Word | python3 |
-| 2025-05-22 | Leetcode | Pow(x, n) | python3 |
-| 2025-05-22 | Leetcode | Remove Element | python3 |
-| 2025-05-22 | Leetcode | Palindrome Number | python3 |
-| 2025-05-19 | Leetcode | Sort Colors | python3 |
-| 2025-05-19 | Leetcode | Sort Colors | python3 |
-| 2025-05-19 | Leetcode | Type of Triangle | python3 |
-| 2023-07-26 | Leetcode | Add Two Integers | python3 |
-| 2023-07-26 | Leetcode | Add Two Integers | python3 |
