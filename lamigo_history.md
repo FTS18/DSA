@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-20 | Leetcode | Maximum Product of Three Numbers | cpp |
 | 2026-09-19 | Leetcode | Maximum Absolute Sum of Any Subarray | cpp |
 | 2026-09-19 | Leetcode | House Robber | cpp |
 | 2026-09-19 | Leetcode | Maximum Product of Three Numbers | cpp |
