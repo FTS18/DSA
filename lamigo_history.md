@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-20 | Leetcode | Maximum Absolute Sum of Any Subarray | cpp |
 | 2026-09-20 | Leetcode | Minimum Absolute Difference in BST | cpp |
 | 2026-09-20 | Leetcode | Check ASCII Palindromic | cpp |
 | 2026-09-20 | Leetcode | Maximum Product of Three Numbers | cpp |
