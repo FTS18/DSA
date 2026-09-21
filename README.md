@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-269_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-270_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 269 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 270 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **320** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **321** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -181,6 +181,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Generate Tag for Video Caption](https://leetcode.com/problems/generate-tag-for-video-caption/) | python3 | [View Solution](./LeetCode/Unknown/generate-tag-for-video-caption) |
 | Codeforces | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1877/A) |
 | Codeforces | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/B) |
+| LeetCode | [Gray Code](https://leetcode.com/problems/gray-code/) | cpp | [View Solution](./LeetCode/Medium/89-gray-code) |
 | LeetCode | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | cpp | [View Solution](./LeetCode/Unknown/guess-number-higher-or-lower) |
 | LeetCode | [Happy Number](https://leetcode.com/problems/happy-number/) | cpp | [View Solution](./LeetCode/Unknown/happy-number) |
 | LeetCode | [Harshad Number](https://leetcode.com/problems/harshad-number/) | cpp | [View Solution](./LeetCode/Easy/3099-harshad-number) |
