@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-270_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-271_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 270 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 271 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **321** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **322** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -105,6 +105,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/514/A) |
 | LeetCode | [Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) | cpp | [View Solution](./LeetCode/Unknown/cinema-seat-allocation) |
 | LeetCode | [Clear Digits](https://leetcode.com/problems/clear-digits/) | python3 | [View Solution](./LeetCode/Unknown/clear-digits) |
+| LeetCode | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | cpp | [View Solution](./LeetCode/Easy/70-climbing-stairs) |
 | LeetCode | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | cpp | [View Solution](./LeetCode/Unknown/concatenation-of-array) |
 | Codeforces | [Construct an Array](https://codeforces.com/contest/2231/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2231/A) |
 | LeetCode | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | cpp | [View Solution](./LeetCode/Easy/3875-construct-uniform-parity-array-i) |
