@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-21 | Leetcode | Minimum One Bit Operations to Make Integers Zero | cpp |
 | 2026-09-20 | Leetcode | Basic Calculator II | cpp |
 | 2026-09-20 | Leetcode | Delete Leaves With a Given Value | cpp |
 | 2026-09-20 | Leetcode | Reverse Degree of a String | cpp |
