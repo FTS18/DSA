@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-267_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-269_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 267 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 269 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **318** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **320** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,19 +39,19 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 179 | `[██████░░░░]` (58.7%) |
-| **Medium** | 120 | `[████░░░░░░]` (39.3%) |
-| **Hard** | 6 | `[░░░░░░░░░░]` (2.0%) |
+| **Easy** | 179 | `[██████░░░░]` (58.1%) |
+| **Medium** | 122 | `[████░░░░░░]` (39.6%) |
+| **Hard** | 7 | `[░░░░░░░░░░]` (2.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
 | Array | 136 |
-| Math | 80 |
-| String | 65 |
+| Math | 82 |
+| String | 67 |
 | Hash Table | 55 |
-| Sorting | 50 |
+| Sorting | 51 |
 | Two Pointers | 46 |
 | Tree | 38 |
 | Binary Tree | 34 |
@@ -84,6 +84,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | cpp | [View Solution](./LeetCode/Easy/455-assign-cookies) |
 | LeetCode | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/637-average-of-levels-in-binary-tree) |
 | LeetCode | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/110-balanced-binary-tree) |
+| LeetCode | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | cpp | [View Solution](./LeetCode/Medium/227-basic-calculator-ii) |
 | LeetCode | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp | [View Solution](./LeetCode/Unknown/best-time-to-buy-and-sell-stock) |
 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | cpp | [View Solution](./LeetCode/Unknown/binary-search) |
 | LeetCode | [Binary Search Tree to Greater Sum Tree](https://leetcode.com/problems/binary-search-tree-to-greater-sum-tree/) | cpp | [View Solution](./LeetCode/Medium/1038-binary-search-tree-to-greater-sum-tree) |
@@ -253,6 +254,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum Moves to Reach Target Score](https://leetcode.com/problems/minimum-moves-to-reach-target-score/) | cpp | [View Solution](./LeetCode/Medium/2139-minimum-moves-to-reach-target-score) |
 | LeetCode | [Minimum Number of Pushes to Type Word I](https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/) | cpp | [View Solution](./LeetCode/Easy/3014-minimum-number-of-pushes-to-type-word-i) |
 | LeetCode | [Minimum Number of Steps to Make Two Strings Anagram](https://leetcode.com/problems/minimum-number-of-steps-to-make-two-strings-anagram/) | cpp | [View Solution](./LeetCode/Unknown/minimum-number-of-steps-to-make-two-strings-anagram) |
+| LeetCode | [Minimum One Bit Operations to Make Integers Zero](https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/) | cpp | [View Solution](./LeetCode/Hard/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | LeetCode | [Minimum Operations to Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/) | cpp | [View Solution](./LeetCode/Easy/3065-minimum-operations-to-exceed-threshold-value-i) |
 | LeetCode | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | cpp | [View Solution](./LeetCode/Medium/209-minimum-size-subarray-sum) |
 | LeetCode | [Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) | cpp | [View Solution](./LeetCode/Unknown/minimum-time-difference) |
