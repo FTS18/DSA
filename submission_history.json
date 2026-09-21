@@ -1,5 +1,21 @@
 [
   {
+    "id": "2148141165",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1789948676000,
+    "title": "Basic Calculator II",
+    "titleSlug": "basic-calculator-ii"
+  },
+  {
+    "id": "2148063105",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1789934658000,
+    "title": "Delete Leaves With a Given Value",
+    "titleSlug": "delete-leaves-with-a-given-value"
+  },
+  {
     "id": "2148018891",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -3479,10 +3495,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2148063105",
-    "title": "Delete Leaves With a Given Value",
-    "titleSlug": "delete-leaves-with-a-given-value",
-    "timestamp": 1789934658000,
+    "id": "2148375750",
+    "title": "Minimum One Bit Operations to Make Integers Zero",
+    "titleSlug": "minimum-one-bit-operations-to-make-integers-zero",
+    "timestamp": 1789973939000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
