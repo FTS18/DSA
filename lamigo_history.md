@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-09-25 | Leetcode | Find Minimum in Rotated Sorted Array | cpp |
+| 2026-09-25 | Leetcode | Kth Largest Sum in a Binary Tree | cpp |
 | 2026-09-25 | Leetcode | Count Nodes Equal to Average of Subtree | cpp |
 | 2026-09-24 | Leetcode | All Elements in Two Binary Search Trees | cpp |
 | 2026-09-24 | Leetcode | Queries on Number of Points Inside a Circle | cpp |
