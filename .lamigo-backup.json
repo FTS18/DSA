@@ -331,81 +331,88 @@
   "sync_history": [
     {
       "problems": [
-        "Merge Two Sorted Lists"
+        "Find Minimum in Rotated Sorted Array",
+        "Smallest Value After Replacing With Sum of Prime Factors",
+        "Print Words Vertically"
       ],
-      "problemsSynced": 1,
+      "problemsSynced": 3,
       "status": "success",
-      "timestamp": 1789261284458
+      "timestamp": 1790420141083
     },
     {
       "problems": [
-        "Smallest String Starting From Leaf"
+        "Univalued Binary Tree",
+        "Kth Largest Sum in a Binary Tree"
       ],
-      "problemsSynced": 1,
+      "problemsSynced": 2,
       "status": "success",
-      "timestamp": 1789256230813
+      "timestamp": 1790351247291
     },
     {
       "problems": [
-        "Merge k Sorted Lists"
+        "Count Nodes Equal to Average of Subtree",
+        "Queries on Number of Points Inside a Circle",
+        "Rearrange Array Elements by Sign"
       ],
-      "problemsSynced": 1,
+      "problemsSynced": 3,
       "status": "success",
-      "timestamp": 1789255292330
+      "timestamp": 1790311888774
     },
     {
       "problems": [
-        "Merge Intervals"
+        "Binary Tree Pruning"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789250089331
+      "timestamp": 1789994109300
     },
     {
       "problems": [
-        "Binary Tree Level Order Traversal"
+        "Climbing Stairs"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789249468155
+      "timestamp": 1789978987155
     },
     {
       "problems": [
-        "Path Sum II"
+        "Gray Code"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789231166755
+      "timestamp": 1789978535913
     },
     {
       "problems": [
-        "Maximum Depth of N-ary Tree"
+        "Minimum One Bit Operations to Make Integers Zero"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789222573659
+      "timestamp": 1789978408297
     },
     {
       "problems": [
-        "Minimum Depth of Binary Tree"
+        "Basic Calculator II"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789211113582
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1789199038287
+      "timestamp": 1789973703441
     },
     {
       "problems": [
-        "Integer to English Words"
+        "Delete Leaves With a Given Value"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1789198145564
+      "timestamp": 1789945094882
+    },
+    {
+      "problems": [
+        "Reverse Degree of a String"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1789930806497
     }
   ]
 }
