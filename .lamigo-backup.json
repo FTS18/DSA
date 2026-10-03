@@ -331,6 +331,15 @@
   "sync_history": [
     {
       "problems": [
+        "Reverse Substrings Between Each Pair of Parentheses",
+        "Evaluate the Bracket Pairs of a String"
+      ],
+      "problemsSynced": 2,
+      "status": "success",
+      "timestamp": 1790503826765
+    },
+    {
+      "problems": [
         "Find Minimum in Rotated Sorted Array",
         "Smallest Value After Replacing With Sum of Prime Factors",
         "Print Words Vertically"
@@ -405,14 +414,6 @@
       "problemsSynced": 1,
       "status": "success",
       "timestamp": 1789945094882
-    },
-    {
-      "problems": [
-        "Reverse Degree of a String"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1789930806497
     }
   ]
 }
