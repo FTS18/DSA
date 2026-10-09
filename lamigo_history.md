@@ -4,6 +4,15 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-10-05 | Leetcode | Valid Parenthesis String | cpp |
+| 2026-10-03 | Leetcode | Cells in a Range on an Excel Sheet | cpp |
+| 2026-10-02 | Leetcode | Construct Binary Search Tree from Preorder Traversal | cpp |
+| 2026-10-01 | Leetcode | Valid Parentheses | cpp |
+| 2026-09-30 | Leetcode | Maximum Nesting Depth of Two Valid Parentheses Strings | cpp |
+| 2026-09-30 | Leetcode | Determine if Two Events Have Conflict | cpp |
+| 2026-09-29 | Leetcode | Maximum Nesting Depth of Two Valid Parentheses Strings | cpp |
+| 2026-09-28 | Leetcode | Maximum Nesting Depth of the Parentheses | cpp |
+| 2026-09-28 | Leetcode | Maximum Nesting Depth of the Parentheses | cpp |
 | 2026-09-27 | Leetcode | Evaluate the Bracket Pairs of a String | cpp |
 | 2026-09-27 | Leetcode | Reverse Substrings Between Each Pair of Parentheses | cpp |
 | 2026-09-26 | Leetcode | Implement Trie (Prefix Tree) | cpp |
