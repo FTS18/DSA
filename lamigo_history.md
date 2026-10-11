@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-10-11 | Leetcode | Sum of Square Numbers | cpp |
 | 2026-10-11 | Leetcode | Island Perimeter | cpp |
 | 2026-10-11 | Leetcode | Flood Fill | cpp |
 | 2026-10-05 | Leetcode | Valid Parenthesis String | cpp |
