@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-179_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-189_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-14_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 179 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 189 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 14 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **193** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **203** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -89,9 +89,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | cpp | [View Solution](./LeetCode/Unknown/binary-tree-zigzag-level-order-traversal) |
 | LeetCode | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | cpp | [View Solution](./LeetCode/Medium/881-boats-to-save-people) |
 | Codeforces | [Buttons](https://codeforces.com/contest/1858/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1858/A) |
+| LeetCode | [Cells in a Range on an Excel Sheet](https://leetcode.com/problems/cells-in-a-range-on-an-excel-sheet/) | cpp | [View Solution](./LeetCode/Easy/2194-cells-in-a-range-on-an-excel-sheet) |
 | LeetCode | [Check ASCII Palindromic](https://leetcode.com/problems/check-ascii-palindromic/) | cpp | [View Solution](./LeetCode/Easy/4030-check-ascii-palindromic) |
 | LeetCode | [Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) | cpp | [View Solution](./LeetCode/Medium/1386-cinema-seat-allocation) |
 | LeetCode | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | cpp | [View Solution](./LeetCode/Easy/70-climbing-stairs) |
+| LeetCode | [Construct Binary Search Tree from Preorder Traversal](https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/) | cpp | [View Solution](./LeetCode/Unknown/construct-binary-search-tree-from-preorder-traversal) |
 | LeetCode | [Construct String from Binary Tree](https://leetcode.com/problems/construct-string-from-binary-tree/) | cpp | [View Solution](./LeetCode/Unknown/construct-string-from-binary-tree) |
 | LeetCode | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | cpp | [View Solution](./LeetCode/Unknown/construct-uniform-parity-array-i) |
 | LeetCode | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | cpp | [View Solution](./LeetCode/Easy/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -114,9 +116,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Design HashMap](https://leetcode.com/problems/design-hashmap/) | cpp | [View Solution](./LeetCode/Easy/706-design-hashmap) |
 | Codeforces | [Desorting](https://codeforces.com/contest/1853/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1853/A) |
 | LeetCode | [Detect Capital](https://leetcode.com/problems/detect-capital/) | cpp | [View Solution](./LeetCode/Unknown/detect-capital) |
+| LeetCode | [Determine if Two Events Have Conflict](https://leetcode.com/problems/determine-if-two-events-have-conflict/) | cpp | [View Solution](./LeetCode/Easy/2446-determine-if-two-events-have-conflict) |
 | LeetCode | [Distribute Elements Into Two Arrays I](https://leetcode.com/problems/distribute-elements-into-two-arrays-i/) | cpp | [View Solution](./LeetCode/Unknown/distribute-elements-into-two-arrays-i) |
 | LeetCode | [Elimination Game](https://leetcode.com/problems/elimination-game/) | cpp | [View Solution](./LeetCode/Medium/390-elimination-game) |
 | LeetCode | [Encode and Decode TinyURL](https://leetcode.com/problems/encode-and-decode-tinyurl/) | cpp | [View Solution](./LeetCode/Unknown/encode-and-decode-tinyurl) |
+| LeetCode | [Evaluate the Bracket Pairs of a String](https://leetcode.com/problems/evaluate-the-bracket-pairs-of-a-string/) | cpp | [View Solution](./LeetCode/Medium/1807-evaluate-the-bracket-pairs-of-a-string) |
 | Codeforces | [Extremely Round](https://codeforces.com/contest/1766/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1766/A) |
 | LeetCode | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | cpp | [View Solution](./LeetCode/Medium/34-find-first-and-last-position-of-element-in-sorted-array) |
 | LeetCode | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | cpp | [View Solution](./LeetCode/Easy/1979-find-greatest-common-divisor-of-array) |
@@ -131,6 +135,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Find Valid Matrix Given Row and Column Sums](https://leetcode.com/problems/find-valid-matrix-given-row-and-column-sums/) | cpp | [View Solution](./LeetCode/Medium/1605-find-valid-matrix-given-row-and-column-sums) |
 | LeetCode | [First Letter to Appear Twice](https://leetcode.com/problems/first-letter-to-appear-twice/) | cpp | [View Solution](./LeetCode/Easy/2351-first-letter-to-appear-twice) |
 | LeetCode | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | cpp | [View Solution](./LeetCode/Unknown/fizz-buzz) |
+| LeetCode | [Flood Fill](https://leetcode.com/problems/flood-fill/) | cpp | [View Solution](./LeetCode/Easy/733-flood-fill) |
 | Codeforces | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1899/A) |
 | Codeforces | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1877/A) |
 | LeetCode | [Gray Code](https://leetcode.com/problems/gray-code/) | cpp | [View Solution](./LeetCode/Medium/89-gray-code) |
@@ -157,6 +162,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Maximum Length Substring With Two Occurrences](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | cpp | [View Solution](./LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences) |
 | LeetCode | [Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) | cpp | [View Solution](./LeetCode/Unknown/maximum-level-sum-of-a-binary-tree) |
 | LeetCode | [Maximum Matching of Players With Trainers](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/) | cpp | [View Solution](./LeetCode/Medium/2410-maximum-matching-of-players-with-trainers) |
+| LeetCode | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | cpp | [View Solution](./LeetCode/Easy/1614-maximum-nesting-depth-of-the-parentheses) |
+| LeetCode | [Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) | cpp | [View Solution](./LeetCode/Medium/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | LeetCode | [Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/) | cpp | [View Solution](./LeetCode/Medium/1423-maximum-points-you-can-obtain-from-cards) |
 | LeetCode | [Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | cpp | [View Solution](./LeetCode/Easy/628-maximum-product-of-three-numbers) |
 | LeetCode | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | cpp | [View Solution](./LeetCode/Easy/1464-maximum-product-of-two-elements-in-an-array) |
@@ -227,6 +234,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | cpp | [View Solution](./LeetCode/Easy/206-reverse-linked-list) |
 | LeetCode | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | cpp | [View Solution](./LeetCode/Hard/25-reverse-nodes-in-k-group) |
 | LeetCode | [Reverse Odd Levels of Binary Tree](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/) | cpp | [View Solution](./LeetCode/Medium/2415-reverse-odd-levels-of-binary-tree) |
+| LeetCode | [Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/) | cpp | [View Solution](./LeetCode/Medium/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | LeetCode | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | cpp | [View Solution](./LeetCode/Easy/345-reverse-vowels-of-a-string) |
 | LeetCode | [Same Tree](https://leetcode.com/problems/same-tree/) | cpp | [View Solution](./LeetCode/Easy/100-same-tree) |
 | LeetCode | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | cpp | [View Solution](./LeetCode/Easy/700-search-in-a-binary-search-tree) |
@@ -252,6 +260,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | cpp | [View Solution](./LeetCode/Medium/167-two-sum-ii-input-array-is-sorted) |
 | LeetCode | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | cpp | [View Solution](./LeetCode/Easy/653-two-sum-iv-input-is-a-bst) |
 | LeetCode | [Univalued Binary Tree](https://leetcode.com/problems/univalued-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/965-univalued-binary-tree) |
+| LeetCode | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | cpp | [View Solution](./LeetCode/Unknown/valid-parentheses) |
+| LeetCode | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | cpp | [View Solution](./LeetCode/Medium/678-valid-parenthesis-string) |
 | LeetCode | [Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/) | cpp | [View Solution](./LeetCode/Hard/987-vertical-order-traversal-of-a-binary-tree) |
 | Codeforces | [Who Watches the Watchpig?](https://codeforces.com/contest/2245/problem/A) | PyPy 3-64 | [View Solution](./Codeforces/2245/A) |
 | Codeforces | [You Delete, I Delete](https://codeforces.com/contest/2248/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2248/A) |
