@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-299_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-300_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-51_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 299 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 300 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 51 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **350** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **351** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,20 +39,20 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 188 | `[██████░░░░]` (55.3%) |
-| **Medium** | 143 | `[████░░░░░░]` (42.1%) |
+| **Easy** | 189 | `[██████░░░░]` (55.3%) |
+| **Medium** | 144 | `[████░░░░░░]` (42.1%) |
 | **Hard** | 9 | `[░░░░░░░░░░]` (2.6%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 149 |
-| Math | 86 |
+| Array | 150 |
+| Math | 87 |
 | String | 79 |
 | Hash Table | 57 |
 | Sorting | 54 |
-| Two Pointers | 49 |
+| Two Pointers | 50 |
 | Tree | 47 |
 | Binary Tree | 43 |
 | Depth-First Search | 41 |
@@ -379,6 +379,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Sum in a Matrix](https://leetcode.com/problems/sum-in-a-matrix/) | cpp | [View Solution](./LeetCode/Medium/2679-sum-in-a-matrix) |
 | LeetCode | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-integers-with-maximum-digit-range) |
 | LeetCode | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-left-leaves) |
+| LeetCode | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | cpp | [View Solution](./LeetCode/Medium/633-sum-of-square-numbers) |
 | LeetCode | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | cpp | [View Solution](./LeetCode/Medium/129-sum-root-to-leaf-numbers) |
 | Codeforces | [Swap and Delete](https://codeforces.com/contest/1913/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1913/B) |
 | LeetCode | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list/) | cpp | [View Solution](./LeetCode/Unknown/swapping-nodes-in-a-linked-list) |
