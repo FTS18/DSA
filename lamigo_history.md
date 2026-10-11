@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-10-11 | Leetcode | Flood Fill | cpp |
 | 2026-10-05 | Leetcode | Valid Parenthesis String | cpp |
 | 2026-10-03 | Leetcode | Cells in a Range on an Excel Sheet | cpp |
 | 2026-10-02 | Leetcode | Construct Binary Search Tree from Preorder Traversal | cpp |
