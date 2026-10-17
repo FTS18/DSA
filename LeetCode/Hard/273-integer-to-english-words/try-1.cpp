@@ -4,15 +4,15 @@
  * Submission: Try 1
  * status: Accepted
  * Language: cpp
- * Date: 12/09/2026, 12:51:54
+ * Date: 12/09/2026, 12:46:52
  * Link: https://leetcode.com/problems/integer-to-english-words/
  */
 
 class Solution {
 public:
-    unordered_map<int,string> belowTen={{1,"One"},{2,"Two"},{3,"Three"},{4,"Four"},{5,"Five"},{6,"Six"},{7,"Seven"},{8,"Eight"},{9,"Nine"}};
-    unordered_map<int,string> belowTwenty={{10,"Ten"},{11,"Eleven"},{12,"Twelve"},{13,"Thirteen"},{14,"Fourteen"},{15,"Fifteen"},{16,"Sixteen"},{17,"Seventeen"},{18,"Eighteen"},{19,"Nineteen"}};
-    unordered_map<int,string> belowHundred={{20,"Twenty"},{30,"Thirty"},{40,"Forty"},{50,"Fifty"},{60,"Sixty"},{70,"Seventy"},{80,"Eighty"},{90,"Ninety"}};
+    map<int,string> belowTen={{1,"One"},{2,"Two"},{3,"Three"},{4,"Four"},{5,"Five"},{6,"Six"},{7,"Seven"},{8,"Eight"},{9,"Nine"}};
+    map<int,string> belowTwenty={{10,"Ten"},{11,"Eleven"},{12,"Twelve"},{13,"Thirteen"},{14,"Fourteen"},{15,"Fifteen"},{16,"Sixteen"},{17,"Seventeen"},{18,"Eighteen"},{19,"Nineteen"}};
+    map<int,string> belowHundred={{20,"Twenty"},{30,"Thirty"},{40,"Forty"},{50,"Fifty"},{60,"Sixty"},{70,"Seventy"},{80,"Eighty"},{90,"Ninety"}};
     string solve(int num){
         if(num<10)return belowTen[num];
         if(num<20)return belowTwenty[num];
