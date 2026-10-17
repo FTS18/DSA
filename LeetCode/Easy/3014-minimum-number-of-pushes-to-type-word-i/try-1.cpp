@@ -4,7 +4,7 @@
  * Submission: Try 1
  * status: Accepted
  * Language: cpp
- * Date: 31/07/2026, 23:30:38
+ * Date: 30/07/2026, 11:26:26
  * Link: https://leetcode.com/problems/minimum-number-of-pushes-to-type-word-i/
  */
 
