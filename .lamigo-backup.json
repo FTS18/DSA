@@ -1,5 +1,6 @@
 {
   "cf_dark_mode": true,
+  "daily_goal": 2,
   "darkMode": true,
   "friend_identities_v2": [
     {
@@ -270,91 +271,16 @@
   "own_username": "ananaydubey",
   "sync_history": [
     {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1791913542119
-    },
-    {
       "problems": [
-        "Find Valid Matrix Given Row and Column Sums"
+        "Sort the Matrix Diagonally",
+        "Sort the Matrix Diagonally",
+        "Sort Matrix by Diagonals",
+        "Most Frequent Subtree Sum",
+        "4Sum"
       ],
-      "problemsSynced": 1,
+      "problemsSynced": 70,
       "status": "success",
-      "timestamp": 1791833321006
-    },
-    {
-      "problems": [
-        "Flood Fill",
-        "Sum of Square Numbers"
-      ],
-      "problemsSynced": 2,
-      "status": "success",
-      "timestamp": 1791783842940
-    },
-    {
-      "problems": [
-        "Maximum Nesting Depth of Two Valid Parentheses Strings",
-        "Queries on Number of Points Inside a Circle",
-        "Sum of Square Numbers"
-      ],
-      "problemsSynced": 3,
-      "status": "success",
-      "timestamp": 1791758826322
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1791757496609
-    },
-    {
-      "problems": [],
-      "problemsSynced": 0,
-      "status": "success",
-      "timestamp": 1791727629735
-    },
-    {
-      "problems": [
-        "Valid Parenthesis String",
-        "Valid Parentheses",
-        "Cells in a Range on an Excel Sheet",
-        "Construct Binary Search Tree from Preorder Traversal",
-        "Maximum Nesting Depth of Two Valid Parentheses Strings"
-      ],
-      "problemsSynced": 6,
-      "status": "success",
-      "timestamp": 1791567765138
-    },
-    {
-      "problems": [
-        "Queries on Number of Points Inside a Circle",
-        "Evaluate the Bracket Pairs of a String"
-      ],
-      "problemsSynced": 2,
-      "status": "success",
-      "timestamp": 1790503825105
-    },
-    {
-      "problems": [
-        "Reverse Vowels of a String",
-        "Implement Trie (Prefix Tree)"
-      ],
-      "problemsSynced": 2,
-      "status": "success",
-      "timestamp": 1790439031496
-    },
-    {
-      "problems": [
-        "Count Nodes Equal to Average of Subtree",
-        "Reverse Vowels of a String",
-        "Print Words Vertically",
-        "Univalued Binary Tree",
-        "Find Minimum in Rotated Sorted Array"
-      ],
-      "problemsSynced": 5,
-      "status": "success",
-      "timestamp": 1790351247670
+      "timestamp": 1792236323574
     }
   ]
 }
