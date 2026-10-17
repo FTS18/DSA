@@ -4,7 +4,7 @@
  * Submission: Try 1
  * status: Accepted
  * Language: cpp
- * Date: 29/08/2026, 13:14:10
+ * Date: 29/08/2026, 13:13:58
  * Link: https://leetcode.com/problems/number-of-subarrays-with-lcm-equal-to-k/
  */
 
@@ -15,7 +15,7 @@ public:
         for(int i=0;i<nums.size();i++){
             long long l=1;
             for(int j=i;j<nums.size();j++){
-                l=lcm(l,nums[j]);
+                l=lcm(l,(long long)nums[j]);
                 if(l==k) ans++;
                 if(l>k) break;
             }
