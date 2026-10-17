@@ -4,7 +4,7 @@
  * Submission: Try 1
  * status: Accepted
  * Language: cpp
- * Date: 21/09/2026, 13:44:48
+ * Date: 21/09/2026, 13:42:40
  * Link: https://leetcode.com/problems/gray-code/
  */
 
