@@ -4,7 +4,7 @@
  * Submission: Try 2
  * status: Accepted
  * Language: cpp
- * Date: 01/09/2026, 16:42:56
+ * Date: 01/09/2026, 16:42:31
  * Link: https://leetcode.com/problems/merge-nodes-in-between-zeros/
  */
 
@@ -21,15 +21,13 @@
 class Solution {
 public:
     ListNode* mergeNodes(ListNode* head) {
-        ListNode* curr=head->next;
-        ListNode* ns=curr;
-        while(ns){
-            int s=0;
-            while(ns->val!=0)s+=ns->val,ns=ns->next;
-            curr->val=s;
-            ns=ns->next;
-            curr->next=ns;
-            curr=curr->next;
-        }return head->next;
+        vector<int> v;
+        int sum=0;
+        head=head->next;
+        while(head){(head->val!=0)?sum+=head->val:(v.push_back(sum),sum=0);head=head->next;}
+        ListNode* h=new ListNode(0);
+        ListNode* tail=h;
+        for(int x:v)tail->next=new ListNode(x),tail=tail->next;
+        return h->next;
     }
 };
