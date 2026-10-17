@@ -4,7 +4,7 @@
  * Submission: Try 1
  * status: Accepted
  * Language: cpp
- * Date: 20/09/2026, 05:03:51
+ * Date: 20/09/2026, 05:03:33
  * Link: https://leetcode.com/problems/maximum-product-of-three-numbers/
  */
 
