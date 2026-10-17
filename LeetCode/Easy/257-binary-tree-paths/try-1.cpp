@@ -4,7 +4,7 @@
  * Submission: Try 1
  * status: Accepted
  * Language: cpp
- * Date: 13/09/2026, 04:51:22
+ * Date: 13/09/2026, 04:51:11
  * Link: https://leetcode.com/problems/binary-tree-paths/
  */
 
