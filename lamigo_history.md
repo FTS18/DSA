@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-10-18 | Leetcode | Sliding Window Maximum | cpp |
 | 2026-10-17 | Leetcode | Sort the Matrix Diagonally | cpp |
 | 2026-10-17 | Leetcode | Sort the Matrix Diagonally | cpp |
 | 2026-10-17 | Leetcode | Sort the Matrix Diagonally | cpp |
