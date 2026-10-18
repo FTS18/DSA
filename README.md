@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-356_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-357_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 356 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 357 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **430** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **431** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,15 +39,15 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 192 | `[█████░░░░░]` (53.9%) |
-| **Medium** | 155 | `[████░░░░░░]` (43.5%) |
-| **Hard** | 9 | `[░░░░░░░░░░]` (2.5%) |
+| **Easy** | 192 | `[█████░░░░░]` (53.8%) |
+| **Medium** | 155 | `[████░░░░░░]` (43.4%) |
+| **Hard** | 10 | `[░░░░░░░░░░]` (2.8%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 158 |
+| Array | 159 |
 | Math | 92 |
 | String | 82 |
 | Hash Table | 60 |
@@ -421,6 +421,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Single Number II](https://leetcode.com/problems/single-number-ii/) | cpp | [View Solution](./LeetCode/Medium/137-single-number-ii) |
 | LeetCode | [Single Number III](https://leetcode.com/problems/single-number-iii/) | cpp | [View Solution](./LeetCode/Medium/260-single-number-iii) |
 | LeetCode | [Sleep](https://leetcode.com/problems/sleep/) | javascript | [View Solution](./LeetCode/Easy/2621-sleep) |
+| LeetCode | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | cpp | [View Solution](./LeetCode/Hard/239-sliding-window-maximum) |
 | Codeforces | [Slimes on a Line](https://codeforces.com/contest/2229/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2229/A) |
 | LeetCode | [Slowest Key](https://leetcode.com/problems/slowest-key/) | cpp | [View Solution](./LeetCode/Easy/1629-slowest-key) |
 | LeetCode | [Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | cpp | [View Solution](./LeetCode/Easy/3345-smallest-divisible-digit-product-i) |
