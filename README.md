@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-357_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-358_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 357 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 358 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **431** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **432** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 192 | `[█████░░░░░]` (53.8%) |
-| **Medium** | 155 | `[████░░░░░░]` (43.4%) |
+| **Easy** | 192 | `[█████░░░░░]` (53.6%) |
+| **Medium** | 156 | `[████░░░░░░]` (43.6%) |
 | **Hard** | 10 | `[░░░░░░░░░░]` (2.8%) |
 
 ## Top LeetCode Topics
@@ -49,9 +49,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | :--- | :--- |
 | Array | 159 |
 | Math | 92 |
-| String | 82 |
+| String | 83 |
+| Sorting | 61 |
 | Hash Table | 60 |
-| Sorting | 60 |
 | Two Pointers | 54 |
 | Tree | 48 |
 | Binary Tree | 44 |
@@ -110,6 +110,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Check Adjacent Digit Differences](https://leetcode.com/problems/check-adjacent-digit-differences/) | cpp | [View Solution](./LeetCode/Easy/3931-check-adjacent-digit-differences) |
 | LeetCode | [Check ASCII Palindromic](https://leetcode.com/problems/check-ascii-palindromic/) | cpp | [View Solution](./LeetCode/Easy/4030-check-ascii-palindromic) |
 | LeetCode | [Check Balanced String](https://leetcode.com/problems/check-balanced-string/) | cpp | [View Solution](./LeetCode/Easy/3340-check-balanced-string) |
+| LeetCode | [Check If a String Can Break Another String](https://leetcode.com/problems/check-if-a-string-can-break-another-string/) | cpp | [View Solution](./LeetCode/Medium/1433-check-if-a-string-can-break-another-string) |
 | LeetCode | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/) | cpp | [View Solution](./LeetCode/Easy/1752-check-if-array-is-sorted-and-rotated) |
 | Codeforces | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/514/A) |
 | LeetCode | [Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) | cpp | [View Solution](./LeetCode/Medium/1386-cinema-seat-allocation) |
