@@ -4805,5 +4805,13 @@
     "timestamp": 1690393958000,
     "title": "Add Two Integers",
     "titleSlug": "add-two-integers"
+  },
+  {
+    "id": "2175113897",
+    "title": "Sliding Window Maximum",
+    "titleSlug": "sliding-window-maximum",
+    "timestamp": 1792299895000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
   }
 ]
