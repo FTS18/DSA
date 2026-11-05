@@ -1,5 +1,13 @@
 [
   {
+    "id": "2175121732",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1792300774000,
+    "title": "Check If a String Can Break Another String",
+    "titleSlug": "check-if-a-string-can-break-another-string"
+  },
+  {
     "id": "2175113897",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -4815,10 +4823,34 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2175121732",
-    "title": "Check If a String Can Break Another String",
-    "titleSlug": "check-if-a-string-can-break-another-string",
-    "timestamp": 1792300774000,
+    "id": "2190076559",
+    "title": "Find the Distance Value Between Two Arrays",
+    "titleSlug": "find-the-distance-value-between-two-arrays",
+    "timestamp": 1793884850000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2176696121",
+    "title": "Double a Number Represented as a Linked List",
+    "titleSlug": "double-a-number-represented-as-a-linked-list",
+    "timestamp": 1792465032000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2176683313",
+    "title": "Hash Divided String",
+    "titleSlug": "hash-divided-string",
+    "timestamp": 1792462830000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2176680576",
+    "title": "Binary Subarrays With Sum",
+    "titleSlug": "binary-subarrays-with-sum",
+    "timestamp": 1792462297000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
