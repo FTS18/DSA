@@ -1,5 +1,13 @@
 [
   {
+    "id": "2190106972",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1793887822000,
+    "title": "Combination Sum",
+    "titleSlug": "combination-sum"
+  },
+  {
     "id": "2190076559",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -160,14 +168,6 @@
     "titleSlug": "maximum-alternating-sum-of-squares"
   },
   {
-    "id": "2170562106",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1791833306000,
-    "title": "Compare Version Numbers",
-    "titleSlug": "compare-version-numbers"
-  },
-  {
     "id": "2170415264",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -184,28 +184,12 @@
     "titleSlug": "sum-of-square-numbers"
   },
   {
-    "id": "2169697300",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1791758803000,
-    "title": "Valid Perfect Square",
-    "titleSlug": "valid-perfect-square"
-  },
-  {
     "id": "2169695144",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1791758316000,
     "title": "Sum of Square Numbers",
     "titleSlug": "sum-of-square-numbers"
-  },
-  {
-    "id": "2169691256",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1791757481000,
-    "title": "Sum of Squares of Special Elements ",
-    "titleSlug": "sum-of-squares-of-special-elements"
   },
   {
     "id": "2169690195",
@@ -320,14 +304,6 @@
     "titleSlug": "implement-trie-prefix-tree"
   },
   {
-    "id": "2153123001",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1790351210000,
-    "title": "Find Minimum in Rotated Sorted Array II",
-    "titleSlug": "find-minimum-in-rotated-sorted-array-ii"
-  },
-  {
     "id": "2152940958",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -340,14 +316,6 @@
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1790311876000,
-    "title": "Kth Largest Sum in a Binary Tree",
-    "titleSlug": "kth-largest-sum-in-a-binary-tree"
-  },
-  {
-    "id": "2152619554",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1790311850000,
     "title": "Kth Largest Sum in a Binary Tree",
     "titleSlug": "kth-largest-sum-in-a-binary-tree"
   },
@@ -488,36 +456,12 @@
     "titleSlug": "univalued-binary-tree"
   },
   {
-    "id": "2148626294",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789994077000,
-    "title": "Linked List in Binary Tree",
-    "titleSlug": "linked-list-in-binary-tree"
-  },
-  {
     "id": "2148610928",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789992821000,
     "title": "Binary Tree Pruning",
     "titleSlug": "binary-tree-pruning"
-  },
-  {
-    "id": "2148432871",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789978971000,
-    "title": "Climbing Stairs",
-    "titleSlug": "climbing-stairs"
-  },
-  {
-    "id": "2148432801",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789978965000,
-    "title": "Climbing Stairs",
-    "titleSlug": "climbing-stairs"
   },
   {
     "id": "2148431388",
@@ -528,26 +472,10 @@
     "titleSlug": "climbing-stairs"
   },
   {
-    "id": "2148427680",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789978517000,
-    "title": "Gray Code",
-    "titleSlug": "gray-code"
-  },
-  {
     "id": "2148427371",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789978488000,
-    "title": "Gray Code",
-    "titleSlug": "gray-code"
-  },
-  {
-    "id": "2148425920",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789978360000,
     "title": "Gray Code",
     "titleSlug": "gray-code"
   },
@@ -568,28 +496,12 @@
     "titleSlug": "basic-calculator-ii"
   },
   {
-    "id": "2148125877",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789945075000,
-    "title": "Sort Vowels in a String",
-    "titleSlug": "sort-vowels-in-a-string"
-  },
-  {
     "id": "2148063105",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789934658000,
     "title": "Delete Leaves With a Given Value",
     "titleSlug": "delete-leaves-with-a-given-value"
-  },
-  {
-    "id": "2148024298",
-    "lang": "python3",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789930783000,
-    "title": "Double Modular Exponentiation",
-    "titleSlug": "double-modular-exponentiation"
   },
   {
     "id": "2148018891",
@@ -608,28 +520,12 @@
     "titleSlug": "maximum-absolute-sum-of-any-subarray"
   },
   {
-    "id": "2147119741",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789868252000,
-    "title": "Minimum Absolute Difference in BST",
-    "titleSlug": "minimum-absolute-difference-in-bst"
-  },
-  {
     "id": "2147112043",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789866444000,
     "title": "Maximum Product Subarray",
     "titleSlug": "maximum-product-subarray"
-  },
-  {
-    "id": "2147103326",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789864341000,
-    "title": "Check ASCII Palindromic",
-    "titleSlug": "check-ascii-palindromic"
   },
   {
     "id": "2147098357",
@@ -648,14 +544,6 @@
     "titleSlug": "maximum-product-of-three-numbers"
   },
   {
-    "id": "2147096550",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789862792000,
-    "title": "Maximum Product of Three Numbers",
-    "titleSlug": "maximum-product-of-three-numbers"
-  },
-  {
     "id": "2147096502",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -664,26 +552,10 @@
     "titleSlug": "maximum-product-of-three-numbers"
   },
   {
-    "id": "2147095097",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789862480000,
-    "title": "Maximum Subarray",
-    "titleSlug": "maximum-subarray"
-  },
-  {
     "id": "2147093958",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789862211000,
-    "title": "Maximum Absolute Sum of Any Subarray",
-    "titleSlug": "maximum-absolute-sum-of-any-subarray"
-  },
-  {
-    "id": "2147092312",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789861798000,
     "title": "Maximum Absolute Sum of Any Subarray",
     "titleSlug": "maximum-absolute-sum-of-any-subarray"
   },
@@ -704,14 +576,6 @@
     "titleSlug": "maximum-product-of-three-numbers"
   },
   {
-    "id": "2147088286",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789860813000,
-    "title": "Maximum Product of Three Numbers",
-    "titleSlug": "maximum-product-of-three-numbers"
-  },
-  {
     "id": "2147087115",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -728,28 +592,12 @@
     "titleSlug": "maximum-subarray"
   },
   {
-    "id": "2147080215",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789858837000,
-    "title": "Minimize String Length",
-    "titleSlug": "minimize-string-length"
-  },
-  {
     "id": "2147079550",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789858696000,
     "title": "Vertical Order Traversal of a Binary Tree",
     "titleSlug": "vertical-order-traversal-of-a-binary-tree"
-  },
-  {
-    "id": "2147069802",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789856571000,
-    "title": "Lowest Common Ancestor of a Binary Tree",
-    "titleSlug": "lowest-common-ancestor-of-a-binary-tree"
   },
   {
     "id": "2147069662",
@@ -1136,28 +984,12 @@
     "titleSlug": "swapping-nodes-in-a-linked-list"
   },
   {
-    "id": "2140077391",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789261263000,
-    "title": "Swap Nodes in Pairs",
-    "titleSlug": "swap-nodes-in-pairs"
-  },
-  {
     "id": "2140060041",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789257016000,
     "title": "Merge Two Sorted Lists",
     "titleSlug": "merge-two-sorted-lists"
-  },
-  {
-    "id": "2140056519",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789256208000,
-    "title": "Same Tree",
-    "titleSlug": "same-tree"
   },
   {
     "id": "2140055364",
@@ -1176,14 +1008,6 @@
     "titleSlug": "binary-tree-paths"
   },
   {
-    "id": "2140052715",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789255271000,
-    "title": "Binary Tree Paths",
-    "titleSlug": "binary-tree-paths"
-  },
-  {
     "id": "2140048350",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -1192,28 +1016,12 @@
     "titleSlug": "merge-k-sorted-lists"
   },
   {
-    "id": "2140026956",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789250067000,
-    "title": "Merge Intervals",
-    "titleSlug": "merge-intervals"
-  },
-  {
     "id": "2140025611",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789249845000,
     "title": "Merge Intervals",
     "titleSlug": "merge-intervals"
-  },
-  {
-    "id": "2140023224",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789249455000,
-    "title": "Binary Tree Level Order Traversal",
-    "titleSlug": "binary-tree-level-order-traversal"
   },
   {
     "id": "2140022634",
@@ -1232,28 +1040,12 @@
     "titleSlug": "path-sum-ii"
   },
   {
-    "id": "2139578756",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789223641000,
-    "title": "Path Sum",
-    "titleSlug": "path-sum"
-  },
-  {
     "id": "2139566081",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789222918000,
     "title": "Sum of Left Leaves",
     "titleSlug": "sum-of-left-leaves"
-  },
-  {
-    "id": "2139560862",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789222553000,
-    "title": "Diameter of Binary Tree",
-    "titleSlug": "diameter-of-binary-tree"
   },
   {
     "id": "2139434601",
@@ -1264,28 +1056,12 @@
     "titleSlug": "reverse-odd-levels-of-binary-tree"
   },
   {
-    "id": "2139416029",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789211028000,
-    "title": "Invert Binary Tree",
-    "titleSlug": "invert-binary-tree"
-  },
-  {
     "id": "2139412100",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789210715000,
     "title": "Minimum Depth of Binary Tree",
     "titleSlug": "minimum-depth-of-binary-tree"
-  },
-  {
-    "id": "2139266528",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789198998000,
-    "title": "Minimum Deletions to Make Character Frequencies Unique",
-    "titleSlug": "minimum-deletions-to-make-character-frequencies-unique"
   },
   {
     "id": "2139258544",
@@ -1296,26 +1072,10 @@
     "titleSlug": "maximum-depth-of-n-ary-tree"
   },
   {
-    "id": "2139256029",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789198127000,
-    "title": "Maximum Depth of Binary Tree",
-    "titleSlug": "maximum-depth-of-binary-tree"
-  },
-  {
     "id": "2139250931",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789197714000,
-    "title": "Integer to English Words",
-    "titleSlug": "integer-to-english-words"
-  },
-  {
-    "id": "2139247016",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789197412000,
     "title": "Integer to English Words",
     "titleSlug": "integer-to-english-words"
   },
@@ -1328,28 +1088,12 @@
     "titleSlug": "minimum-deletions-to-make-character-frequencies-unique"
   },
   {
-    "id": "2139230601",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1789196209000,
-    "title": "Minimum Deletions to Make Character Frequencies Unique",
-    "titleSlug": "minimum-deletions-to-make-character-frequencies-unique"
-  },
-  {
     "id": "2139228161",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1789196035000,
     "title": "Minimum Deletions to Make Array Beautiful",
     "titleSlug": "minimum-deletions-to-make-array-beautiful"
-  },
-  {
-    "id": "2136805499",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788982877000,
-    "title": "Kth Smallest Element in a BST",
-    "titleSlug": "kth-smallest-element-in-a-bst"
   },
   {
     "id": "2136794739",
@@ -1368,14 +1112,6 @@
     "titleSlug": "sum-root-to-leaf-numbers"
   },
   {
-    "id": "2136706095",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788976915000,
-    "title": "Count Commas in Range II",
-    "titleSlug": "count-commas-in-range-ii"
-  },
-  {
     "id": "2136698302",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -1388,14 +1124,6 @@
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1788906800000,
-    "title": "Harshad Number",
-    "titleSlug": "harshad-number"
-  },
-  {
-    "id": "2135668463",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788906782000,
     "title": "Harshad Number",
     "titleSlug": "harshad-number"
   },
@@ -1488,14 +1216,6 @@
     "titleSlug": "detect-capital"
   },
   {
-    "id": "2130583649",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788517708000,
-    "title": "Relocate Marbles",
-    "titleSlug": "relocate-marbles"
-  },
-  {
     "id": "2130577262",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -1512,28 +1232,12 @@
     "titleSlug": "delete-nodes-from-linked-list-present-in-array"
   },
   {
-    "id": "2129681694",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788444177000,
-    "title": "Construct Uniform Parity Array II",
-    "titleSlug": "construct-uniform-parity-array-ii"
-  },
-  {
     "id": "2129643972",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1788441920000,
     "title": "Max Number of K-Sum Pairs",
     "titleSlug": "max-number-of-k-sum-pairs"
-  },
-  {
-    "id": "2129634226",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788441300000,
-    "title": "Divide Players Into Teams of Equal Skill",
-    "titleSlug": "divide-players-into-teams-of-equal-skill"
   },
   {
     "id": "2129604394",
@@ -1544,28 +1248,12 @@
     "titleSlug": "n-ary-tree-postorder-traversal"
   },
   {
-    "id": "2129602855",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788439127000,
-    "title": "N-ary Tree Preorder Traversal",
-    "titleSlug": "n-ary-tree-preorder-traversal"
-  },
-  {
     "id": "2129602742",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1788439120000,
     "title": "N-ary Tree Preorder Traversal",
     "titleSlug": "n-ary-tree-preorder-traversal"
-  },
-  {
-    "id": "2129033532",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788396053000,
-    "title": "Minimum Operations to Make a Uni-Value Grid",
-    "titleSlug": "minimum-operations-to-make-a-uni-value-grid"
   },
   {
     "id": "2128996100",
@@ -1584,26 +1272,10 @@
     "titleSlug": "binary-tree-postorder-traversal"
   },
   {
-    "id": "2128995210",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788388248000,
-    "title": "Binary Tree Postorder Traversal",
-    "titleSlug": "binary-tree-postorder-traversal"
-  },
-  {
     "id": "2128994858",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1788388178000,
-    "title": "Binary Tree Preorder Traversal",
-    "titleSlug": "binary-tree-preorder-traversal"
-  },
-  {
-    "id": "2128994587",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788388122000,
     "title": "Binary Tree Preorder Traversal",
     "titleSlug": "binary-tree-preorder-traversal"
   },
@@ -1624,28 +1296,12 @@
     "titleSlug": "construct-uniform-parity-array-i"
   },
   {
-    "id": "2127241385",
-    "lang": "javascript",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788268598000,
-    "title": "Sleep",
-    "titleSlug": "sleep"
-  },
-  {
     "id": "2127238728",
     "lang": "javascript",
     "statusDisplay": "Accepted",
     "timestamp": 1788268439000,
     "title": "Counter",
     "titleSlug": "counter"
-  },
-  {
-    "id": "2127233781",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788268126000,
-    "title": "Ugly Number",
-    "titleSlug": "ugly-number"
   },
   {
     "id": "2127190329",
@@ -1664,28 +1320,12 @@
     "titleSlug": "merge-nodes-in-between-zeros"
   },
   {
-    "id": "2127140129",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788261151000,
-    "title": "Merge Nodes in Between Zeros",
-    "titleSlug": "merge-nodes-in-between-zeros"
-  },
-  {
     "id": "2127129079",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1788260343000,
     "title": "Merge Nodes in Between Zeros",
     "titleSlug": "merge-nodes-in-between-zeros"
-  },
-  {
-    "id": "2127114158",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1788259312000,
-    "title": "Minimum Moves to Equal Array Elements II",
-    "titleSlug": "minimum-moves-to-equal-array-elements-ii"
   },
   {
     "id": "2127105644",
@@ -1912,28 +1552,12 @@
     "titleSlug": "number-of-subarrays-with-lcm-equal-to-k"
   },
   {
-    "id": "2123595125",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1787989438000,
-    "title": "Number of Subarrays With LCM Equal to K",
-    "titleSlug": "number-of-subarrays-with-lcm-equal-to-k"
-  },
-  {
     "id": "2123594755",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1787989406000,
     "title": "Number of Subarrays With GCD Equal to K",
     "titleSlug": "number-of-subarrays-with-gcd-equal-to-k"
-  },
-  {
-    "id": "2123336499",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1787959106000,
-    "title": "Day of the Year",
-    "titleSlug": "day-of-the-year"
   },
   {
     "id": "2123329969",
@@ -1944,14 +1568,6 @@
     "titleSlug": "minimum-cuts-to-divide-a-circle"
   },
   {
-    "id": "2123327764",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1787956990000,
-    "title": "Count Total Number of Colored Cells",
-    "titleSlug": "count-total-number-of-colored-cells"
-  },
-  {
     "id": "2123327243",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -1960,28 +1576,12 @@
     "titleSlug": "count-total-number-of-colored-cells"
   },
   {
-    "id": "2123323380",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1787956033000,
-    "title": "Watering Plants",
-    "titleSlug": "watering-plants"
-  },
-  {
     "id": "2123319420",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1787955214000,
     "title": "Maximum Unique Subarray Sum After Deletion",
     "titleSlug": "maximum-unique-subarray-sum-after-deletion"
-  },
-  {
-    "id": "2123308749",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1787953152000,
-    "title": "Find the Value of the Partition",
-    "titleSlug": "find-the-value-of-the-partition"
   },
   {
     "id": "2123305100",
@@ -1998,17 +1598,6 @@
     "timestamp": 1787872787000,
     "title": "Find Greatest Common Divisor of Array",
     "titleSlug": "find-greatest-common-divisor-of-array"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "388606931",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1787855418000,
-    "title": "In Search of an Easy Problem",
-    "titleSlug": "1030/A"
   },
   {
     "difficulty": "Easy",
@@ -2044,36 +1633,6 @@
     "timestamp": 1787748706000,
     "title": "Remove Linked List Elements",
     "titleSlug": "remove-linked-list-elements"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "388340288",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1787653593000,
-    "title": "Plus One on the Subset",
-    "titleSlug": "1624/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "388339973",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1787653392000,
-    "title": "Make AP",
-    "titleSlug": "1624/B"
-  },
-  {
-    "id": "2119497522",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1787652019000,
-    "title": "Number of Arithmetic Triplets",
-    "titleSlug": "number-of-arithmetic-triplets"
   },
   {
     "id": "2119492979",
@@ -2172,14 +1731,6 @@
     "titleSlug": "minimum-operations-to-exceed-threshold-value-i"
   },
   {
-    "id": "2113141434",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1787165247000,
-    "title": "Set Matrix Zeroes",
-    "titleSlug": "set-matrix-zeroes"
-  },
-  {
     "id": "2113139723",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2202,28 +1753,6 @@
     "timestamp": 1786985426000,
     "title": "Assign Cookies",
     "titleSlug": "assign-cookies"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "387461484",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1786984103000,
-    "title": "Required Remainder",
-    "titleSlug": "1374/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "387460356",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1786983920000,
-    "title": "Multiply by 2, divide by 6",
-    "titleSlug": "1374/B"
   },
   {
     "id": "2110030698",
@@ -2274,14 +1803,6 @@
     "titleSlug": "convert-the-temperature"
   },
   {
-    "id": "2109305823",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1786901971000,
-    "title": "Linked List Cycle II",
-    "titleSlug": "linked-list-cycle-ii"
-  },
-  {
     "id": "2109305421",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2290,28 +1811,12 @@
     "titleSlug": "linked-list-cycle-ii"
   },
   {
-    "id": "2107076936",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1786744472000,
-    "title": "Maximum Length Substring With Two Occurrences",
-    "titleSlug": "maximum-length-substring-with-two-occurrences"
-  },
-  {
     "id": "2107074372",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1786744017000,
     "title": "Maximum Length Substring With Two Occurrences",
     "titleSlug": "maximum-length-substring-with-two-occurrences"
-  },
-  {
-    "id": "2106973930",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1786733347000,
-    "title": "Palindrome Linked List",
-    "titleSlug": "palindrome-linked-list"
   },
   {
     "difficulty": "Easy",
@@ -2341,17 +1846,6 @@
     "titleSlug": "linked-list-cycle"
   },
   {
-    "difficulty": "Easy",
-    "id": "386952157",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1786645768000,
-    "title": "Vika and Her Friends",
-    "titleSlug": "1848/A"
-  },
-  {
     "id": "2105814534",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2374,17 +1868,6 @@
     "timestamp": 1786642548000,
     "title": "Middle of the Linked List",
     "titleSlug": "middle-of-the-linked-list"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "386820084",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1786559386000,
-    "title": "Translation",
-    "titleSlug": "41/A"
   },
   {
     "id": "2104626977",
@@ -2411,34 +1894,12 @@
     "titleSlug": "minimum-size-subarray-sum"
   },
   {
-    "difficulty": "Easy",
-    "id": "386663296",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1786473614000,
-    "title": "In Search of an Easy Problem",
-    "titleSlug": "1030/A"
-  },
-  {
     "id": "2103322886",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1786473306000,
     "title": "Subtract the Product and Sum of Digits of an Integer",
     "titleSlug": "subtract-the-product-and-sum-of-digits-of-an-integer"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "386662260",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1786473086000,
-    "title": "El fucho",
-    "titleSlug": "2155/A"
   },
   {
     "id": "2103310171",
@@ -2481,14 +1942,6 @@
     "titleSlug": "two-sum"
   },
   {
-    "id": "2098491999",
-    "lang": "mysql",
-    "statusDisplay": "Accepted",
-    "timestamp": 1786141385000,
-    "title": "User Activity for the Past 30 Days I",
-    "titleSlug": "user-activity-for-the-past-30-days-i"
-  },
-  {
     "id": "2098490585",
     "lang": "mysql",
     "statusDisplay": "Accepted",
@@ -2497,133 +1950,12 @@
     "titleSlug": "customers-who-bought-all-products"
   },
   {
-    "difficulty": "Easy",
-    "id": "385862093",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1786008646000,
-    "title": "Doremy's Paint 3",
-    "titleSlug": "1890/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385806396",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785960480000,
-    "title": "How Much Does Daytona Cost?",
-    "titleSlug": "1878/A"
-  },
-  {
     "id": "2095629382",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1785948837000,
     "title": "Find Missing Elements",
     "titleSlug": "find-missing-elements"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385782208",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785947636000,
-    "title": "Bit++",
-    "titleSlug": "282/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385745298",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785926284000,
-    "title": "Jagged Swaps",
-    "titleSlug": "1896/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385744805",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785925922000,
-    "title": "Odd Divisor",
-    "titleSlug": "1475/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385743166",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785924688000,
-    "title": "Cover in Water",
-    "titleSlug": "1900/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385742170",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785924072000,
-    "title": "Make it Divisible by 25",
-    "titleSlug": "1593/B"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385671116",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 1000,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785861883000,
-    "title": "Marenol (easy version)",
-    "titleSlug": "2254/C1"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385649867",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785859743000,
-    "title": "Evanescent",
-    "titleSlug": "2254/B"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385572048",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785854966000,
-    "title": "Riptide",
-    "titleSlug": "2254/A"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "385510040",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785832040000,
-    "title": "Sum of Medians",
-    "titleSlug": "1440/B"
   },
   {
     "id": "2093091791",
@@ -2642,28 +1974,12 @@
     "titleSlug": "largest-integer-with-given-digit-sum"
   },
   {
-    "id": "2091244214",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785668026000,
-    "title": "Count Subarrays With Even Odd Ratio I",
-    "titleSlug": "count-subarrays-with-even-odd-ratio-i"
-  },
-  {
     "id": "2091215064",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1785666333000,
     "title": "Maximize Pair Strength Using GCD",
     "titleSlug": "maximize-pair-strength-using-gcd"
-  },
-  {
-    "id": "2091196329",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785665231000,
-    "title": "Remove Nodes From Linked List",
-    "titleSlug": "remove-nodes-from-linked-list"
   },
   {
     "id": "2091184672",
@@ -2678,7 +1994,7 @@
     "id": "385187033",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1000,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1785603891000,
     "title": "Merge to Match",
@@ -2689,7 +2005,7 @@
     "id": "385175326",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 800,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1785601545000,
     "title": "You Delete, I Delete",
@@ -2753,14 +2069,6 @@
     "titleSlug": "1853/A"
   },
   {
-    "id": "2087017330",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785390986000,
-    "title": "Minimum Number of Pushes to Type Word I",
-    "titleSlug": "minimum-number-of-pushes-to-type-word-i"
-  },
-  {
     "id": "2086991482",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2791,65 +2099,6 @@
     "titleSlug": "1899/A"
   },
   {
-    "id": "2085358925",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785273860000,
-    "title": "Number Complement",
-    "titleSlug": "number-complement"
-  },
-  {
-    "id": "2085352221",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785272902000,
-    "title": "Peak Index in a Mountain Array",
-    "titleSlug": "peak-index-in-a-mountain-array"
-  },
-  {
-    "id": "2085345474",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785272006000,
-    "title": "Find Peak Element",
-    "titleSlug": "find-peak-element"
-  },
-  {
-    "id": "2085301490",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785267638000,
-    "title": "Find Unique Binary String",
-    "titleSlug": "find-unique-binary-string"
-  },
-  {
-    "id": "2085293704",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785267028000,
-    "title": "Find Unique Binary String",
-    "titleSlug": "find-unique-binary-string"
-  },
-  {
-    "id": "2085293497",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785267014000,
-    "title": "Find Unique Binary String",
-    "titleSlug": "find-unique-binary-string"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "384671037",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1785261581000,
-    "title": "Buttons",
-    "titleSlug": "1858/A"
-  },
-  {
     "difficulty": "Easy",
     "id": "384617932",
     "lang": "C++23 (GCC 14-64, msys2)",
@@ -2861,26 +2110,10 @@
     "titleSlug": "1866/A"
   },
   {
-    "id": "2084607090",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785234169000,
-    "title": "Maximum Product of Two Digits",
-    "titleSlug": "maximum-product-of-two-digits"
-  },
-  {
     "id": "2084570504",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1785232511000,
-    "title": "Maximum Product of Two Elements in an Array",
-    "titleSlug": "maximum-product-of-two-elements-in-an-array"
-  },
-  {
-    "id": "2084569857",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785232482000,
     "title": "Maximum Product of Two Elements in an Array",
     "titleSlug": "maximum-product-of-two-elements-in-an-array"
   },
@@ -2902,22 +2135,6 @@
     "timestamp": 1785185365000,
     "title": "Swap and Delete",
     "titleSlug": "1913/B"
-  },
-  {
-    "id": "2083909407",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785182320000,
-    "title": "Maximum Number of Vowels in a Substring of Given Length",
-    "titleSlug": "maximum-number-of-vowels-in-a-substring-of-given-length"
-  },
-  {
-    "id": "2083900191",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1785181514000,
-    "title": "Maximum Average Subarray I",
-    "titleSlug": "maximum-average-subarray-i"
   },
   {
     "id": "2083878894",
@@ -2950,17 +2167,6 @@
     "titleSlug": "1877/A"
   },
   {
-    "difficulty": "Easy",
-    "id": "383152751",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1784289567000,
-    "title": "Halloumi Boxes",
-    "titleSlug": "1903/A"
-  },
-  {
     "id": "2070289348",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -2973,7 +2179,7 @@
     "id": "382996322",
     "lang": "PyPy 3-64",
     "platform": "codeforces",
-    "rating": 800,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1784218458000,
     "title": "Who Watches the Watchpig?",
@@ -2984,89 +2190,11 @@
     "id": "382976517",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1100,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1784215391000,
     "title": "Delete and Concatenate",
     "titleSlug": "2245/B"
-  },
-  {
-    "id": "2068321899",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1784102607000,
-    "title": "Number of Elapsed Seconds Between Two Times",
-    "titleSlug": "number-of-elapsed-seconds-between-two-times"
-  },
-  {
-    "id": "2068302542",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1784101319000,
-    "title": "Valid Square",
-    "titleSlug": "valid-square"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "382276288",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 900,
-    "statusDisplay": "Accepted",
-    "timestamp": 1783870966000,
-    "title": "ezraft and Array",
-    "titleSlug": "2246/B"
-  },
-  {
-    "difficulty": "Easy",
-    "id": "382268041",
-    "lang": "C++23 (GCC 14-64, msys2)",
-    "platform": "codeforces",
-    "rating": 800,
-    "statusDisplay": "Accepted",
-    "timestamp": 1783869813000,
-    "title": "farmpiggie and Subset Sum",
-    "titleSlug": "2246/A"
-  },
-  {
-    "id": "2063384567",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1783735508000,
-    "title": "Longest Substring Without Repeating Characters",
-    "titleSlug": "longest-substring-without-repeating-characters"
-  },
-  {
-    "id": "2062892099",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1783689926000,
-    "title": "Count Digit Appearances",
-    "titleSlug": "count-digit-appearances"
-  },
-  {
-    "id": "2062832521",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1783685603000,
-    "title": "Adding Spaces to a String",
-    "titleSlug": "adding-spaces-to-a-string"
-  },
-  {
-    "id": "2062813848",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1783684169000,
-    "title": "Unique Middle Element",
-    "titleSlug": "unique-middle-element"
-  },
-  {
-    "id": "2062806728",
-    "lang": "cpp",
-    "statusDisplay": "Accepted",
-    "timestamp": 1783683622000,
-    "title": "Sum of Integers with Maximum Digit Range",
-    "titleSlug": "sum-of-integers-with-maximum-digit-range"
   },
   {
     "id": "2057305223",
@@ -3081,18 +2209,18 @@
     "id": "380856096",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1100,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1782870190000,
     "title": "Good times Good times",
     "titleSlug": "2241/B"
   },
   {
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "id": "380820884",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1000,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1782837049000,
     "title": "RemovevomeR",
@@ -3103,7 +2231,7 @@
     "id": "380787848",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 800,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1782834024000,
     "title": "Divide and Conquer",
@@ -4855,10 +3983,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2190106972",
+    "id": "2191190808",
     "title": "Combination Sum",
     "titleSlug": "combination-sum",
-    "timestamp": 1793887822000,
+    "timestamp": 1794044412000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
