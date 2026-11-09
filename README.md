@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-364_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-365_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 364 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 365 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **438** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **439** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,20 +39,20 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 192 | `[█████░░░░░]` (53.2%) |
-| **Medium** | 159 | `[████░░░░░░]` (44.0%) |
-| **Hard** | 10 | `[░░░░░░░░░░]` (2.8%) |
+| **Easy** | 193 | `[█████░░░░░]` (52.9%) |
+| **Medium** | 162 | `[████░░░░░░]` (44.4%) |
+| **Hard** | 10 | `[░░░░░░░░░░]` (2.7%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 160 |
+| Array | 163 |
 | Math | 93 |
 | String | 84 |
+| Sorting | 62 |
 | Hash Table | 61 |
-| Sorting | 61 |
-| Two Pointers | 54 |
+| Two Pointers | 55 |
 | Tree | 48 |
 | Binary Tree | 44 |
 | Depth-First Search | 42 |
@@ -450,6 +450,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Stone Game](https://leetcode.com/problems/stone-game/) | cpp | [View Solution](./LeetCode/Medium/877-stone-game) |
 | LeetCode | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | cpp | [View Solution](./LeetCode/Medium/2396-strictly-palindromic-number) |
 | LeetCode | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | cpp | [View Solution](./LeetCode/Unknown/subarrays-distinct-element-sum-of-squares-i) |
+| LeetCode | [Subsets](https://leetcode.com/problems/subsets/) | cpp | [View Solution](./LeetCode/Medium/78-subsets) |
 | LeetCode | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | cpp | [View Solution](./LeetCode/Easy/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | LeetCode | [Sum in a Matrix](https://leetcode.com/problems/sum-in-a-matrix/) | cpp | [View Solution](./LeetCode/Medium/2679-sum-in-a-matrix) |
 | LeetCode | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-gcd-of-formed-pairs) |
