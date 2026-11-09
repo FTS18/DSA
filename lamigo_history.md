@@ -7,6 +7,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-11-07 | Leetcode | Combinations | cpp |
 | 2026-11-07 | Leetcode | Combination Sum | cpp |
 | 2026-11-05 | Leetcode | Combination Sum | cpp |
+| 2026-11-05 | Leetcode | Subsets | cpp |
 | 2026-11-05 | Leetcode | Find the Distance Value Between Two Arrays | cpp |
 | 2026-10-20 | Leetcode | Double a Number Represented as a Linked List | cpp |
 | 2026-10-20 | Leetcode | Hash Divided String | cpp |
