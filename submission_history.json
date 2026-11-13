@@ -1,11 +1,35 @@
 [
   {
+    "id": "2194179878",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1794431386000,
+    "title": "Insert Interval",
+    "titleSlug": "insert-interval"
+  },
+  {
     "id": "2193464065",
     "lang": "cpp",
     "statusDisplay": "Accepted",
     "timestamp": 1794344486000,
     "title": "Letter Combinations of a Phone Number",
     "titleSlug": "letter-combinations-of-a-phone-number"
+  },
+  {
+    "id": "2192795879",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1794265458000,
+    "title": "Valid Sudoku",
+    "titleSlug": "valid-sudoku"
+  },
+  {
+    "id": "2192794311",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1794265052000,
+    "title": "Valid Sudoku",
+    "titleSlug": "valid-sudoku"
   },
   {
     "id": "2192789889",
@@ -2726,7 +2750,7 @@
     "id": "385187033",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1000,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1785603891000,
     "title": "Merge to Match",
@@ -2737,7 +2761,7 @@
     "id": "385175326",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 800,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1785601545000,
     "title": "You Delete, I Delete",
@@ -3021,7 +3045,7 @@
     "id": "382996322",
     "lang": "PyPy 3-64",
     "platform": "codeforces",
-    "rating": 800,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1784218458000,
     "title": "Who Watches the Watchpig?",
@@ -3032,7 +3056,7 @@
     "id": "382976517",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1100,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1784215391000,
     "title": "Delete and Concatenate",
@@ -3129,18 +3153,18 @@
     "id": "380856096",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1100,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1782870190000,
     "title": "Good times Good times",
     "titleSlug": "2241/B"
   },
   {
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "id": "380820884",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 1000,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1782837049000,
     "title": "RemovevomeR",
@@ -3151,7 +3175,7 @@
     "id": "380787848",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
-    "rating": 800,
+    "rating": 0,
     "statusDisplay": "Accepted",
     "timestamp": 1782834024000,
     "title": "Divide and Conquer",
@@ -4907,14 +4931,6 @@
     "title": "Minimum Moves to Equal Array Elements III",
     "titleSlug": "minimum-moves-to-equal-array-elements-iii",
     "timestamp": 1794527979000,
-    "lang": "cpp",
-    "statusDisplay": "Accepted"
-  },
-  {
-    "id": "2194179878",
-    "title": "Insert Interval",
-    "titleSlug": "insert-interval",
-    "timestamp": 1794431386000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
