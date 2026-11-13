@@ -7,6 +7,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-11-12 | Leetcode | Minimum Moves to Equal Array Elements III | cpp |
 | 2026-11-11 | Leetcode | Insert Interval | cpp |
 | 2026-11-10 | Leetcode | Letter Combinations of a Phone Number | cpp |
+| 2026-11-09 | Leetcode | Valid Sudoku | cpp |
+| 2026-11-09 | Leetcode | Valid Sudoku | cpp |
 | 2026-11-09 | Leetcode | Sudoku Solver | cpp |
 | 2026-11-07 | Leetcode | Combinations | cpp |
 | 2026-11-07 | Leetcode | Combination Sum | cpp |
