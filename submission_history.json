@@ -1,5 +1,13 @@
 [
   {
+    "id": "2194953537",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1794527979000,
+    "title": "Minimum Moves to Equal Array Elements III",
+    "titleSlug": "minimum-moves-to-equal-array-elements-iii"
+  },
+  {
     "id": "2194179878",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -4927,10 +4935,18 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2194953537",
-    "title": "Minimum Moves to Equal Array Elements III",
-    "titleSlug": "minimum-moves-to-equal-array-elements-iii",
-    "timestamp": 1794527979000,
+    "id": "2196176002",
+    "title": "Search in Rotated Sorted Array",
+    "titleSlug": "search-in-rotated-sorted-array",
+    "timestamp": 1794687776000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2195565082",
+    "title": "Generate Parentheses",
+    "titleSlug": "generate-parentheses",
+    "timestamp": 1794604600000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
