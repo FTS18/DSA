@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-370_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-372_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 370 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 372 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **444** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **446** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,17 +39,17 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 194 | `[█████░░░░░]` (52.4%) |
-| **Medium** | 165 | `[████░░░░░░]` (44.6%) |
-| **Hard** | 11 | `[░░░░░░░░░░]` (3.0%) |
+| **Easy** | 194 | `[█████░░░░░]` (52.0%) |
+| **Medium** | 167 | `[████░░░░░░]` (44.8%) |
+| **Hard** | 12 | `[░░░░░░░░░░]` (3.2%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 167 |
+| Array | 168 |
 | Math | 94 |
-| String | 85 |
+| String | 87 |
 | Hash Table | 64 |
 | Sorting | 62 |
 | Two Pointers | 55 |
@@ -224,6 +224,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1899/A) |
 | Codeforces | [Games on the Train](https://codeforces.com/contest/2236/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/A) |
 | LeetCode | [Generate Binary Strings Without Adjacent Zeros](https://leetcode.com/problems/generate-binary-strings-without-adjacent-zeros/) | cpp | [View Solution](./LeetCode/Unknown/generate-binary-strings-without-adjacent-zeros) |
+| LeetCode | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | cpp | [View Solution](./LeetCode/Medium/22-generate-parentheses) |
 | LeetCode | [Generate Tag for Video Caption](https://leetcode.com/problems/generate-tag-for-video-caption/) | python3 | [View Solution](./LeetCode/Unknown/generate-tag-for-video-caption) |
 | Codeforces | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1877/A) |
 | Codeforces | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/B) |
@@ -419,6 +420,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Score of a String](https://leetcode.com/problems/score-of-a-string/) | cpp | [View Solution](./LeetCode/Unknown/score-of-a-string) |
 | LeetCode | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | cpp | [View Solution](./LeetCode/Unknown/search-a-2d-matrix) |
 | LeetCode | [Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/) | cpp | [View Solution](./LeetCode/Easy/700-search-in-a-binary-search-tree) |
+| LeetCode | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | cpp | [View Solution](./LeetCode/Medium/33-search-in-rotated-sorted-array) |
 | LeetCode | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | cpp | [View Solution](./LeetCode/Unknown/search-insert-position) |
 | LeetCode | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | mysql | [View Solution](./LeetCode/Unknown/second-highest-salary) |
 | LeetCode | [Self Dividing Numbers](https://leetcode.com/problems/self-dividing-numbers/) | cpp | [View Solution](./LeetCode/Unknown/self-dividing-numbers) |
