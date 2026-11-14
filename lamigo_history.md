@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-11-14 | Leetcode | Search in Rotated Sorted Array | cpp |
+| 2026-11-13 | Leetcode | Generate Parentheses | cpp |
 | 2026-11-12 | Leetcode | Minimum Moves to Equal Array Elements III | cpp |
 | 2026-11-11 | Leetcode | Insert Interval | cpp |
 | 2026-11-10 | Leetcode | Letter Combinations of a Phone Number | cpp |
