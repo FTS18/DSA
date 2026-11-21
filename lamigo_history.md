@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-11-18 | Leetcode | Group Anagrams | cpp |
 | 2026-11-18 | Leetcode | LRU Cache | cpp |
 | 2026-11-15 | Leetcode | Longest Valid Parentheses | cpp |
 | 2026-11-14 | Leetcode | Search in Rotated Sorted Array | cpp |
