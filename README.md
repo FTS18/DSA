@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-374_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-375_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 374 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 375 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **448** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **449** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,19 +39,19 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 194 | `[█████░░░░░]` (51.9%) |
-| **Medium** | 168 | `[████░░░░░░]` (44.9%) |
+| **Easy** | 194 | `[█████░░░░░]` (51.7%) |
+| **Medium** | 169 | `[█████░░░░░]` (45.1%) |
 | **Hard** | 12 | `[░░░░░░░░░░]` (3.2%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 168 |
+| Array | 169 |
 | Math | 94 |
-| String | 87 |
-| Hash Table | 65 |
-| Sorting | 62 |
+| String | 88 |
+| Hash Table | 66 |
+| Sorting | 63 |
 | Two Pointers | 55 |
 | Tree | 48 |
 | Binary Tree | 44 |
@@ -229,6 +229,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1877/A) |
 | Codeforces | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/B) |
 | LeetCode | [Gray Code](https://leetcode.com/problems/gray-code/) | cpp | [View Solution](./LeetCode/Medium/89-gray-code) |
+| LeetCode | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | cpp | [View Solution](./LeetCode/Medium/49-group-anagrams) |
 | LeetCode | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | cpp | [View Solution](./LeetCode/Unknown/guess-number-higher-or-lower) |
 | Codeforces | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1903/A) |
 | LeetCode | [Happy Number](https://leetcode.com/problems/happy-number/) | cpp | [View Solution](./LeetCode/Unknown/happy-number) |
