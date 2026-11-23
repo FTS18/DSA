@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-375_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-376_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 375 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 376 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **449** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **450** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,16 +39,16 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 194 | `[█████░░░░░]` (51.7%) |
-| **Medium** | 169 | `[█████░░░░░]` (45.1%) |
+| **Easy** | 194 | `[█████░░░░░]` (51.6%) |
+| **Medium** | 170 | `[█████░░░░░]` (45.2%) |
 | **Hard** | 12 | `[░░░░░░░░░░]` (3.2%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 169 |
-| Math | 94 |
+| Array | 170 |
+| Math | 95 |
 | String | 88 |
 | Hash Table | 66 |
 | Sorting | 63 |
@@ -384,6 +384,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Power of Two](https://leetcode.com/problems/power-of-two/) | cpp | [View Solution](./LeetCode/Unknown/power-of-two) |
 | LeetCode | [Print Words Vertically](https://leetcode.com/problems/print-words-vertically/) | cpp | [View Solution](./LeetCode/Unknown/print-words-vertically) |
 | LeetCode | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | cpp | [View Solution](./LeetCode/Unknown/product-of-array-except-self) |
+| LeetCode | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | cpp | [View Solution](./LeetCode/Medium/1352-product-of-the-last-k-numbers) |
 | LeetCode | [Queries on Number of Points Inside a Circle](https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/) | cpp | [View Solution](./LeetCode/Medium/1828-queries-on-number-of-points-inside-a-circle) |
 | LeetCode | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | cpp | [View Solution](./LeetCode/Medium/2149-rearrange-array-elements-by-sign) |
 | LeetCode | [Reconstruct a 2-Row Binary Matrix](https://leetcode.com/problems/reconstruct-a-2-row-binary-matrix/) | cpp | [View Solution](./LeetCode/Unknown/reconstruct-a-2-row-binary-matrix) |
