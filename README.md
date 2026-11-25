@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-378_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-379_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 378 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 379 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **452** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **453** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 194 | `[█████░░░░░]` (51.3%) |
-| **Medium** | 171 | `[█████░░░░░]` (45.2%) |
+| **Easy** | 194 | `[█████░░░░░]` (51.2%) |
+| **Medium** | 172 | `[█████░░░░░]` (45.4%) |
 | **Hard** | 13 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
@@ -53,9 +53,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Hash Table | 66 |
 | Sorting | 64 |
 | Two Pointers | 55 |
-| Tree | 48 |
-| Binary Tree | 44 |
-| Depth-First Search | 42 |
+| Tree | 49 |
+| Binary Tree | 45 |
+| Depth-First Search | 43 |
 | Linked List | 32 |
 
 
@@ -269,6 +269,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | cpp | [View Solution](./LeetCode/Unknown/longest-substring-without-repeating-characters) |
 | LeetCode | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | cpp | [View Solution](./LeetCode/Hard/32-longest-valid-parentheses) |
 | Codeforces | [Love Story](https://codeforces.com/contest/1829/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/A) |
+| LeetCode | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | cpp | [View Solution](./LeetCode/Medium/235-lowest-common-ancestor-of-a-binary-search-tree) |
 | LeetCode | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | cpp | [View Solution](./LeetCode/Medium/236-lowest-common-ancestor-of-a-binary-tree) |
 | LeetCode | [LRU Cache](https://leetcode.com/problems/lru-cache/) | cpp | [View Solution](./LeetCode/Medium/146-lru-cache) |
 | LeetCode | [Majority Element](https://leetcode.com/problems/majority-element/) | cpp | [View Solution](./LeetCode/Unknown/majority-element) |
