@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-11-25 | Leetcode | Minimum Score by Changing Two Elements | cpp |
+| 2026-11-24 | Leetcode | N-Queens | cpp |
 | 2026-11-23 | Leetcode | Product of the Last K Numbers | cpp |
 | 2026-11-23 | Leetcode | Product of the Last K Numbers | cpp |
 | 2026-11-18 | Leetcode | Group Anagrams | cpp |
