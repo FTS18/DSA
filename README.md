@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-376_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-378_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 376 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 378 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **450** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **452** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,19 +39,19 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 194 | `[█████░░░░░]` (51.6%) |
-| **Medium** | 170 | `[█████░░░░░]` (45.2%) |
-| **Hard** | 12 | `[░░░░░░░░░░]` (3.2%) |
+| **Easy** | 194 | `[█████░░░░░]` (51.3%) |
+| **Medium** | 171 | `[█████░░░░░]` (45.2%) |
+| **Hard** | 13 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 170 |
+| Array | 172 |
 | Math | 95 |
 | String | 88 |
 | Hash Table | 66 |
-| Sorting | 63 |
+| Sorting | 64 |
 | Two Pointers | 55 |
 | Tree | 48 |
 | Binary Tree | 44 |
@@ -335,6 +335,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum One Bit Operations to Make Integers Zero](https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/) | cpp | [View Solution](./LeetCode/Hard/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | LeetCode | [Minimum Operations to Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/) | cpp | [View Solution](./LeetCode/Easy/3065-minimum-operations-to-exceed-threshold-value-i) |
 | LeetCode | [Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/) | cpp | [View Solution](./LeetCode/Unknown/minimum-operations-to-make-a-uni-value-grid) |
+| LeetCode | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | cpp | [View Solution](./LeetCode/Medium/2567-minimum-score-by-changing-two-elements) |
 | LeetCode | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | cpp | [View Solution](./LeetCode/Medium/209-minimum-size-subarray-sum) |
 | LeetCode | [Minimum Time Difference](https://leetcode.com/problems/minimum-time-difference/) | cpp | [View Solution](./LeetCode/Unknown/minimum-time-difference) |
 | LeetCode | [Minimum Total Price After Applying Discounts](https://leetcode.com/problems/minimum-total-price-after-applying-discounts/) | cpp | [View Solution](./LeetCode/Medium/4014-minimum-total-price-after-applying-discounts) |
@@ -350,6 +351,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [N-ary Tree Level Order Traversal](https://leetcode.com/problems/n-ary-tree-level-order-traversal/) | cpp | [View Solution](./LeetCode/Medium/429-n-ary-tree-level-order-traversal) |
 | LeetCode | [N-ary Tree Postorder Traversal](https://leetcode.com/problems/n-ary-tree-postorder-traversal/) | cpp | [View Solution](./LeetCode/Easy/590-n-ary-tree-postorder-traversal) |
 | LeetCode | [N-ary Tree Preorder Traversal](https://leetcode.com/problems/n-ary-tree-preorder-traversal/) | cpp | [View Solution](./LeetCode/Easy/589-n-ary-tree-preorder-traversal) |
+| LeetCode | [N-Queens](https://leetcode.com/problems/n-queens/) | cpp | [View Solution](./LeetCode/Hard/51-n-queens) |
 | LeetCode | [Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | cpp | [View Solution](./LeetCode/Easy/2733-neither-minimum-nor-maximum) |
 | LeetCode | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | cpp | [View Solution](./LeetCode/Easy/496-next-greater-element-i) |
 | LeetCode | [Nim Game](https://leetcode.com/problems/nim-game/) | cpp | [View Solution](./LeetCode/Easy/292-nim-game) |
