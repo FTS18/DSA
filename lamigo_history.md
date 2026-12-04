@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-04 | Leetcode | Check if Every Row and Column Contains All Numbers | cpp |
 | 2026-11-25 | Leetcode | Lowest Common Ancestor of a Binary Search Tree | cpp |
 | 2026-11-25 | Leetcode | Minimum Score by Changing Two Elements | cpp |
 | 2026-11-24 | Leetcode | N-Queens | cpp |
