@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-380_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-381_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 380 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 381 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **454** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **455** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,24 +39,24 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 194 | `[█████░░░░░]` (51.2%) |
-| **Medium** | 172 | `[█████░░░░░]` (45.4%) |
+| **Easy** | 194 | `[█████░░░░░]` (50.9%) |
+| **Medium** | 174 | `[█████░░░░░]` (45.7%) |
 | **Hard** | 13 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 172 |
+| Array | 174 |
 | Math | 95 |
 | String | 88 |
-| Hash Table | 66 |
+| Hash Table | 68 |
 | Sorting | 64 |
 | Two Pointers | 55 |
 | Tree | 49 |
 | Binary Tree | 45 |
 | Depth-First Search | 43 |
-| Linked List | 32 |
+| Simulation | 32 |
 
 
 ## Synced Solutions Index
@@ -408,6 +408,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/) | cpp | [View Solution](./LeetCode/Unknown/removing-stars-from-a-string) |
 | LeetCode | [Reorder List](https://leetcode.com/problems/reorder-list/) | cpp | [View Solution](./LeetCode/Medium/143-reorder-list) |
 | LeetCode | [Reordered Power of 2](https://leetcode.com/problems/reordered-power-of-2/) | cpp | [View Solution](./LeetCode/Medium/869-reordered-power-of-2) |
+| LeetCode | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | cpp | [View Solution](./LeetCode/Medium/2295-replace-elements-in-an-array) |
 | Codeforces | [Required Remainder](https://codeforces.com/contest/1374/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1374/A) |
 | LeetCode | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | cpp | [View Solution](./LeetCode/Easy/3498-reverse-degree-of-a-string) |
 | LeetCode | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | python3 | [View Solution](./LeetCode/Unknown/reverse-integer) |
