@@ -1,5 +1,13 @@
 [
   {
+    "id": "2214215267",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1796927369000,
+    "title": "Replace Elements in an Array",
+    "titleSlug": "replace-elements-in-an-array"
+  },
+  {
     "id": "2209599919",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5023,10 +5031,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2214215267",
-    "title": "Replace Elements in an Array",
-    "titleSlug": "replace-elements-in-an-array",
-    "timestamp": 1796927369000,
+    "id": "2218718447",
+    "title": "Min Cost Climbing Stairs",
+    "titleSlug": "min-cost-climbing-stairs",
+    "timestamp": 1797455116000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
