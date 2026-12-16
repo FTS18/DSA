@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-16 | Leetcode | Min Cost Climbing Stairs | cpp |
 | 2026-12-10 | Leetcode | Replace Elements in an Array | cpp |
 | 2026-12-04 | Leetcode | Check if Every Row and Column Contains All Numbers | cpp |
 | 2026-11-25 | Leetcode | Lowest Common Ancestor of a Binary Search Tree | cpp |
