@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-17 | Leetcode | Find the Degree of Each Vertex | cpp |
+| 2026-12-16 | Leetcode | Trapping Rain Water | cpp |
 | 2026-12-16 | Leetcode | Min Cost Climbing Stairs | cpp |
 | 2026-12-10 | Leetcode | Replace Elements in an Array | cpp |
 | 2026-12-04 | Leetcode | Check if Every Row and Column Contains All Numbers | cpp |
