@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-382_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-384_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 382 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 384 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **456** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **458** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,20 +39,20 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 194 | `[█████░░░░░]` (50.9%) |
-| **Medium** | 174 | `[█████░░░░░]` (45.7%) |
-| **Hard** | 13 | `[░░░░░░░░░░]` (3.4%) |
+| **Easy** | 196 | `[█████░░░░░]` (50.9%) |
+| **Medium** | 175 | `[█████░░░░░]` (45.5%) |
+| **Hard** | 14 | `[░░░░░░░░░░]` (3.6%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 174 |
+| Array | 178 |
 | Math | 95 |
 | String | 88 |
 | Hash Table | 68 |
 | Sorting | 64 |
-| Two Pointers | 55 |
+| Two Pointers | 57 |
 | Tree | 49 |
 | Binary Tree | 45 |
 | Depth-First Search | 43 |
@@ -201,6 +201,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | python3 | [View Solution](./LeetCode/Unknown/find-numbers-with-even-number-of-digits) |
 | LeetCode | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | cpp | [View Solution](./LeetCode/Unknown/find-peak-element) |
 | LeetCode | [Find Resultant Array After Removing Anagrams](https://leetcode.com/problems/find-resultant-array-after-removing-anagrams/) | cpp | [View Solution](./LeetCode/Unknown/find-resultant-array-after-removing-anagrams) |
+| LeetCode | [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex/) | cpp | [View Solution](./LeetCode/Easy/3898-find-the-degree-of-each-vertex) |
 | LeetCode | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | cpp | [View Solution](./LeetCode/Unknown/find-the-difference) |
 | LeetCode | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | cpp | [View Solution](./LeetCode/Unknown/find-the-distance-value-between-two-arrays) |
 | LeetCode | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | cpp | [View Solution](./LeetCode/Unknown/find-the-duplicate-number) |
@@ -491,6 +492,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Total Waviness of Numbers in Range I](https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/) | cpp | [View Solution](./LeetCode/Unknown/total-waviness-of-numbers-in-range-i) |
 | Codeforces | [Translation](https://codeforces.com/contest/41/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/41/A) |
 | LeetCode | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | cpp | [View Solution](./LeetCode/Unknown/transpose-matrix) |
+| LeetCode | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | cpp | [View Solution](./LeetCode/Hard/42-trapping-rain-water) |
 | LeetCode | [Triangle Judgement](https://leetcode.com/problems/triangle-judgement/) | mysql | [View Solution](./LeetCode/Unknown/triangle-judgement) |
 | LeetCode | [Two Sum](https://leetcode.com/problems/two-sum/) | cpp | [View Solution](./LeetCode/Easy/1-two-sum) |
 | LeetCode | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | cpp | [View Solution](./LeetCode/Unknown/two-sum-ii-input-array-is-sorted) |
