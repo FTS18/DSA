@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-384_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-385_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 384 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 385 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **458** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **459** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (50.9%) |
-| **Medium** | 175 | `[█████░░░░░]` (45.5%) |
+| **Easy** | 196 | `[█████░░░░░]` (50.8%) |
+| **Medium** | 176 | `[█████░░░░░]` (45.6%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.6%) |
 
 ## Top LeetCode Topics
@@ -48,7 +48,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Topic | Solved |
 | :--- | :--- |
 | Array | 178 |
-| Math | 95 |
+| Math | 96 |
 | String | 88 |
 | Hash Table | 68 |
 | Sorting | 64 |
@@ -116,6 +116,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/) | cpp | [View Solution](./LeetCode/Easy/2133-check-if-every-row-and-column-contains-all-numbers) |
 | Codeforces | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/514/A) |
 | LeetCode | [Cinema Seat Allocation](https://leetcode.com/problems/cinema-seat-allocation/) | cpp | [View Solution](./LeetCode/Unknown/cinema-seat-allocation) |
+| LeetCode | [Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/) | cpp | [View Solution](./LeetCode/Medium/1401-circle-and-rectangle-overlapping) |
 | LeetCode | [Clear Digits](https://leetcode.com/problems/clear-digits/) | python3 | [View Solution](./LeetCode/Unknown/clear-digits) |
 | LeetCode | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | cpp | [View Solution](./LeetCode/Easy/70-climbing-stairs) |
 | LeetCode | [Combination Sum](https://leetcode.com/problems/combination-sum/) | cpp | [View Solution](./LeetCode/Medium/39-combination-sum) |
