@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-18 | Leetcode | House Robber II | cpp |
 | 2026-12-18 | Leetcode | Circle and Rectangle Overlapping | cpp |
 | 2026-12-17 | Leetcode | Find the Degree of Each Vertex | cpp |
 | 2026-12-16 | Leetcode | Trapping Rain Water | cpp |
