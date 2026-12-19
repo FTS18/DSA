@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-385_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-386_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 385 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 386 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **459** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **460** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,15 +39,15 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (50.8%) |
-| **Medium** | 176 | `[█████░░░░░]` (45.6%) |
+| **Easy** | 196 | `[█████░░░░░]` (50.6%) |
+| **Medium** | 177 | `[█████░░░░░]` (45.7%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.6%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 178 |
+| Array | 179 |
 | Math | 96 |
 | String | 88 |
 | Hash Table | 68 |
@@ -240,6 +240,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Hash Divided String](https://leetcode.com/problems/hash-divided-string/) | cpp | [View Solution](./LeetCode/Unknown/hash-divided-string) |
 | LeetCode | [Height Checker](https://leetcode.com/problems/height-checker/) | cpp | [View Solution](./LeetCode/Easy/1051-height-checker) |
 | LeetCode | [House Robber](https://leetcode.com/problems/house-robber/) | cpp | [View Solution](./LeetCode/Medium/198-house-robber) |
+| LeetCode | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | cpp | [View Solution](./LeetCode/Medium/213-house-robber-ii) |
 | Codeforces | [How Much Does Daytona Cost?](https://codeforces.com/contest/1878/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1878/A) |
 | LeetCode | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | cpp | [View Solution](./LeetCode/Medium/208-implement-trie-prefix-tree) |
 | Codeforces | [In Search of an Easy Problem](https://codeforces.com/contest/1030/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1030/A) |
