@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-388_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-389_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 388 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 389 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **462** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **463** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (50.4%) |
-| **Medium** | 179 | `[█████░░░░░]` (46.0%) |
+| **Easy** | 196 | `[█████░░░░░]` (50.3%) |
+| **Medium** | 180 | `[█████░░░░░]` (46.2%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.6%) |
 
 ## Top LeetCode Topics
@@ -53,9 +53,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Hash Table | 69 |
 | Sorting | 65 |
 | Two Pointers | 57 |
-| Tree | 49 |
-| Binary Tree | 45 |
-| Depth-First Search | 43 |
+| Tree | 50 |
+| Binary Tree | 46 |
+| Depth-First Search | 44 |
 | Simulation | 32 |
 
 
@@ -138,6 +138,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Count Commas in Range II](https://leetcode.com/problems/count-commas-in-range-ii/) | cpp | [View Solution](./LeetCode/Unknown/count-commas-in-range-ii) |
 | LeetCode | [Count Digit Appearances](https://leetcode.com/problems/count-digit-appearances/) | cpp | [View Solution](./LeetCode/Unknown/count-digit-appearances) |
 | LeetCode | [Count Elements With Maximum Frequency](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | cpp | [View Solution](./LeetCode/Unknown/count-elements-with-maximum-frequency) |
+| LeetCode | [Count Good Nodes in Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/) | cpp | [View Solution](./LeetCode/Medium/1448-count-good-nodes-in-binary-tree) |
 | LeetCode | [Count Integers With Even Digit Sum](https://leetcode.com/problems/count-integers-with-even-digit-sum/) | cpp | [View Solution](./LeetCode/Unknown/count-integers-with-even-digit-sum) |
 | LeetCode | [Count Monobit Integers](https://leetcode.com/problems/count-monobit-integers/) | cpp | [View Solution](./LeetCode/Unknown/count-monobit-integers) |
 | LeetCode | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | cpp | [View Solution](./LeetCode/Unknown/count-negative-numbers-in-a-sorted-matrix) |
