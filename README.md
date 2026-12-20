@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-386_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-387_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 386 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 387 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **460** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **461** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -223,6 +223,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | cpp | [View Solution](./LeetCode/Unknown/first-unique-character-in-a-string) |
 | LeetCode | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | cpp | [View Solution](./LeetCode/Unknown/fizz-buzz) |
 | LeetCode | [Flood Fill](https://leetcode.com/problems/flood-fill/) | cpp | [View Solution](./LeetCode/Easy/733-flood-fill) |
+| LeetCode | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | cpp | [View Solution](./LeetCode/Medium/904-fruit-into-baskets) |
 | LeetCode | [Furthest Point From Origin](https://leetcode.com/problems/furthest-point-from-origin/) | cpp | [View Solution](./LeetCode/Unknown/furthest-point-from-origin) |
 | Codeforces | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1899/A) |
 | Codeforces | [Games on the Train](https://codeforces.com/contest/2236/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/A) |
