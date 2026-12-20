@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-20 | Leetcode | Count Good Nodes in Binary Tree | cpp |
 | 2026-12-20 | Leetcode | Non-overlapping Intervals | cpp |
 | 2026-12-20 | Leetcode | Fruit Into Baskets | cpp |
 | 2026-12-18 | Leetcode | House Robber II | cpp |
