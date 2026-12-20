@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-387_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-388_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 387 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 388 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **461** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **462** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,19 +39,19 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (50.6%) |
-| **Medium** | 177 | `[█████░░░░░]` (45.7%) |
+| **Easy** | 196 | `[█████░░░░░]` (50.4%) |
+| **Medium** | 179 | `[█████░░░░░]` (46.0%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.6%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 179 |
+| Array | 181 |
 | Math | 96 |
 | String | 88 |
-| Hash Table | 68 |
-| Sorting | 64 |
+| Hash Table | 69 |
+| Sorting | 65 |
 | Two Pointers | 57 |
 | Tree | 49 |
 | Binary Tree | 45 |
@@ -362,6 +362,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | cpp | [View Solution](./LeetCode/Easy/2733-neither-minimum-nor-maximum) |
 | LeetCode | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | cpp | [View Solution](./LeetCode/Easy/496-next-greater-element-i) |
 | LeetCode | [Nim Game](https://leetcode.com/problems/nim-game/) | cpp | [View Solution](./LeetCode/Easy/292-nim-game) |
+| LeetCode | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | cpp | [View Solution](./LeetCode/Medium/435-non-overlapping-intervals) |
 | LeetCode | [Number Complement](https://leetcode.com/problems/number-complement/) | cpp | [View Solution](./LeetCode/Unknown/number-complement) |
 | LeetCode | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | cpp | [View Solution](./LeetCode/Easy/191-number-of-1-bits) |
 | LeetCode | [Number of Arithmetic Triplets](https://leetcode.com/problems/number-of-arithmetic-triplets/) | cpp | [View Solution](./LeetCode/Unknown/number-of-arithmetic-triplets) |
