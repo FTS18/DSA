@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-21 | Leetcode | Balance a Binary Search Tree | cpp |
+| 2026-12-21 | Leetcode | Deepest Leaves Sum | cpp |
 | 2026-12-20 | Leetcode | Reverse Linked List II | cpp |
 | 2026-12-20 | Leetcode | Count Good Nodes in Binary Tree | cpp |
 | 2026-12-20 | Leetcode | Non-overlapping Intervals | cpp |
