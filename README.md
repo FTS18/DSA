@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-392_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-393_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 392 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 393 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **466** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **467** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (49.6%) |
-| **Medium** | 185 | `[█████░░░░░]` (46.8%) |
+| **Easy** | 196 | `[█████░░░░░]` (49.5%) |
+| **Medium** | 186 | `[█████░░░░░]` (47.0%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.5%) |
 
 ## Top LeetCode Topics
@@ -53,9 +53,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Hash Table | 70 |
 | Sorting | 65 |
 | Two Pointers | 57 |
-| Tree | 52 |
-| Binary Tree | 48 |
-| Depth-First Search | 46 |
+| Tree | 53 |
+| Binary Tree | 49 |
+| Depth-First Search | 47 |
 | Linked List | 34 |
 
 
@@ -195,6 +195,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | cpp | [View Solution](./LeetCode/Unknown/fibonacci-number) |
 | LeetCode | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | cpp | [View Solution](./LeetCode/Unknown/final-value-of-variable-after-performing-operations) |
 | LeetCode | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | cpp | [View Solution](./LeetCode/Unknown/find-all-numbers-disappeared-in-an-array) |
+| LeetCode | [Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/) | cpp | [View Solution](./LeetCode/Medium/513-find-bottom-left-tree-value) |
 | LeetCode | [Find Common Elements Between Two Arrays](https://leetcode.com/problems/find-common-elements-between-two-arrays/) | cpp | [View Solution](./LeetCode/Unknown/find-common-elements-between-two-arrays) |
 | LeetCode | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | cpp | [View Solution](./LeetCode/Medium/34-find-first-and-last-position-of-element-in-sorted-array) |
 | LeetCode | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/) | cpp | [View Solution](./LeetCode/Unknown/find-greatest-common-divisor-of-array) |
