@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-390_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-392_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 390 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 392 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **464** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **466** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (50.0%) |
-| **Medium** | 182 | `[█████░░░░░]` (46.4%) |
+| **Easy** | 196 | `[█████░░░░░]` (49.9%) |
+| **Medium** | 183 | `[█████░░░░░]` (46.6%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.6%) |
 
 ## Top LeetCode Topics
@@ -53,9 +53,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Hash Table | 69 |
 | Sorting | 65 |
 | Two Pointers | 57 |
-| Tree | 50 |
-| Binary Tree | 46 |
-| Depth-First Search | 44 |
+| Tree | 51 |
+| Binary Tree | 47 |
+| Depth-First Search | 45 |
 | Linked List | 34 |
 
 
@@ -86,6 +86,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Array Partition](https://leetcode.com/problems/array-partition/) | cpp | [View Solution](./LeetCode/Easy/561-array-partition) |
 | LeetCode | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | cpp | [View Solution](./LeetCode/Easy/455-assign-cookies) |
 | LeetCode | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/637-average-of-levels-in-binary-tree) |
+| LeetCode | [Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/) | cpp | [View Solution](./LeetCode/Medium/1382-balance-a-binary-search-tree) |
 | LeetCode | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/110-balanced-binary-tree) |
 | LeetCode | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | cpp | [View Solution](./LeetCode/Medium/227-basic-calculator-ii) |
 | LeetCode | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp | [View Solution](./LeetCode/Unknown/best-time-to-buy-and-sell-stock) |
@@ -155,6 +156,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Customers Who Bought All Products](https://leetcode.com/problems/customers-who-bought-all-products/) | mysql | [View Solution](./LeetCode/Medium/1045-customers-who-bought-all-products) |
 | LeetCode | [Day of the Year](https://leetcode.com/problems/day-of-the-year/) | cpp | [View Solution](./LeetCode/Unknown/day-of-the-year) |
 | LeetCode | [Decode String](https://leetcode.com/problems/decode-string/) | cpp | [View Solution](./LeetCode/Medium/394-decode-string) |
+| LeetCode | [Deepest Leaves Sum](https://leetcode.com/problems/deepest-leaves-sum/) | cpp | [View Solution](./LeetCode/Medium/1302-deepest-leaves-sum) |
 | Codeforces | [Delete and Concatenate](https://codeforces.com/contest/2245/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2245/B) |
 | LeetCode | [Delete Leaves With a Given Value](https://leetcode.com/problems/delete-leaves-with-a-given-value/) | cpp | [View Solution](./LeetCode/Medium/1325-delete-leaves-with-a-given-value) |
 | LeetCode | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | cpp | [View Solution](./LeetCode/Medium/237-delete-node-in-a-linked-list) |
