@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-396_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-397_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 396 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 397 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **470** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **471** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (49.0%) |
-| **Medium** | 190 | `[█████░░░░░]` (47.5%) |
+| **Easy** | 196 | `[█████░░░░░]` (48.9%) |
+| **Medium** | 191 | `[█████░░░░░]` (47.6%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.5%) |
 
 ## Top LeetCode Topics
@@ -53,9 +53,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Hash Table | 71 |
 | Sorting | 67 |
 | Two Pointers | 57 |
-| Tree | 55 |
-| Binary Tree | 51 |
-| Depth-First Search | 47 |
+| Tree | 56 |
+| Binary Tree | 52 |
+| Depth-First Search | 48 |
 | Linked List | 35 |
 
 
@@ -297,6 +297,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) | cpp | [View Solution](./LeetCode/Unknown/maximum-count-of-positive-integer-and-negative-integer) |
 | LeetCode | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | cpp | [View Solution](./LeetCode/Unknown/maximum-depth-of-binary-tree) |
 | LeetCode | [Maximum Depth of N-ary Tree](https://leetcode.com/problems/maximum-depth-of-n-ary-tree/) | cpp | [View Solution](./LeetCode/Easy/559-maximum-depth-of-n-ary-tree) |
+| LeetCode | [Maximum Difference Between Node and Ancestor](https://leetcode.com/problems/maximum-difference-between-node-and-ancestor/) | cpp | [View Solution](./LeetCode/Medium/1026-maximum-difference-between-node-and-ancestor) |
 | LeetCode | [Maximum Erasure Value](https://leetcode.com/problems/maximum-erasure-value/) | cpp | [View Solution](./LeetCode/Medium/1695-maximum-erasure-value) |
 | LeetCode | [Maximum Length Substring With Two Occurrences](https://leetcode.com/problems/maximum-length-substring-with-two-occurrences/) | cpp | [View Solution](./LeetCode/Easy/3090-maximum-length-substring-with-two-occurrences) |
 | LeetCode | [Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) | cpp | [View Solution](./LeetCode/Medium/1161-maximum-level-sum-of-a-binary-tree) |
