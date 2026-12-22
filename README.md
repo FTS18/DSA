@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-393_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-394_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 393 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 394 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **467** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **468** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 196 | `[█████░░░░░]` (49.5%) |
-| **Medium** | 186 | `[█████░░░░░]` (47.0%) |
+| **Easy** | 196 | `[█████░░░░░]` (49.4%) |
+| **Medium** | 187 | `[█████░░░░░]` (47.1%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.5%) |
 
 ## Top LeetCode Topics
@@ -53,10 +53,10 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Hash Table | 70 |
 | Sorting | 65 |
 | Two Pointers | 57 |
-| Tree | 53 |
-| Binary Tree | 49 |
+| Tree | 54 |
+| Binary Tree | 50 |
 | Depth-First Search | 47 |
-| Linked List | 34 |
+| Linked List | 35 |
 
 
 ## Synced Solutions Index
@@ -133,6 +133,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp | [View Solution](./LeetCode/Unknown/contains-duplicate) |
 | LeetCode | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | cpp | [View Solution](./LeetCode/Unknown/convert-binary-number-in-a-linked-list-to-integer) |
 | LeetCode | [Convert Date to Binary](https://leetcode.com/problems/convert-date-to-binary/) | cpp | [View Solution](./LeetCode/Unknown/convert-date-to-binary) |
+| LeetCode | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | cpp | [View Solution](./LeetCode/Medium/109-convert-sorted-list-to-binary-search-tree) |
 | LeetCode | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | cpp | [View Solution](./LeetCode/Easy/2469-convert-the-temperature) |
 | LeetCode | [Convert to Base -2](https://leetcode.com/problems/convert-to-base-2/) | cpp | [View Solution](./LeetCode/Medium/1017-convert-to-base-2) |
 | LeetCode | [Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/) | cpp | [View Solution](./LeetCode/Easy/3870-count-commas-in-range) |
