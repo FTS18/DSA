@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-22 | Leetcode | Minimum Increment to Make Array Unique | cpp |
 | 2026-12-22 | Leetcode | Minimum Swaps to Sort by Digit Sum | cpp |
 | 2026-12-22 | Leetcode | Convert Sorted List to Binary Search Tree | cpp |
 | 2026-12-21 | Leetcode | Find Bottom Left Tree Value | cpp |
