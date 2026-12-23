@@ -1,5 +1,13 @@
 [
   {
+    "id": "2223308295",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798031163000,
+    "title": "Range Sum Query - Immutable",
+    "titleSlug": "range-sum-query-immutable"
+  },
+  {
     "id": "2222534927",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5167,10 +5175,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2223308295",
-    "title": "Range Sum Query - Immutable",
-    "titleSlug": "range-sum-query-immutable",
-    "timestamp": 1798031163000,
+    "id": "2223592352",
+    "title": "Range Sum Query - Mutable",
+    "titleSlug": "range-sum-query-mutable",
+    "timestamp": 1798060998000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
