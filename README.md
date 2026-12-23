@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-399_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-400_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 399 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 400 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **473** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **474** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,23 +39,23 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 197 | `[█████░░░░░]` (48.9%) |
-| **Medium** | 192 | `[█████░░░░░]` (47.6%) |
-| **Hard** | 14 | `[░░░░░░░░░░]` (3.5%) |
+| **Easy** | 197 | `[█████░░░░░]` (48.4%) |
+| **Medium** | 196 | `[█████░░░░░]` (48.2%) |
+| **Hard** | 14 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 186 |
-| Math | 96 |
+| Array | 188 |
+| Math | 97 |
 | String | 88 |
 | Hash Table | 72 |
 | Sorting | 68 |
+| Tree | 58 |
 | Two Pointers | 57 |
-| Tree | 56 |
-| Binary Tree | 52 |
-| Depth-First Search | 48 |
+| Binary Tree | 54 |
+| Depth-First Search | 49 |
 | Linked List | 35 |
 
 
@@ -147,6 +147,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | cpp | [View Solution](./LeetCode/Unknown/count-nodes-equal-to-average-of-subtree) |
 | LeetCode | [Count Number of Bad Pairs](https://leetcode.com/problems/count-number-of-bad-pairs/) | cpp | [View Solution](./LeetCode/Unknown/count-number-of-bad-pairs) |
 | LeetCode | [Count Numbers with Unique Digits](https://leetcode.com/problems/count-numbers-with-unique-digits/) | cpp | [View Solution](./LeetCode/Unknown/count-numbers-with-unique-digits) |
+| LeetCode | [Count Sorted Vowel Strings](https://leetcode.com/problems/count-sorted-vowel-strings/) | cpp | [View Solution](./LeetCode/Medium/1641-count-sorted-vowel-strings) |
 | LeetCode | [Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | cpp | [View Solution](./LeetCode/Unknown/count-subarrays-with-even-odd-ratio-i) |
 | LeetCode | [Count Total Number of Colored Cells](https://leetcode.com/problems/count-total-number-of-colored-cells/) | cpp | [View Solution](./LeetCode/Medium/2579-count-total-number-of-colored-cells) |
 | LeetCode | [Count Valid Prefixes](https://leetcode.com/problems/count-valid-prefixes/) | cpp | [View Solution](./LeetCode/Easy/4006-count-valid-prefixes) |
