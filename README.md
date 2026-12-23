@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-400_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-401_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 400 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 401 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **474** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **475** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,15 +39,15 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 197 | `[█████░░░░░]` (48.4%) |
-| **Medium** | 196 | `[█████░░░░░]` (48.2%) |
+| **Easy** | 197 | `[█████░░░░░]` (48.3%) |
+| **Medium** | 197 | `[█████░░░░░]` (48.3%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 188 |
+| Array | 189 |
 | Math | 97 |
 | String | 88 |
 | Hash Table | 72 |
@@ -506,6 +506,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | cpp | [View Solution](./LeetCode/Unknown/to-lower-case) |
 | LeetCode | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | cpp | [View Solution](./LeetCode/Unknown/top-k-frequent-elements) |
 | LeetCode | [Total Waviness of Numbers in Range I](https://leetcode.com/problems/total-waviness-of-numbers-in-range-i/) | cpp | [View Solution](./LeetCode/Unknown/total-waviness-of-numbers-in-range-i) |
+| LeetCode | [Transform Array to All Equal Elements](https://leetcode.com/problems/transform-array-to-all-equal-elements/) | cpp | [View Solution](./LeetCode/Medium/3576-transform-array-to-all-equal-elements) |
 | Codeforces | [Translation](https://codeforces.com/contest/41/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/41/A) |
 | LeetCode | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | cpp | [View Solution](./LeetCode/Unknown/transpose-matrix) |
 | LeetCode | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | cpp | [View Solution](./LeetCode/Hard/42-trapping-rain-water) |
