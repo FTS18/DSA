@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-23 | Leetcode | Search in Rotated Sorted Array II | cpp |
 | 2026-12-23 | Leetcode | Count Sorted Vowel Strings | cpp |
 | 2026-12-23 | Leetcode | Transform Array to All Equal Elements | cpp |
 | 2026-12-23 | Leetcode | Count Sorted Vowel Strings | cpp |
