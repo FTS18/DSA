@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-402_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-413_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 402 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 413 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **476** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **487** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,24 +39,24 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 197 | `[█████░░░░░]` (48.0%) |
-| **Medium** | 199 | `[█████░░░░░]` (48.5%) |
-| **Hard** | 14 | `[░░░░░░░░░░]` (3.4%) |
+| **Easy** | 199 | `[█████░░░░░]` (47.3%) |
+| **Medium** | 208 | `[█████░░░░░]` (49.4%) |
+| **Hard** | 14 | `[░░░░░░░░░░]` (3.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 190 |
-| Math | 98 |
-| String | 88 |
-| Hash Table | 72 |
-| Sorting | 68 |
-| Tree | 58 |
-| Two Pointers | 57 |
-| Binary Tree | 54 |
-| Depth-First Search | 49 |
-| Linked List | 35 |
+| Array | 194 |
+| Math | 101 |
+| String | 90 |
+| Hash Table | 73 |
+| Sorting | 69 |
+| Tree | 61 |
+| Two Pointers | 58 |
+| Binary Tree | 57 |
+| Depth-First Search | 51 |
+| Linked List | 36 |
 
 
 ## Synced Solutions Index
@@ -106,6 +106,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Bit++](https://codeforces.com/contest/282/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/282/A) |
 | Codeforces | [Blank Space](https://codeforces.com/contest/1829/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/B) |
 | LeetCode | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | cpp | [View Solution](./LeetCode/Medium/881-boats-to-save-people) |
+| LeetCode | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | cpp | [View Solution](./LeetCode/Medium/319-bulb-switcher) |
 | Codeforces | [Buttons](https://codeforces.com/contest/1858/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1858/A) |
 | LeetCode | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | cpp | [View Solution](./LeetCode/Unknown/can-place-flowers) |
 | LeetCode | [Cells in a Range on an Excel Sheet](https://leetcode.com/problems/cells-in-a-range-on-an-excel-sheet/) | cpp | [View Solution](./LeetCode/Unknown/cells-in-a-range-on-an-excel-sheet) |
@@ -121,6 +122,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Clear Digits](https://leetcode.com/problems/clear-digits/) | python3 | [View Solution](./LeetCode/Unknown/clear-digits) |
 | LeetCode | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | cpp | [View Solution](./LeetCode/Easy/70-climbing-stairs) |
 | LeetCode | [Combination Sum](https://leetcode.com/problems/combination-sum/) | cpp | [View Solution](./LeetCode/Medium/39-combination-sum) |
+| LeetCode | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | cpp | [View Solution](./LeetCode/Medium/40-combination-sum-ii) |
 | LeetCode | [Combinations](https://leetcode.com/problems/combinations/) | cpp | [View Solution](./LeetCode/Medium/77-combinations) |
 | LeetCode | [Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | cpp | [View Solution](./LeetCode/Unknown/compare-version-numbers) |
 | LeetCode | [Complex Number Multiplication](https://leetcode.com/problems/complex-number-multiplication/) | cpp | [View Solution](./LeetCode/Medium/537-complex-number-multiplication) |
@@ -132,6 +134,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | cpp | [View Solution](./LeetCode/Unknown/construct-uniform-parity-array-ii) |
 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp | [View Solution](./LeetCode/Unknown/contains-duplicate) |
 | LeetCode | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | cpp | [View Solution](./LeetCode/Unknown/convert-binary-number-in-a-linked-list-to-integer) |
+| LeetCode | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree/) | cpp | [View Solution](./LeetCode/Medium/538-convert-bst-to-greater-tree) |
 | LeetCode | [Convert Date to Binary](https://leetcode.com/problems/convert-date-to-binary/) | cpp | [View Solution](./LeetCode/Unknown/convert-date-to-binary) |
 | LeetCode | [Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | cpp | [View Solution](./LeetCode/Medium/109-convert-sorted-list-to-binary-search-tree) |
 | LeetCode | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | cpp | [View Solution](./LeetCode/Easy/2469-convert-the-temperature) |
@@ -161,6 +164,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Deepest Leaves Sum](https://leetcode.com/problems/deepest-leaves-sum/) | cpp | [View Solution](./LeetCode/Medium/1302-deepest-leaves-sum) |
 | Codeforces | [Delete and Concatenate](https://codeforces.com/contest/2245/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2245/B) |
 | LeetCode | [Delete Leaves With a Given Value](https://leetcode.com/problems/delete-leaves-with-a-given-value/) | cpp | [View Solution](./LeetCode/Medium/1325-delete-leaves-with-a-given-value) |
+| LeetCode | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | cpp | [View Solution](./LeetCode/Medium/450-delete-node-in-a-bst) |
 | LeetCode | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | cpp | [View Solution](./LeetCode/Medium/237-delete-node-in-a-linked-list) |
 | LeetCode | [Delete Nodes From Linked List Present in Array](https://leetcode.com/problems/delete-nodes-from-linked-list-present-in-array/) | cpp | [View Solution](./LeetCode/Medium/3217-delete-nodes-from-linked-list-present-in-array) |
 | LeetCode | [Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/) | cpp | [View Solution](./LeetCode/Medium/2095-delete-the-middle-node-of-a-linked-list) |
@@ -174,6 +178,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Divide and Conquer](https://codeforces.com/contest/2241/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/A) |
 | LeetCode | [Divide Players Into Teams of Equal Skill](https://leetcode.com/problems/divide-players-into-teams-of-equal-skill/) | cpp | [View Solution](./LeetCode/Unknown/divide-players-into-teams-of-equal-skill) |
 | LeetCode | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | python3 | [View Solution](./LeetCode/Unknown/divide-two-integers) |
+| LeetCode | [Divisor Game](https://leetcode.com/problems/divisor-game/) | cpp | [View Solution](./LeetCode/Easy/1025-divisor-game) |
 | Codeforces | [Don't Try to Count](https://codeforces.com/contest/1881/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1881/A) |
 | Codeforces | [Doremy's Paint 3](https://codeforces.com/contest/1890/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1890/A) |
 | LeetCode | [Double a Number Represented as a Linked List](https://leetcode.com/problems/double-a-number-represented-as-a-linked-list/) | cpp | [View Solution](./LeetCode/Medium/2816-double-a-number-represented-as-a-linked-list) |
@@ -215,6 +220,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | python3 | [View Solution](./LeetCode/Unknown/find-the-index-of-the-first-occurrence-in-a-string) |
 | LeetCode | [Find the Minimum and Maximum Number of Nodes Between Critical Points](https://leetcode.com/problems/find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | cpp | [View Solution](./LeetCode/Medium/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | LeetCode | [Find the Number of Ways to Place People I](https://leetcode.com/problems/find-the-number-of-ways-to-place-people-i/) | cpp | [View Solution](./LeetCode/Medium/3025-find-the-number-of-ways-to-place-people-i) |
+| LeetCode | [Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | cpp | [View Solution](./LeetCode/Medium/2657-find-the-prefix-common-array-of-two-arrays) |
 | LeetCode | [Find the Value of the Partition](https://leetcode.com/problems/find-the-value-of-the-partition/) | cpp | [View Solution](./LeetCode/Unknown/find-the-value-of-the-partition) |
 | LeetCode | [Find the XOR of Numbers Which Appear Twice](https://leetcode.com/problems/find-the-xor-of-numbers-which-appear-twice/) | cpp | [View Solution](./LeetCode/Unknown/find-the-xor-of-numbers-which-appear-twice) |
 | LeetCode | [Find Three Consecutive Integers That Sum to a Given Number](https://leetcode.com/problems/find-three-consecutive-integers-that-sum-to-a-given-number/) | cpp | [View Solution](./LeetCode/Medium/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
@@ -228,6 +234,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | cpp | [View Solution](./LeetCode/Unknown/first-missing-positive) |
 | LeetCode | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | cpp | [View Solution](./LeetCode/Unknown/first-unique-character-in-a-string) |
 | LeetCode | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | cpp | [View Solution](./LeetCode/Unknown/fizz-buzz) |
+| LeetCode | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | cpp | [View Solution](./LeetCode/Medium/114-flatten-binary-tree-to-linked-list) |
 | LeetCode | [Flood Fill](https://leetcode.com/problems/flood-fill/) | cpp | [View Solution](./LeetCode/Easy/733-flood-fill) |
 | LeetCode | [Fruit Into Baskets](https://leetcode.com/problems/fruit-into-baskets/) | cpp | [View Solution](./LeetCode/Medium/904-fruit-into-baskets) |
 | LeetCode | [Furthest Point From Origin](https://leetcode.com/problems/furthest-point-from-origin/) | cpp | [View Solution](./LeetCode/Unknown/furthest-point-from-origin) |
@@ -239,6 +246,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Goals of Victory](https://codeforces.com/contest/1877/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1877/A) |
 | Codeforces | [Good times Good times](https://codeforces.com/contest/2241/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2241/B) |
 | LeetCode | [Gray Code](https://leetcode.com/problems/gray-code/) | cpp | [View Solution](./LeetCode/Medium/89-gray-code) |
+| LeetCode | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | cpp | [View Solution](./LeetCode/Easy/1071-greatest-common-divisor-of-strings) |
 | LeetCode | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | cpp | [View Solution](./LeetCode/Medium/49-group-anagrams) |
 | LeetCode | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | cpp | [View Solution](./LeetCode/Unknown/guess-number-higher-or-lower) |
 | Codeforces | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1903/A) |
@@ -360,6 +368,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Most Common Word](https://leetcode.com/problems/most-common-word/) | cpp | [View Solution](./LeetCode/Easy/819-most-common-word) |
 | LeetCode | [Most Frequent Even Element](https://leetcode.com/problems/most-frequent-even-element/) | cpp | [View Solution](./LeetCode/Unknown/most-frequent-even-element) |
 | LeetCode | [Most Frequent Subtree Sum](https://leetcode.com/problems/most-frequent-subtree-sum/) | cpp | [View Solution](./LeetCode/Unknown/most-frequent-subtree-sum) |
+| LeetCode | [Most Profit Assigning Work](https://leetcode.com/problems/most-profit-assigning-work/) | cpp | [View Solution](./LeetCode/Medium/826-most-profit-assigning-work) |
 | LeetCode | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | cpp | [View Solution](./LeetCode/Unknown/move-zeroes) |
 | Codeforces | [Mr. Perfectly Fine](https://codeforces.com/contest/1829/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/C) |
 | Codeforces | [Multiply by 2, divide by 6](https://codeforces.com/contest/1374/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1374/B) |
@@ -385,6 +394,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Omsk Programmers](https://codeforces.com/contest/2236/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2236/C) |
 | LeetCode | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | cpp | [View Solution](./LeetCode/Unknown/palindrome-linked-list) |
 | LeetCode | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | python3 | [View Solution](./LeetCode/Unknown/palindrome-number) |
+| LeetCode | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | cpp | [View Solution](./LeetCode/Medium/131-palindrome-partitioning) |
 | Codeforces | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2234/B) |
 | LeetCode | [Partitioning Into Minimum Number Of Deci-Binary Numbers](https://leetcode.com/problems/partitioning-into-minimum-number-of-deci-binary-numbers/) | cpp | [View Solution](./LeetCode/Unknown/partitioning-into-minimum-number-of-deci-binary-numbers) |
 | Codeforces | [Party Monster](https://codeforces.com/contest/2227/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2227/B) |
@@ -484,6 +494,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Strictly Palindromic Number](https://leetcode.com/problems/strictly-palindromic-number/) | cpp | [View Solution](./LeetCode/Unknown/strictly-palindromic-number) |
 | LeetCode | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | cpp | [View Solution](./LeetCode/Unknown/subarrays-distinct-element-sum-of-squares-i) |
 | LeetCode | [Subsets](https://leetcode.com/problems/subsets/) | cpp | [View Solution](./LeetCode/Unknown/subsets) |
+| LeetCode | [Subsets II](https://leetcode.com/problems/subsets-ii/) | cpp | [View Solution](./LeetCode/Medium/90-subsets-ii) |
 | LeetCode | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | cpp | [View Solution](./LeetCode/Unknown/subtract-the-product-and-sum-of-digits-of-an-integer) |
 | LeetCode | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | cpp | [View Solution](./LeetCode/Hard/37-sudoku-solver) |
 | LeetCode | [Sum in a Matrix](https://leetcode.com/problems/sum-in-a-matrix/) | cpp | [View Solution](./LeetCode/Medium/2679-sum-in-a-matrix) |
