@@ -4,6 +4,19 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-25 | Leetcode | Divisor Game | cpp |
+| 2026-12-25 | Leetcode | Subsets II | cpp |
+| 2026-12-25 | Leetcode | Subsets II | cpp |
+| 2026-12-25 | Leetcode | Flatten Binary Tree to Linked List | cpp |
+| 2026-12-25 | Leetcode | Flatten Binary Tree to Linked List | cpp |
+| 2026-12-25 | Leetcode | Bulb Switcher | cpp |
+| 2026-12-25 | Leetcode | Convert BST to Greater Tree | cpp |
+| 2026-12-25 | Leetcode | Delete Node in a BST | cpp |
+| 2026-12-25 | Leetcode | Find the Prefix Common Array of Two Arrays | cpp |
+| 2026-12-24 | Leetcode | Palindrome Partitioning | cpp |
+| 2026-12-24 | Leetcode | Combination Sum II | cpp |
+| 2026-12-24 | Leetcode | Most Profit Assigning Work | cpp |
+| 2026-12-24 | Leetcode | Greatest Common Divisor of Strings | cpp |
 | 2026-12-23 | Leetcode | Search in Rotated Sorted Array II | cpp |
 | 2026-12-23 | Leetcode | Count Sorted Vowel Strings | cpp |
 | 2026-12-23 | Leetcode | Transform Array to All Equal Elements | cpp |
