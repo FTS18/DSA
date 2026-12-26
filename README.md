@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-413_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-415_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 413 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 415 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **487** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **489** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,23 +39,23 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 199 | `[█████░░░░░]` (47.3%) |
-| **Medium** | 208 | `[█████░░░░░]` (49.4%) |
+| **Easy** | 199 | `[█████░░░░░]` (47.0%) |
+| **Medium** | 210 | `[█████░░░░░]` (49.6%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 194 |
+| Array | 195 |
 | Math | 101 |
 | String | 90 |
-| Hash Table | 73 |
+| Hash Table | 74 |
 | Sorting | 69 |
-| Tree | 61 |
+| Tree | 62 |
+| Binary Tree | 58 |
 | Two Pointers | 58 |
-| Binary Tree | 57 |
-| Depth-First Search | 51 |
+| Depth-First Search | 52 |
 | Linked List | 36 |
 
 
@@ -68,6 +68,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [4Sum](https://leetcode.com/problems/4sum/) | cpp | [View Solution](./LeetCode/Unknown/4sum) |
 | Codeforces | [A Number Between Two Others](https://codeforces.com/contest/2225/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2225/A) |
 | LeetCode | [Add Binary](https://leetcode.com/problems/add-binary/) | python3 | [View Solution](./LeetCode/Unknown/add-binary) |
+| LeetCode | [Add One Row to Tree](https://leetcode.com/problems/add-one-row-to-tree/) | cpp | [View Solution](./LeetCode/Medium/623-add-one-row-to-tree) |
 | LeetCode | [Add Strings](https://leetcode.com/problems/add-strings/) | cpp | [View Solution](./LeetCode/Easy/415-add-strings) |
 | LeetCode | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | cpp | [View Solution](./LeetCode/Easy/989-add-to-array-form-of-integer) |
 | LeetCode | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | python3 | [View Solution](./LeetCode/Unknown/add-two-integers) |
@@ -133,6 +134,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/) | cpp | [View Solution](./LeetCode/Easy/3875-construct-uniform-parity-array-i) |
 | LeetCode | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | cpp | [View Solution](./LeetCode/Unknown/construct-uniform-parity-array-ii) |
 | LeetCode | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | cpp | [View Solution](./LeetCode/Unknown/contains-duplicate) |
+| LeetCode | [Contiguous Array](https://leetcode.com/problems/contiguous-array/) | cpp | [View Solution](./LeetCode/Medium/525-contiguous-array) |
 | LeetCode | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | cpp | [View Solution](./LeetCode/Unknown/convert-binary-number-in-a-linked-list-to-integer) |
 | LeetCode | [Convert BST to Greater Tree](https://leetcode.com/problems/convert-bst-to-greater-tree/) | cpp | [View Solution](./LeetCode/Medium/538-convert-bst-to-greater-tree) |
 | LeetCode | [Convert Date to Binary](https://leetcode.com/problems/convert-date-to-binary/) | cpp | [View Solution](./LeetCode/Unknown/convert-date-to-binary) |
