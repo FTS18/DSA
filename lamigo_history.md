@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-26 | Leetcode | Add One Row to Tree | cpp |
+| 2026-12-26 | Leetcode | Contiguous Array | cpp |
 | 2026-12-25 | Leetcode | Divisor Game | cpp |
 | 2026-12-25 | Leetcode | Subsets II | cpp |
 | 2026-12-25 | Leetcode | Subsets II | cpp |
