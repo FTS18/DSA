@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-420_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-421_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 420 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 421 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **494** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **495** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,22 +39,22 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 203 | `[█████░░░░░]` (47.1%) |
-| **Medium** | 214 | `[█████░░░░░]` (49.7%) |
+| **Easy** | 203 | `[█████░░░░░]` (46.9%) |
+| **Medium** | 216 | `[█████░░░░░]` (49.9%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.2%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 198 |
+| Array | 199 |
 | Math | 103 |
-| String | 93 |
-| Hash Table | 75 |
-| Sorting | 70 |
+| String | 94 |
+| Hash Table | 76 |
+| Sorting | 71 |
 | Tree | 63 |
 | Binary Tree | 59 |
-| Two Pointers | 58 |
+| Two Pointers | 59 |
 | Depth-First Search | 53 |
 | Linked List | 36 |
 
@@ -84,6 +84,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Anton and Danik](https://codeforces.com/contest/734/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/734/A) |
 | LeetCode | [Append Characters to String to Make Subsequence](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/) | cpp | [View Solution](./LeetCode/Medium/2486-append-characters-to-string-to-make-subsequence) |
 | LeetCode | [Append K Integers With Minimal Sum](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) | cpp | [View Solution](./LeetCode/Medium/2195-append-k-integers-with-minimal-sum) |
+| LeetCode | [Apply Discount to Prices](https://leetcode.com/problems/apply-discount-to-prices/) | python3 | [View Solution](./LeetCode/Medium/2288-apply-discount-to-prices) |
 | LeetCode | [Array Partition](https://leetcode.com/problems/array-partition/) | cpp | [View Solution](./LeetCode/Easy/561-array-partition) |
 | LeetCode | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | cpp | [View Solution](./LeetCode/Easy/455-assign-cookies) |
 | LeetCode | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/637-average-of-levels-in-binary-tree) |
