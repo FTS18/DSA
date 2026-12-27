@@ -1,5 +1,13 @@
 [
   {
+    "id": "2226064972",
+    "lang": "java",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798388807000,
+    "title": "Minimum String Length After Balanced Removals",
+    "titleSlug": "minimum-string-length-after-balanced-removals"
+  },
+  {
     "id": "2226056667",
     "lang": "python3",
     "statusDisplay": "Accepted",
@@ -5359,11 +5367,11 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2226064972",
-    "title": "Minimum String Length After Balanced Removals",
-    "titleSlug": "minimum-string-length-after-balanced-removals",
-    "timestamp": 1798388807000,
-    "lang": "java",
+    "id": "2226101502",
+    "title": "Min Stack",
+    "titleSlug": "min-stack",
+    "timestamp": 1798391916000,
+    "lang": "cpp",
     "statusDisplay": "Accepted"
   }
 ]
