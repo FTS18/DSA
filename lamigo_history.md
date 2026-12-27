@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-27 | Leetcode | Minimum String Length After Balanced Removals | java |
 | 2026-12-27 | Leetcode | Traffic Signal Color | python3 |
 | 2026-12-26 | Leetcode | Rotated Digits | cpp |
 | 2026-12-26 | Leetcode | Minimum Distance Between BST Nodes | cpp |
