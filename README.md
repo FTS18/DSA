@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-419_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-420_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 419 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 420 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **493** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **494** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,9 +39,9 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 203 | `[█████░░░░░]` (47.2%) |
-| **Medium** | 213 | `[█████░░░░░]` (49.5%) |
-| **Hard** | 14 | `[░░░░░░░░░░]` (3.3%) |
+| **Easy** | 203 | `[█████░░░░░]` (47.1%) |
+| **Medium** | 214 | `[█████░░░░░]` (49.7%) |
+| **Hard** | 14 | `[░░░░░░░░░░]` (3.2%) |
 
 ## Top LeetCode Topics
 
@@ -335,6 +335,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | cpp | [View Solution](./LeetCode/Easy/21-merge-two-sorted-lists) |
 | LeetCode | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | cpp | [View Solution](./LeetCode/Unknown/middle-of-the-linked-list) |
 | LeetCode | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | cpp | [View Solution](./LeetCode/Easy/746-min-cost-climbing-stairs) |
+| LeetCode | [Min Stack](https://leetcode.com/problems/min-stack/) | cpp | [View Solution](./LeetCode/Medium/155-min-stack) |
 | LeetCode | [Minimize String Length](https://leetcode.com/problems/minimize-string-length/) | cpp | [View Solution](./LeetCode/Unknown/minimize-string-length) |
 | LeetCode | [Minimize the Maximum Difference of Pairs](https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs/) | cpp | [View Solution](./LeetCode/Medium/2616-minimize-the-maximum-difference-of-pairs) |
 | LeetCode | [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/) | cpp | [View Solution](./LeetCode/Easy/1200-minimum-absolute-difference) |
