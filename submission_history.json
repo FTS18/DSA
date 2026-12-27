@@ -1,5 +1,13 @@
 [
   {
+    "id": "2226056667",
+    "lang": "python3",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798388075000,
+    "title": "Traffic Signal Color",
+    "titleSlug": "traffic-signal-color"
+  },
+  {
     "id": "2225476604",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5351,11 +5359,11 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2226056667",
-    "title": "Traffic Signal Color",
-    "titleSlug": "traffic-signal-color",
-    "timestamp": 1798388075000,
-    "lang": "python3",
+    "id": "2226064972",
+    "title": "Minimum String Length After Balanced Removals",
+    "titleSlug": "minimum-string-length-after-balanced-removals",
+    "timestamp": 1798388807000,
+    "lang": "java",
     "statusDisplay": "Accepted"
   }
 ]
