@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-415_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-417_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 415 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 417 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **489** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **491** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,23 +39,23 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 199 | `[█████░░░░░]` (47.0%) |
-| **Medium** | 210 | `[█████░░░░░]` (49.6%) |
+| **Easy** | 201 | `[█████░░░░░]` (47.2%) |
+| **Medium** | 211 | `[█████░░░░░]` (49.5%) |
 | **Hard** | 14 | `[░░░░░░░░░░]` (3.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 195 |
-| Math | 101 |
+| Array | 196 |
+| Math | 102 |
 | String | 90 |
-| Hash Table | 74 |
-| Sorting | 69 |
-| Tree | 62 |
-| Binary Tree | 58 |
+| Hash Table | 75 |
+| Sorting | 70 |
+| Tree | 63 |
+| Binary Tree | 59 |
 | Two Pointers | 58 |
-| Depth-First Search | 52 |
+| Depth-First Search | 53 |
 | Linked List | 36 |
 
 
@@ -348,6 +348,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/111-minimum-depth-of-binary-tree) |
 | LeetCode | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | cpp | [View Solution](./LeetCode/Unknown/minimum-difference-between-highest-and-lowest-of-k-scores) |
 | LeetCode | [Minimum Difference Between Largest and Smallest Value in Three Moves](https://leetcode.com/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/) | cpp | [View Solution](./LeetCode/Unknown/minimum-difference-between-largest-and-smallest-value-in-three-moves) |
+| LeetCode | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes/) | cpp | [View Solution](./LeetCode/Easy/783-minimum-distance-between-bst-nodes) |
 | LeetCode | [Minimum Element After Replacement With Digit Sum](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) | cpp | [View Solution](./LeetCode/Unknown/minimum-element-after-replacement-with-digit-sum) |
 | LeetCode | [Minimum Increment to Make Array Unique](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | cpp | [View Solution](./LeetCode/Medium/945-minimum-increment-to-make-array-unique) |
 | LeetCode | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | cpp | [View Solution](./LeetCode/Easy/599-minimum-index-sum-of-two-lists) |
@@ -455,6 +456,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | cpp | [View Solution](./LeetCode/Unknown/roman-to-integer) |
 | LeetCode | [Rotate Array](https://leetcode.com/problems/rotate-array/) | cpp | [View Solution](./LeetCode/Unknown/rotate-array) |
 | LeetCode | [Rotate String](https://leetcode.com/problems/rotate-string/) | cpp | [View Solution](./LeetCode/Unknown/rotate-string) |
+| LeetCode | [Rotated Digits](https://leetcode.com/problems/rotated-digits/) | cpp | [View Solution](./LeetCode/Medium/788-rotated-digits) |
 | LeetCode | [Same Tree](https://leetcode.com/problems/same-tree/) | cpp | [View Solution](./LeetCode/Unknown/same-tree) |
 | LeetCode | [Score of a String](https://leetcode.com/problems/score-of-a-string/) | cpp | [View Solution](./LeetCode/Unknown/score-of-a-string) |
 | LeetCode | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | cpp | [View Solution](./LeetCode/Unknown/search-a-2d-matrix) |
