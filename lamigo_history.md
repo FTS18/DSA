@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-27 | Leetcode | Apply Discount to Prices | python3 |
 | 2026-12-27 | Leetcode | Min Stack | cpp |
 | 2026-12-27 | Leetcode | Minimum String Length After Balanced Removals | java |
 | 2026-12-27 | Leetcode | Traffic Signal Color | python3 |
