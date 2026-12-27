@@ -1,5 +1,13 @@
 [
   {
+    "id": "2226101502",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798391916000,
+    "title": "Min Stack",
+    "titleSlug": "min-stack"
+  },
+  {
     "id": "2226064972",
     "lang": "java",
     "statusDisplay": "Accepted",
@@ -5367,11 +5375,11 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2226101502",
-    "title": "Min Stack",
-    "titleSlug": "min-stack",
-    "timestamp": 1798391916000,
-    "lang": "cpp",
+    "id": "2226198907",
+    "title": "Apply Discount to Prices",
+    "titleSlug": "apply-discount-to-prices",
+    "timestamp": 1798403915000,
+    "lang": "python3",
     "statusDisplay": "Accepted"
   }
 ]
