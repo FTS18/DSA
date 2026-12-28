@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-422_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-424_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 422 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 424 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **496** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **498** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 203 | `[█████░░░░░]` (46.7%) |
-| **Medium** | 217 | `[█████░░░░░]` (49.9%) |
+| **Easy** | 205 | `[█████░░░░░]` (46.7%) |
+| **Medium** | 219 | `[█████░░░░░]` (49.9%) |
 | **Hard** | 15 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
@@ -48,14 +48,14 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Topic | Solved |
 | :--- | :--- |
 | Array | 200 |
-| Math | 103 |
+| Math | 105 |
 | String | 96 |
 | Hash Table | 77 |
 | Sorting | 71 |
-| Tree | 63 |
-| Binary Tree | 59 |
+| Tree | 65 |
+| Binary Tree | 61 |
 | Two Pointers | 59 |
-| Depth-First Search | 53 |
+| Depth-First Search | 54 |
 | Linked List | 36 |
 
 
@@ -253,6 +253,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | cpp | [View Solution](./LeetCode/Medium/49-group-anagrams) |
 | LeetCode | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | cpp | [View Solution](./LeetCode/Unknown/guess-number-higher-or-lower) |
 | Codeforces | [Halloumi Boxes](https://codeforces.com/contest/1903/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1903/A) |
+| LeetCode | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | python3 | [View Solution](./LeetCode/Easy/461-hamming-distance) |
 | LeetCode | [Happy Number](https://leetcode.com/problems/happy-number/) | cpp | [View Solution](./LeetCode/Unknown/happy-number) |
 | LeetCode | [Harshad Number](https://leetcode.com/problems/harshad-number/) | cpp | [View Solution](./LeetCode/Easy/3099-harshad-number) |
 | LeetCode | [Hash Divided String](https://leetcode.com/problems/hash-divided-string/) | cpp | [View Solution](./LeetCode/Unknown/hash-divided-string) |
@@ -509,6 +510,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Sum of Integers with Maximum Digit Range](https://leetcode.com/problems/sum-of-integers-with-maximum-digit-range/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-integers-with-maximum-digit-range) |
 | LeetCode | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-left-leaves) |
 | Codeforces | [Sum of Medians](https://codeforces.com/contest/1440/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1440/B) |
+| LeetCode | [Sum of Nodes with Even-Valued Grandparent](https://leetcode.com/problems/sum-of-nodes-with-even-valued-grandparent/) | cpp | [View Solution](./LeetCode/Medium/1315-sum-of-nodes-with-even-valued-grandparent) |
 | LeetCode | [Sum of Square Numbers](https://leetcode.com/problems/sum-of-square-numbers/) | cpp | [View Solution](./LeetCode/Medium/633-sum-of-square-numbers) |
 | LeetCode | [Sum of Squares of Special Elements ](https://leetcode.com/problems/sum-of-squares-of-special-elements/) | cpp | [View Solution](./LeetCode/Unknown/sum-of-squares-of-special-elements) |
 | LeetCode | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/) | cpp | [View Solution](./LeetCode/Medium/129-sum-root-to-leaf-numbers) |
