@@ -4,16 +4,25 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-28 | Leetcode | Difference Between Element Sum and Digit Sum of an Array | java |
 | 2026-12-28 | Leetcode | Baseball Game | cpp |
+| 2026-12-28 | Leetcode | Unique Binary Search Trees | cpp |
 | 2026-12-28 | Leetcode | Sum of Nodes with Even-Valued Grandparent | cpp |
 | 2026-12-28 | Leetcode | Hamming Distance | python3 |
+| 2026-12-28 | Leetcode | Add Digits | java |
 | 2026-12-27 | Leetcode | Word Break II | python3 |
+| 2026-12-27 | Leetcode | Simplify Path | python3 |
 | 2026-12-27 | Leetcode | Apply Discount to Prices | python3 |
+| 2026-12-27 | Leetcode | K-diff Pairs in an Array | cpp |
 | 2026-12-27 | Leetcode | Min Stack | cpp |
 | 2026-12-27 | Leetcode | Minimum String Length After Balanced Removals | java |
+| 2026-12-27 | Leetcode | Crawler Log Folder | java |
+| 2026-12-27 | Leetcode | Traffic Signal Color | java |
 | 2026-12-27 | Leetcode | Traffic Signal Color | python3 |
+| 2026-12-27 | Leetcode | Subarray Product Less Than K | cpp |
 | 2026-12-26 | Leetcode | Rotated Digits | cpp |
 | 2026-12-26 | Leetcode | Minimum Distance Between BST Nodes | cpp |
+| 2026-12-26 | Leetcode | Toggle Light Bulbs | cpp |
 | 2026-12-26 | Leetcode | Add One Row to Tree | cpp |
 | 2026-12-26 | Leetcode | Contiguous Array | cpp |
 | 2026-12-25 | Leetcode | Divisor Game | cpp |
@@ -29,39 +38,56 @@ A complete history of all accepted submissions synced by L'Amigo.
 | 2026-12-24 | Leetcode | Combination Sum II | cpp |
 | 2026-12-24 | Leetcode | Most Profit Assigning Work | cpp |
 | 2026-12-24 | Leetcode | Greatest Common Divisor of Strings | cpp |
+| 2026-12-24 | Leetcode | Count Sorted Vowel Strings | cpp |
 | 2026-12-23 | Leetcode | Search in Rotated Sorted Array II | cpp |
+| 2026-12-23 | Leetcode | Sum of Number and Its Reverse | cpp |
 | 2026-12-23 | Leetcode | Count Sorted Vowel Strings | cpp |
 | 2026-12-23 | Leetcode | Transform Array to All Equal Elements | cpp |
+| 2026-12-23 | Leetcode | Closest Nodes Queries in a Binary Search Tree | cpp |
 | 2026-12-23 | Leetcode | Count Sorted Vowel Strings | cpp |
+| 2026-12-23 | Leetcode | Insert into a Binary Search Tree | cpp |
 | 2026-12-23 | Leetcode | Range Sum Query - Mutable | cpp |
 | 2026-12-23 | Leetcode | Range Sum Query - Immutable | cpp |
+| 2026-12-22 | Leetcode | Arithmetic Subarrays | cpp |
 | 2026-12-22 | Leetcode | Maximum Difference Between Node and Ancestor | cpp |
 | 2026-12-22 | Leetcode | Minimum Increment to Make Array Unique | cpp |
+| 2026-12-22 | Leetcode | Minimum Number of Operations to Sort a Binary Tree by Level | cpp |
+| 2026-12-22 | Leetcode | Minimum Swaps to Sort by Digit Sum | cpp |
 | 2026-12-22 | Leetcode | Minimum Swaps to Sort by Digit Sum | cpp |
 | 2026-12-22 | Leetcode | Convert Sorted List to Binary Search Tree | cpp |
+| 2026-12-21 | Leetcode | Balance a Binary Search Tree | cpp |
 | 2026-12-21 | Leetcode | Find Bottom Left Tree Value | cpp |
 | 2026-12-21 | Leetcode | Lowest Common Ancestor of a Binary Search Tree | cpp |
+| 2026-12-21 | Leetcode | Apply Discount Every n Orders | cpp |
 | 2026-12-21 | Leetcode | Balance a Binary Search Tree | cpp |
 | 2026-12-21 | Leetcode | Deepest Leaves Sum | cpp |
 | 2026-12-20 | Leetcode | Reverse Linked List II | cpp |
+| 2026-12-20 | Leetcode | Odd Even Linked List | cpp |
 | 2026-12-20 | Leetcode | Count Good Nodes in Binary Tree | cpp |
 | 2026-12-20 | Leetcode | Non-overlapping Intervals | cpp |
+| 2026-12-20 | Leetcode | Fruit Into Baskets | cpp |
 | 2026-12-20 | Leetcode | Fruit Into Baskets | cpp |
 | 2026-12-18 | Leetcode | House Robber II | cpp |
 | 2026-12-18 | Leetcode | Circle and Rectangle Overlapping | cpp |
 | 2026-12-17 | Leetcode | Find the Degree of Each Vertex | cpp |
 | 2026-12-16 | Leetcode | Trapping Rain Water | cpp |
+| 2026-12-16 | Leetcode | Container With Most Water | cpp |
 | 2026-12-16 | Leetcode | Min Cost Climbing Stairs | cpp |
 | 2026-12-10 | Leetcode | Replace Elements in an Array | cpp |
+| 2026-12-04 | Leetcode | Check if Every Row and Column Contains All Numbers | cpp |
 | 2026-12-04 | Leetcode | Check if Every Row and Column Contains All Numbers | cpp |
 | 2026-11-25 | Leetcode | Lowest Common Ancestor of a Binary Search Tree | cpp |
 | 2026-11-25 | Leetcode | Minimum Score by Changing Two Elements | cpp |
 | 2026-11-24 | Leetcode | N-Queens | cpp |
 | 2026-11-23 | Leetcode | Product of the Last K Numbers | cpp |
 | 2026-11-23 | Leetcode | Product of the Last K Numbers | cpp |
+| 2026-11-23 | Leetcode | Product of the Last K Numbers | cpp |
+| 2026-11-23 | Leetcode | Product of the Last K Numbers | cpp |
 | 2026-11-18 | Leetcode | Group Anagrams | cpp |
 | 2026-11-18 | Leetcode | LRU Cache | cpp |
+| 2026-11-18 | Leetcode | LRU Cache | cpp |
 | 2026-11-15 | Leetcode | Longest Valid Parentheses | cpp |
+| 2026-11-14 | Leetcode | Longest Valid Parentheses | cpp |
 | 2026-11-14 | Leetcode | Search in Rotated Sorted Array | cpp |
 | 2026-11-13 | Leetcode | Generate Parentheses | cpp |
 | 2026-11-12 | Leetcode | Minimum Moves to Equal Array Elements III | cpp |
