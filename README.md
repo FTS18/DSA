@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-424_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-425_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 424 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 425 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **498** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **499** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,15 +39,15 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 205 | `[█████░░░░░]` (46.7%) |
-| **Medium** | 219 | `[█████░░░░░]` (49.9%) |
+| **Easy** | 206 | `[█████░░░░░]` (46.8%) |
+| **Medium** | 219 | `[█████░░░░░]` (49.8%) |
 | **Hard** | 15 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 200 |
+| Array | 201 |
 | Math | 105 |
 | String | 96 |
 | Hash Table | 77 |
@@ -56,7 +56,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Binary Tree | 61 |
 | Two Pointers | 59 |
 | Depth-First Search | 54 |
-| Linked List | 36 |
+| Simulation | 36 |
 
 
 ## Synced Solutions Index
@@ -90,6 +90,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/637-average-of-levels-in-binary-tree) |
 | LeetCode | [Balance a Binary Search Tree](https://leetcode.com/problems/balance-a-binary-search-tree/) | cpp | [View Solution](./LeetCode/Medium/1382-balance-a-binary-search-tree) |
 | LeetCode | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | cpp | [View Solution](./LeetCode/Easy/110-balanced-binary-tree) |
+| LeetCode | [Baseball Game](https://leetcode.com/problems/baseball-game/) | cpp | [View Solution](./LeetCode/Easy/682-baseball-game) |
 | LeetCode | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | cpp | [View Solution](./LeetCode/Medium/227-basic-calculator-ii) |
 | LeetCode | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | cpp | [View Solution](./LeetCode/Unknown/best-time-to-buy-and-sell-stock) |
 | LeetCode | [Binary Search](https://leetcode.com/problems/binary-search/) | cpp | [View Solution](./LeetCode/Unknown/binary-search) |
