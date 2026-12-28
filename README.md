@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-421_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-422_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-74_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 421 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 422 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 74 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **495** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **496** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,18 +39,18 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 203 | `[█████░░░░░]` (46.9%) |
-| **Medium** | 216 | `[█████░░░░░]` (49.9%) |
-| **Hard** | 14 | `[░░░░░░░░░░]` (3.2%) |
+| **Easy** | 203 | `[█████░░░░░]` (46.7%) |
+| **Medium** | 217 | `[█████░░░░░]` (49.9%) |
+| **Hard** | 15 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 199 |
+| Array | 200 |
 | Math | 103 |
-| String | 94 |
-| Hash Table | 76 |
+| String | 96 |
+| Hash Table | 77 |
 | Sorting | 71 |
 | Tree | 63 |
 | Binary Tree | 59 |
@@ -555,6 +555,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | Python 3 | [View Solution](./Codeforces/71/A) |
 | LeetCode | [Weighted Word Mapping](https://leetcode.com/problems/weighted-word-mapping/) | cpp | [View Solution](./LeetCode/Unknown/weighted-word-mapping) |
 | Codeforces | [Who Watches the Watchpig?](https://codeforces.com/contest/2245/problem/A) | PyPy 3-64 | [View Solution](./Codeforces/2245/A) |
+| LeetCode | [Word Break II](https://leetcode.com/problems/word-break-ii/) | python3 | [View Solution](./LeetCode/Hard/140-word-break-ii) |
 | Codeforces | [You Delete, I Delete](https://codeforces.com/contest/2248/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2248/A) |
 | Codeforces | [Zhily and Array Operating](https://codeforces.com/contest/2224/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2224/A) |
 | LeetCode | [Zigzag Grid Traversal With Skip](https://leetcode.com/problems/zigzag-grid-traversal-with-skip/) | cpp | [View Solution](./LeetCode/Unknown/zigzag-grid-traversal-with-skip) |
