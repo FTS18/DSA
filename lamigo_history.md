@@ -4,6 +4,8 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-28 | Leetcode | Sum of Nodes with Even-Valued Grandparent | cpp |
+| 2026-12-28 | Leetcode | Hamming Distance | python3 |
 | 2026-12-27 | Leetcode | Word Break II | python3 |
 | 2026-12-27 | Leetcode | Apply Discount to Prices | python3 |
 | 2026-12-27 | Leetcode | Min Stack | cpp |
