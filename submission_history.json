@@ -1,5 +1,13 @@
 [
   {
+    "id": "2227691447",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798573132000,
+    "title": "Minimum Energy to Maintain Brightness",
+    "titleSlug": "minimum-energy-to-maintain-brightness"
+  },
+  {
     "difficulty": "Easy",
     "id": "404076019",
     "lang": "C++23 (GCC 14-64, msys2)",
@@ -5675,10 +5683,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2227691447",
-    "title": "Minimum Energy to Maintain Brightness",
-    "titleSlug": "minimum-energy-to-maintain-brightness",
-    "timestamp": 1798573132000,
+    "id": "2227744452",
+    "title": "Count Days Without Meetings",
+    "titleSlug": "count-days-without-meetings",
+    "timestamp": 1798584581000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
