@@ -1,6 +1,17 @@
 [
   {
     "difficulty": "Easy",
+    "id": "404040309",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "platform": "codeforces",
+    "rating": 0,
+    "statusDisplay": "Accepted",
+    "timestamp": 1798558312000,
+    "title": "Eating Contest",
+    "titleSlug": "2301/B"
+  },
+  {
+    "difficulty": "Easy",
     "id": "404026556",
     "lang": "C++23 (GCC 14-64, msys2)",
     "platform": "codeforces",
@@ -5642,14 +5653,14 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "title": "Eating Contest",
-    "titleSlug": "2301/B",
-    "timestamp": 1798558312000,
+    "title": "Blackboards",
+    "titleSlug": "2301/D",
+    "timestamp": 1798562703000,
     "statusDisplay": "Accepted",
     "lang": "C++23 (GCC 14-64, msys2)",
-    "id": "404040309",
+    "id": "404061524",
     "platform": "codeforces",
-    "difficulty": "Easy",
+    "difficulty": "Medium",
     "rating": 0
   }
 ]
