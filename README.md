@@ -4,7 +4,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-442_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-76_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/Codeforces-77_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -14,10 +14,10 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
 | **LeetCode** | 442 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 76 | [ `/Codeforces`](./Codeforces) |
+| **Codeforces** | 77 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **518** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **519** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -29,7 +29,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | **1400 - 1500** | 0 |
 | **1600 - 1800** | 0 |
 | **1900+** | 0 |
-| **Unrated** | 9 |
+| **Unrated** | 10 |
 
 ## LeetCode Progress Dashboard
 
@@ -110,6 +110,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | cpp | [View Solution](./LeetCode/Medium/199-binary-tree-right-side-view) |
 | LeetCode | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) | cpp | [View Solution](./LeetCode/Medium/103-binary-tree-zigzag-level-order-traversal) |
 | Codeforces | [Bit++](https://codeforces.com/contest/282/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/282/A) |
+| Codeforces | [Blackboards](https://codeforces.com/contest/2301/problem/D) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2301/D) |
 | Codeforces | [Blank Space](https://codeforces.com/contest/1829/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1829/B) |
 | LeetCode | [Boats to Save People](https://leetcode.com/problems/boats-to-save-people/) | cpp | [View Solution](./LeetCode/Medium/881-boats-to-save-people) |
 | LeetCode | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | cpp | [View Solution](./LeetCode/Medium/319-bulb-switcher) |
