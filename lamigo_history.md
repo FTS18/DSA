@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-29 | Codeforces | Party | C++23 (GCC 14-64, msys2) |
 | 2026-12-29 | Codeforces | Blackboards | C++23 (GCC 14-64, msys2) |
 | 2026-12-29 | Codeforces | Eating Contest | C++23 (GCC 14-64, msys2) |
 | 2026-12-29 | Codeforces | Deletion Game | C++23 (GCC 14-64, msys2) |
