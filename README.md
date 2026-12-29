@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-444_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-445_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-78_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 444 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 445 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 78 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **522** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **523** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,22 +39,22 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 209 | `[█████░░░░░]` (46.8%) |
-| **Medium** | 223 | `[█████░░░░░]` (49.9%) |
-| **Hard** | 15 | `[░░░░░░░░░░]` (3.4%) |
+| **Easy** | 211 | `[█████░░░░░]` (47.0%) |
+| **Medium** | 223 | `[█████░░░░░]` (49.7%) |
+| **Hard** | 15 | `[░░░░░░░░░░]` (3.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 205 |
+| Array | 206 |
 | Math | 106 |
-| String | 97 |
-| Hash Table | 79 |
+| String | 98 |
+| Hash Table | 80 |
 | Sorting | 74 |
 | Tree | 66 |
 | Binary Tree | 62 |
-| Two Pointers | 59 |
+| Two Pointers | 61 |
 | Depth-First Search | 56 |
 | Simulation | 36 |
 
@@ -469,6 +469,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | cpp | [View Solution](./LeetCode/Medium/92-reverse-linked-list-ii) |
 | LeetCode | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | cpp | [View Solution](./LeetCode/Hard/25-reverse-nodes-in-k-group) |
 | LeetCode | [Reverse Odd Levels of Binary Tree](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/) | cpp | [View Solution](./LeetCode/Medium/2415-reverse-odd-levels-of-binary-tree) |
+| LeetCode | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | cpp | [View Solution](./LeetCode/Easy/2000-reverse-prefix-of-word) |
 | LeetCode | [Reverse String](https://leetcode.com/problems/reverse-string/) | cpp | [View Solution](./LeetCode/Unknown/reverse-string) |
 | LeetCode | [Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/) | cpp | [View Solution](./LeetCode/Medium/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | LeetCode | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | cpp | [View Solution](./LeetCode/Easy/345-reverse-vowels-of-a-string) |
