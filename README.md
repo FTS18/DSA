@@ -4,7 +4,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-442_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-77_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/Codeforces-78_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -14,16 +14,16 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
 | **LeetCode** | 442 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 77 | [ `/Codeforces`](./Codeforces) |
+| **Codeforces** | 78 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **519** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **520** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
 | Rating Bracket | Problems Solved |
 | :--- | :---: |
-| **<= 900** | 57 |
+| **<= 900** | 58 |
 | **1000 - 1100** | 7 |
 | **1200 - 1300** | 3 |
 | **1400 - 1500** | 0 |
@@ -420,6 +420,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | cpp | [View Solution](./LeetCode/Medium/131-palindrome-partitioning) |
 | Codeforces | [Palindrome, Twelve and Two Terms](https://codeforces.com/contest/2234/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2234/B) |
 | LeetCode | [Partitioning Into Minimum Number Of Deci-Binary Numbers](https://leetcode.com/problems/partitioning-into-minimum-number-of-deci-binary-numbers/) | cpp | [View Solution](./LeetCode/Unknown/partitioning-into-minimum-number-of-deci-binary-numbers) |
+| Codeforces | [Party](https://codeforces.com/contest/115/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/115/A) |
 | Codeforces | [Party Monster](https://codeforces.com/contest/2227/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2227/B) |
 | LeetCode | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | cpp | [View Solution](./LeetCode/Unknown/pascals-triangle) |
 | LeetCode | [Path Sum](https://leetcode.com/problems/path-sum/) | cpp | [View Solution](./LeetCode/Unknown/path-sum) |
