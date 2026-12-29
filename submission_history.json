@@ -1,5 +1,13 @@
 [
   {
+    "id": "2227226549",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798531030000,
+    "title": "Clone Graph",
+    "titleSlug": "clone-graph"
+  },
+  {
     "id": "2226864951",
     "lang": "java",
     "statusDisplay": "Accepted",
@@ -5623,11 +5631,14 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2227226549",
-    "title": "Clone Graph",
-    "titleSlug": "clone-graph",
-    "timestamp": 1798531030000,
-    "lang": "cpp",
-    "statusDisplay": "Accepted"
+    "title": "Deletion Game",
+    "titleSlug": "2301/A",
+    "timestamp": 1798556748000,
+    "statusDisplay": "Accepted",
+    "lang": "C++23 (GCC 14-64, msys2)",
+    "id": "404026556",
+    "platform": "codeforces",
+    "difficulty": "Easy",
+    "rating": 0
   }
 ]
