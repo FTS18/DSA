@@ -4,7 +4,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 <p align="center">
   <img src="https://img.shields.io/badge/LeetCode-442_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
-  <img src="https://img.shields.io/badge/Codeforces-75_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
+  <img src="https://img.shields.io/badge/Codeforces-76_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
 </p>
@@ -14,10 +14,10 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
 | **LeetCode** | 442 | [ `/LeetCode`](./LeetCode) |
-| **Codeforces** | 75 | [ `/Codeforces`](./Codeforces) |
+| **Codeforces** | 76 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **517** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **518** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -29,7 +29,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | **1400 - 1500** | 0 |
 | **1600 - 1800** | 0 |
 | **1900+** | 0 |
-| **Unrated** | 8 |
+| **Unrated** | 9 |
 
 ## LeetCode Progress Dashboard
 
@@ -199,6 +199,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Duck Surplus](https://codeforces.com/contest/2237/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2237/C) |
 | LeetCode | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | mysql | [View Solution](./LeetCode/Unknown/duplicate-emails) |
 | LeetCode | [Earliest Finish Time for Land and Water Rides I](https://leetcode.com/problems/earliest-finish-time-for-land-and-water-rides-i/) | python3 | [View Solution](./LeetCode/Unknown/earliest-finish-time-for-land-and-water-rides-i) |
+| Codeforces | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2301/B) |
 | Codeforces | [Eating Game](https://codeforces.com/contest/2200/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2200/A) |
 | Codeforces | [El fucho](https://codeforces.com/contest/2155/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2155/A) |
 | LeetCode | [Elimination Game](https://leetcode.com/problems/elimination-game/) | cpp | [View Solution](./LeetCode/Medium/390-elimination-game) |
