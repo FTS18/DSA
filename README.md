@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-442_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-443_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-78_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 442 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 443 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 78 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **520** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **521** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,23 +39,23 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 207 | `[█████░░░░░]` (46.8%) |
-| **Medium** | 220 | `[█████░░░░░]` (49.8%) |
+| **Easy** | 208 | `[█████░░░░░]` (46.7%) |
+| **Medium** | 222 | `[█████░░░░░]` (49.9%) |
 | **Hard** | 15 | `[░░░░░░░░░░]` (3.4%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 202 |
+| Array | 203 |
 | Math | 106 |
-| String | 96 |
+| String | 97 |
 | Hash Table | 78 |
-| Sorting | 71 |
-| Tree | 65 |
-| Binary Tree | 61 |
+| Sorting | 72 |
+| Tree | 66 |
+| Binary Tree | 62 |
 | Two Pointers | 59 |
-| Depth-First Search | 55 |
+| Depth-First Search | 56 |
 | Simulation | 36 |
 
 
@@ -367,6 +367,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum Difference Between Largest and Smallest Value in Three Moves](https://leetcode.com/problems/minimum-difference-between-largest-and-smallest-value-in-three-moves/) | cpp | [View Solution](./LeetCode/Unknown/minimum-difference-between-largest-and-smallest-value-in-three-moves) |
 | LeetCode | [Minimum Distance Between BST Nodes](https://leetcode.com/problems/minimum-distance-between-bst-nodes/) | cpp | [View Solution](./LeetCode/Easy/783-minimum-distance-between-bst-nodes) |
 | LeetCode | [Minimum Element After Replacement With Digit Sum](https://leetcode.com/problems/minimum-element-after-replacement-with-digit-sum/) | cpp | [View Solution](./LeetCode/Unknown/minimum-element-after-replacement-with-digit-sum) |
+| LeetCode | [Minimum Energy to Maintain Brightness](https://leetcode.com/problems/minimum-energy-to-maintain-brightness/) | cpp | [View Solution](./LeetCode/Medium/3951-minimum-energy-to-maintain-brightness) |
 | LeetCode | [Minimum Increment to Make Array Unique](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | cpp | [View Solution](./LeetCode/Medium/945-minimum-increment-to-make-array-unique) |
 | LeetCode | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | cpp | [View Solution](./LeetCode/Easy/599-minimum-index-sum-of-two-lists) |
 | LeetCode | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | cpp | [View Solution](./LeetCode/Medium/453-minimum-moves-to-equal-array-elements) |
