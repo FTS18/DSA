@@ -39,8 +39,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 211 | `[█████░░░░░]` (47.0%) |
-| **Medium** | 223 | `[█████░░░░░]` (49.7%) |
+| **Easy** | 211 | `[█████░░░░░]` (46.9%) |
+| **Medium** | 224 | `[█████░░░░░]` (49.8%) |
 | **Hard** | 15 | `[░░░░░░░░░░]` (3.3%) |
 
 ## Top LeetCode Topics
@@ -48,8 +48,8 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Topic | Solved |
 | :--- | :--- |
 | Array | 206 |
-| Math | 106 |
-| String | 98 |
+| Math | 107 |
+| String | 99 |
 | Hash Table | 80 |
 | Sorting | 74 |
 | Tree | 66 |
