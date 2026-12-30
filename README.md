@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-445_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-446_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-78_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 445 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 446 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 78 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **523** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **524** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,19 +39,19 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 211 | `[█████░░░░░]` (46.9%) |
-| **Medium** | 224 | `[█████░░░░░]` (49.8%) |
+| **Easy** | 211 | `[█████░░░░░]` (46.8%) |
+| **Medium** | 225 | `[█████░░░░░]` (49.9%) |
 | **Hard** | 15 | `[░░░░░░░░░░]` (3.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 206 |
+| Array | 207 |
 | Math | 107 |
 | String | 99 |
 | Hash Table | 80 |
-| Sorting | 74 |
+| Sorting | 75 |
 | Tree | 66 |
 | Binary Tree | 62 |
 | Two Pointers | 61 |
@@ -166,6 +166,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Count Subarrays With Even Odd Ratio I](https://leetcode.com/problems/count-subarrays-with-even-odd-ratio-i/) | cpp | [View Solution](./LeetCode/Unknown/count-subarrays-with-even-odd-ratio-i) |
 | LeetCode | [Count Total Number of Colored Cells](https://leetcode.com/problems/count-total-number-of-colored-cells/) | cpp | [View Solution](./LeetCode/Medium/2579-count-total-number-of-colored-cells) |
 | LeetCode | [Count Valid Prefixes](https://leetcode.com/problems/count-valid-prefixes/) | cpp | [View Solution](./LeetCode/Easy/4006-count-valid-prefixes) |
+| LeetCode | [Count Ways to Group Overlapping Ranges](https://leetcode.com/problems/count-ways-to-group-overlapping-ranges/) | cpp | [View Solution](./LeetCode/Medium/2580-count-ways-to-group-overlapping-ranges) |
 | LeetCode | [Counter](https://leetcode.com/problems/counter/) | javascript | [View Solution](./LeetCode/Easy/2620-counter) |
 | Codeforces | [Cover in Water](https://codeforces.com/contest/1900/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1900/A) |
 | LeetCode | [Crawler Log Folder](https://leetcode.com/problems/crawler-log-folder/) | java | [View Solution](./LeetCode/Unknown/crawler-log-folder) |
