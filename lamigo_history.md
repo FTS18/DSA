@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-30 | Leetcode | Count Ways to Group Overlapping Ranges | cpp |
 | 2026-12-29 | Leetcode | Reverse Prefix of Word | cpp |
 | 2026-12-29 | Leetcode | Reverse Prefix of Word | cpp |
 | 2026-12-29 | Leetcode | Count Days Without Meetings | cpp |
