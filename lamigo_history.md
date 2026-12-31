@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2026-12-31 | Leetcode | Minimum Number of K Consecutive Bit Flips | cpp |
 | 2026-12-31 | Leetcode | Minimum Operations to Make Binary Array Elements Equal to One I | cpp |
 | 2026-12-31 | Leetcode | Maximize the Confusion of an Exam | cpp |
 | 2026-12-31 | Leetcode | Max Consecutive Ones III | cpp |
