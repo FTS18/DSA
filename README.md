@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-448_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-450_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-78_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 448 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 450 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 78 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **526** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **528** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,18 +39,18 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 212 | `[█████░░░░░]` (46.7%) |
-| **Medium** | 227 | `[█████░░░░░]` (50.0%) |
+| **Easy** | 212 | `[█████░░░░░]` (46.4%) |
+| **Medium** | 230 | `[█████░░░░░]` (50.3%) |
 | **Hard** | 15 | `[░░░░░░░░░░]` (3.3%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 208 |
+| Array | 210 |
 | Math | 107 |
-| String | 101 |
-| Hash Table | 80 |
+| String | 102 |
+| Hash Table | 81 |
 | Sorting | 75 |
 | Tree | 66 |
 | Binary Tree | 62 |
@@ -322,6 +322,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | cpp | [View Solution](./LeetCode/Medium/1004-max-consecutive-ones-iii) |
 | LeetCode | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | cpp | [View Solution](./LeetCode/Medium/1679-max-number-of-k-sum-pairs) |
 | LeetCode | [Maximize Pair Strength Using GCD](https://leetcode.com/problems/maximize-pair-strength-using-gcd/) | cpp | [View Solution](./LeetCode/Easy/4010-maximize-pair-strength-using-gcd) |
+| LeetCode | [Maximize the Confusion of an Exam](https://leetcode.com/problems/maximize-the-confusion-of-an-exam/) | cpp | [View Solution](./LeetCode/Medium/2024-maximize-the-confusion-of-an-exam) |
 | LeetCode | [Maximum Absolute Sum of Any Subarray](https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/) | cpp | [View Solution](./LeetCode/Medium/1749-maximum-absolute-sum-of-any-subarray) |
 | LeetCode | [Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | cpp | [View Solution](./LeetCode/Medium/3727-maximum-alternating-sum-of-squares) |
 | LeetCode | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | cpp | [View Solution](./LeetCode/Unknown/maximum-average-subarray-i) |
@@ -384,6 +385,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum One Bit Operations to Make Integers Zero](https://leetcode.com/problems/minimum-one-bit-operations-to-make-integers-zero/) | cpp | [View Solution](./LeetCode/Hard/1611-minimum-one-bit-operations-to-make-integers-zero) |
 | LeetCode | [Minimum Operations to Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/) | cpp | [View Solution](./LeetCode/Easy/3065-minimum-operations-to-exceed-threshold-value-i) |
 | LeetCode | [Minimum Operations to Make a Uni-Value Grid](https://leetcode.com/problems/minimum-operations-to-make-a-uni-value-grid/) | cpp | [View Solution](./LeetCode/Unknown/minimum-operations-to-make-a-uni-value-grid) |
+| LeetCode | [Minimum Operations to Make Binary Array Elements Equal to One I](https://leetcode.com/problems/minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | cpp | [View Solution](./LeetCode/Medium/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | LeetCode | [Minimum Score by Changing Two Elements](https://leetcode.com/problems/minimum-score-by-changing-two-elements/) | cpp | [View Solution](./LeetCode/Medium/2567-minimum-score-by-changing-two-elements) |
 | LeetCode | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | cpp | [View Solution](./LeetCode/Medium/209-minimum-size-subarray-sum) |
 | LeetCode | [Minimum String Length After Balanced Removals](https://leetcode.com/problems/minimum-string-length-after-balanced-removals/) | java | [View Solution](./LeetCode/Medium/3746-minimum-string-length-after-balanced-removals) |
