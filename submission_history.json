@@ -1,5 +1,13 @@
 [
   {
+    "id": "2228766731",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798708515000,
+    "title": "Minimum Operations to Make Binary Array Elements Equal to One I",
+    "titleSlug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i"
+  },
+  {
     "id": "2228562295",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5739,10 +5747,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2228766731",
-    "title": "Minimum Operations to Make Binary Array Elements Equal to One I",
-    "titleSlug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
-    "timestamp": 1798708515000,
+    "id": "2229139606",
+    "title": "Minimum Number of K Consecutive Bit Flips",
+    "titleSlug": "minimum-number-of-k-consecutive-bit-flips",
+    "timestamp": 1798761138000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
