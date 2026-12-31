@@ -1,5 +1,21 @@
 [
   {
+    "id": "2228562295",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798689577000,
+    "title": "Maximize the Confusion of an Exam",
+    "titleSlug": "maximize-the-confusion-of-an-exam"
+  },
+  {
+    "id": "2228543162",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798686633000,
+    "title": "Max Consecutive Ones III",
+    "titleSlug": "max-consecutive-ones-iii"
+  },
+  {
     "id": "2228154573",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5723,10 +5739,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2228543162",
-    "title": "Max Consecutive Ones III",
-    "titleSlug": "max-consecutive-ones-iii",
-    "timestamp": 1798686633000,
+    "id": "2228766731",
+    "title": "Minimum Operations to Make Binary Array Elements Equal to One I",
+    "titleSlug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
+    "timestamp": 1798708515000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
