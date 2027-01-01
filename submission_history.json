@@ -1,5 +1,13 @@
 [
   {
+    "id": "2229776422",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798833420000,
+    "title": "Lexicographical Numbers",
+    "titleSlug": "lexicographical-numbers"
+  },
+  {
     "id": "2229772139",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5771,10 +5779,18 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2229776422",
-    "title": "Lexicographical Numbers",
-    "titleSlug": "lexicographical-numbers",
-    "timestamp": 1798833420000,
+    "id": "2229787392",
+    "title": "Kth Distinct String in an Array",
+    "titleSlug": "kth-distinct-string-in-an-array",
+    "timestamp": 1798835378000,
+    "lang": "cpp",
+    "statusDisplay": "Accepted"
+  },
+  {
+    "id": "2229784407",
+    "title": "Minimum Lights to Illuminate a Road",
+    "titleSlug": "minimum-lights-to-illuminate-a-road",
+    "timestamp": 1798834806000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
