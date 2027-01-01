@@ -1,5 +1,21 @@
 [
   {
+    "id": "2229140431",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798761488000,
+    "title": "Smallest Number With All Set Bits",
+    "titleSlug": "smallest-number-with-all-set-bits"
+  },
+  {
+    "id": "2229139606",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798761138000,
+    "title": "Minimum Number of K Consecutive Bit Flips",
+    "titleSlug": "minimum-number-of-k-consecutive-bit-flips"
+  },
+  {
     "id": "2228766731",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5747,10 +5763,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2229139606",
-    "title": "Minimum Number of K Consecutive Bit Flips",
-    "titleSlug": "minimum-number-of-k-consecutive-bit-flips",
-    "timestamp": 1798761138000,
+    "id": "2229772139",
+    "title": "Lexicographical Numbers",
+    "titleSlug": "lexicographical-numbers",
+    "timestamp": 1798832736000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
