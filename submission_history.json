@@ -1,5 +1,13 @@
 [
   {
+    "id": "2229772139",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798832736000,
+    "title": "Lexicographical Numbers",
+    "titleSlug": "lexicographical-numbers"
+  },
+  {
     "id": "2229140431",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5763,10 +5771,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2229772139",
+    "id": "2229776422",
     "title": "Lexicographical Numbers",
     "titleSlug": "lexicographical-numbers",
-    "timestamp": 1798832736000,
+    "timestamp": 1798833420000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
