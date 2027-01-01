@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-453_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-455_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-78_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 453 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 455 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 78 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **531** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **533** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,18 +39,18 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 213 | `[█████░░░░░]` (46.3%) |
-| **Medium** | 231 | `[█████░░░░░]` (50.2%) |
+| **Easy** | 214 | `[█████░░░░░]` (46.3%) |
+| **Medium** | 232 | `[█████░░░░░]` (50.2%) |
 | **Hard** | 16 | `[░░░░░░░░░░]` (3.5%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 211 |
+| Array | 213 |
 | Math | 108 |
-| String | 102 |
-| Hash Table | 81 |
+| String | 103 |
+| Hash Table | 82 |
 | Sorting | 75 |
 | Tree | 66 |
 | Binary Tree | 62 |
@@ -289,6 +289,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | Codeforces | [Jagged Swaps](https://codeforces.com/contest/1896/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1896/A) |
 | LeetCode | [K-diff Pairs in an Array](https://leetcode.com/problems/k-diff-pairs-in-an-array/) | cpp | [View Solution](./LeetCode/Unknown/k-diff-pairs-in-an-array) |
 | Codeforces | [Koshary](https://codeforces.com/contest/2227/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/2227/A) |
+| LeetCode | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | cpp | [View Solution](./LeetCode/Easy/2053-kth-distinct-string-in-an-array) |
 | LeetCode | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | cpp | [View Solution](./LeetCode/Unknown/kth-largest-element-in-an-array) |
 | LeetCode | [Kth Largest Sum in a Binary Tree](https://leetcode.com/problems/kth-largest-sum-in-a-binary-tree/) | cpp | [View Solution](./LeetCode/Medium/2583-kth-largest-sum-in-a-binary-tree) |
 | LeetCode | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | cpp | [View Solution](./LeetCode/Unknown/kth-smallest-element-in-a-bst) |
@@ -376,6 +377,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Minimum Energy to Maintain Brightness](https://leetcode.com/problems/minimum-energy-to-maintain-brightness/) | cpp | [View Solution](./LeetCode/Medium/3951-minimum-energy-to-maintain-brightness) |
 | LeetCode | [Minimum Increment to Make Array Unique](https://leetcode.com/problems/minimum-increment-to-make-array-unique/) | cpp | [View Solution](./LeetCode/Medium/945-minimum-increment-to-make-array-unique) |
 | LeetCode | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | cpp | [View Solution](./LeetCode/Easy/599-minimum-index-sum-of-two-lists) |
+| LeetCode | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | cpp | [View Solution](./LeetCode/Medium/3964-minimum-lights-to-illuminate-a-road) |
 | LeetCode | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | cpp | [View Solution](./LeetCode/Medium/453-minimum-moves-to-equal-array-elements) |
 | LeetCode | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | cpp | [View Solution](./LeetCode/Unknown/minimum-moves-to-equal-array-elements-ii) |
 | LeetCode | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/) | cpp | [View Solution](./LeetCode/Unknown/minimum-moves-to-equal-array-elements-iii) |
