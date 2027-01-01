@@ -3,7 +3,7 @@
 Showcasing my Data Structures, Algorithms, and Competitive Programming solutions synced automatically by [L'Amigo](https://github.com/FTS18/l-amigo).
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-451_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/LeetCode-453_Solved-FFA116?style=for-the-badge&logo=leetcode" alt="LeetCode" />
   <img src="https://img.shields.io/badge/Codeforces-78_Solved-1F8ACB?style=for-the-badge&logo=codeforces" alt="Codeforces" />
   <img src="https://img.shields.io/badge/CSES-0_Solved-000000?style=for-the-badge&logo=code" alt="CSES" />
   <img src="https://img.shields.io/badge/GeeksforGeeks-0_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks" alt="GeeksforGeeks" />
@@ -13,11 +13,11 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Platform | Solved Count | Solutions Tracked |
 | :--- | :---: | :--- |
-| **LeetCode** | 451 | [ `/LeetCode`](./LeetCode) |
+| **LeetCode** | 453 | [ `/LeetCode`](./LeetCode) |
 | **Codeforces** | 78 | [ `/Codeforces`](./Codeforces) |
 | **CSES Problemset** | 0 | [ `/CSES`](./CSES) |
 | **GeeksforGeeks** | 0 | [ `/GeeksForGeeks`](./GeeksForGeeks) |
-| **Total Solved** | **529** | [ `submission_history.json`](./submission_history.json) |
+| **Total Solved** | **531** | [ `submission_history.json`](./submission_history.json) |
 
 ## Codeforces Rating Breakdown
 
@@ -39,23 +39,23 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 
 | Difficulty | Solved | Progress Bar |
 | :--- | :---: | :--- |
-| **Easy** | 212 | `[█████░░░░░]` (46.4%) |
-| **Medium** | 230 | `[█████░░░░░]` (50.3%) |
-| **Hard** | 15 | `[░░░░░░░░░░]` (3.3%) |
+| **Easy** | 213 | `[█████░░░░░]` (46.3%) |
+| **Medium** | 231 | `[█████░░░░░]` (50.2%) |
+| **Hard** | 16 | `[░░░░░░░░░░]` (3.5%) |
 
 ## Top LeetCode Topics
 
 | Topic | Solved |
 | :--- | :--- |
-| Array | 210 |
-| Math | 107 |
+| Array | 211 |
+| Math | 108 |
 | String | 102 |
 | Hash Table | 81 |
 | Sorting | 75 |
 | Tree | 66 |
 | Binary Tree | 62 |
 | Two Pointers | 62 |
-| Depth-First Search | 56 |
+| Depth-First Search | 57 |
 | Simulation | 37 |
 
 
@@ -300,6 +300,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Length of the Longest Alphabetical Continuous Substring](https://leetcode.com/problems/length-of-the-longest-alphabetical-continuous-substring/) | cpp | [View Solution](./LeetCode/Unknown/length-of-the-longest-alphabetical-continuous-substring) |
 | Codeforces | [Less or Equal](https://codeforces.com/contest/977/problem/C) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/977/C) |
 | LeetCode | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | cpp | [View Solution](./LeetCode/Medium/17-letter-combinations-of-a-phone-number) |
+| LeetCode | [Lexicographical Numbers](https://leetcode.com/problems/lexicographical-numbers/) | cpp | [View Solution](./LeetCode/Medium/386-lexicographical-numbers) |
 | LeetCode | [Limit Occurrences in Sorted Array](https://leetcode.com/problems/limit-occurrences-in-sorted-array/) | cpp | [View Solution](./LeetCode/Unknown/limit-occurrences-in-sorted-array) |
 | Codeforces | [Line Trip](https://codeforces.com/contest/1901/problem/A) | C++23 (GCC 14-64, msys2) | [View Solution](./Codeforces/1901/A) |
 | LeetCode | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | cpp | [View Solution](./LeetCode/Easy/141-linked-list-cycle) |
@@ -511,6 +512,7 @@ Showcasing my Data Structures, Algorithms, and Competitive Programming solutions
 | LeetCode | [Slowest Key](https://leetcode.com/problems/slowest-key/) | cpp | [View Solution](./LeetCode/Unknown/slowest-key) |
 | LeetCode | [Smallest Divisible Digit Product I](https://leetcode.com/problems/smallest-divisible-digit-product-i/) | cpp | [View Solution](./LeetCode/Easy/3345-smallest-divisible-digit-product-i) |
 | LeetCode | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | cpp | [View Solution](./LeetCode/Easy/2413-smallest-even-multiple) |
+| LeetCode | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | cpp | [View Solution](./LeetCode/Easy/3370-smallest-number-with-all-set-bits) |
 | LeetCode | [Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) | cpp | [View Solution](./LeetCode/Unknown/smallest-stable-index-i) |
 | LeetCode | [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/) | cpp | [View Solution](./LeetCode/Medium/988-smallest-string-starting-from-leaf) |
 | LeetCode | [Smallest Value After Replacing With Sum of Prime Factors](https://leetcode.com/problems/smallest-value-after-replacing-with-sum-of-prime-factors/) | cpp | [View Solution](./LeetCode/Medium/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
