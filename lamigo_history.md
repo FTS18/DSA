@@ -4,6 +4,7 @@ A complete history of all accepted submissions synced by L'Amigo.
 
 | Date | Platform | Problem | Language |
 | :--- | :--- | :--- | :--- |
+| 2027-01-02 | Leetcode | Second Largest Digit in a String | cpp |
 | 2027-01-02 | Leetcode | Lexicographical Numbers | cpp |
 | 2027-01-01 | Leetcode | Find Center of Star Graph | cpp |
 | 2027-01-01 | Leetcode | Find Center of Star Graph | cpp |
