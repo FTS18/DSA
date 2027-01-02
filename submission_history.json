@@ -1,5 +1,13 @@
 [
   {
+    "id": "2229796313",
+    "lang": "cpp",
+    "statusDisplay": "Accepted",
+    "timestamp": 1798837377000,
+    "title": "Find Center of Star Graph",
+    "titleSlug": "find-center-of-star-graph"
+  },
+  {
     "id": "2229791269",
     "lang": "cpp",
     "statusDisplay": "Accepted",
@@ -5803,10 +5811,10 @@
     "titleSlug": "add-two-integers"
   },
   {
-    "id": "2229796313",
-    "title": "Find Center of Star Graph",
-    "titleSlug": "find-center-of-star-graph",
-    "timestamp": 1798837377000,
+    "id": "2230285662",
+    "title": "Lexicographical Numbers",
+    "titleSlug": "lexicographical-numbers",
+    "timestamp": 1798898071000,
     "lang": "cpp",
     "statusDisplay": "Accepted"
   }
