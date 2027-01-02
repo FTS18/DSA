@@ -26,14 +26,14 @@
     {
       "accounts": [
         {
-          "handle": "9ki7hjbrkp",
-          "lastFetched": 1782308419442,
+          "handle": "ishan15_45",
+          "lastFetched": 1798898410891,
           "platform": "leetcode",
           "status": "active"
         },
         {
           "handle": "Ishan15_45",
-          "lastFetched": 1782308419442,
+          "lastFetched": 1798898410891,
           "platform": "codeforces",
           "status": "active"
         }
@@ -42,7 +42,7 @@
       "aliases": [],
       "displayName": "Ishan",
       "id": "95cccdaa-4836-4a77-a824-03d1e01dab76",
-      "updatedAt": 1782308419442
+      "updatedAt": 1798898410891
     },
     {
       "accounts": [
@@ -331,84 +331,86 @@
   "sync_history": [
     {
       "problems": [
-        "Minimum Increment to Make Array Unique"
+        "Find Center of Star Graph"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1797936382923
+      "timestamp": 1798876222241
     },
     {
       "problems": [
-        "Minimum Swaps to Sort by Digit Sum"
+        "Find Center of Star Graph"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1797931437740
+      "timestamp": 1798836363025
     },
     {
       "problems": [
-        "Convert Sorted List to Binary Search Tree"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1797927543388
-    },
-    {
-      "problems": [
-        "Find Bottom Left Tree Value"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1797895188727
-    },
-    {
-      "problems": [
-        "Lowest Common Ancestor of a Binary Search Tree"
-      ],
-      "problemsSynced": 1,
-      "status": "success",
-      "timestamp": 1797893194372
-    },
-    {
-      "problems": [
-        "Deepest Leaves Sum",
-        "Balance a Binary Search Tree"
+        "Kth Distinct String in an Array",
+        "Minimum Lights to Illuminate a Road"
       ],
       "problemsSynced": 2,
       "status": "success",
-      "timestamp": 1797891850590
+      "timestamp": 1798835917579
     },
     {
       "problems": [
-        "Reverse Linked List II"
+        "Lexicographical Numbers"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1797806785596
+      "timestamp": 1798834732901
     },
     {
       "problems": [
-        "Count Good Nodes in Binary Tree"
+        "Smallest Number With All Set Bits",
+        "Lexicographical Numbers"
       ],
-      "problemsSynced": 1,
+      "problemsSynced": 2,
       "status": "success",
-      "timestamp": 1797798376620
+      "timestamp": 1798832829478
     },
     {
       "problems": [
-        "Non-overlapping Intervals"
+        "Minimum Number of K Consecutive Bit Flips"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1797785384639
+      "timestamp": 1798761422198
     },
     {
       "problems": [
-        "Fruit Into Baskets"
+        "Maximize the Confusion of an Exam",
+        "Minimum Operations to Make Binary Array Elements Equal to One I"
+      ],
+      "problemsSynced": 2,
+      "status": "success",
+      "timestamp": 1798717827839
+    },
+    {
+      "problems": [
+        "Max Consecutive Ones III"
       ],
       "problemsSynced": 1,
       "status": "success",
-      "timestamp": 1797771709592
+      "timestamp": 1798687336753
+    },
+    {
+      "problems": [
+        "Calculate Digit Sum of a String"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1798645202806
+    },
+    {
+      "problems": [
+        "Count Ways to Group Overlapping Ranges"
+      ],
+      "problemsSynced": 1,
+      "status": "success",
+      "timestamp": 1798634532439
     }
   ]
 }
